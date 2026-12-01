@@ -1,15 +1,13 @@
-Countdown page and German Expo hub: link the WordPress plugin
+WordPress plugin: translations in 7 languages, readme fix
 
-The plugin "BelgradeBest Countdown for Expo 2027 Belgrade" is live in
-the WordPress.org directory.
-
-- /expo-2027/countdown: the WordPress line now offers the plugin
-  (block, shortcode, classic widget, same eight languages) before the
-  Custom HTML route.
-- /de/expo-2027: the "only in English" note mentions the plugin, with
-  a link to its German directory page.
-- wp-plugin/svn-commit.ps1: owner-run commit helper (password from a
-  temporary .env, never stored in the repo). Published as SVN r3836864.
-- Guide status updated; change log BB-CHG-0074.
+- wp-plugin/translations: readme (38 passages) and UI strings (24) in
+  German, Slovak, Czech, Turkish, Arabic, Japanese and Korean.
+  Translated with Sonnet, reviewed with Fable, review fixes applied,
+  mechanical checks pass (tags, <code> samples, brand, dates).
+- build-po.mjs: downloads translate.wordpress.org's exact originals and
+  writes import-ready .po files (runs once the projects exist).
+- readme.txt: "an" -> "a" before the widget name (also committed to
+  WordPress.org SVN as r3836882, trunk and tag 1.0.0).
+- Guide: translation status and import steps.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

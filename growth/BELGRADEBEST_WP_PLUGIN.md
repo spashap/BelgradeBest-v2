@@ -110,7 +110,17 @@ WordPress.org also has a page in each language for every plugin (de., sk., cs., 
    - The icons come from the site's "B" mark.
    - A banner and screenshots can be added later to `wp-plugin/wporg-assets/` and published by re-running the script, with no new review.
    - Later versions follow the same path: bump the version in four places, run `node wp-plugin/build-plugin.mjs`, then run the script.
-4. **After approval: translations.** These are what create the listings in other languages.
+4. **Translations.** These are what create the listings in other languages.
+   - **Ready on 1 Dec:** the readme (38 passages) and the plugin's own interface texts (24 strings) in German, Slovak, Czech, Turkish, Arabic, Japanese and Korean.
+     - They are stored in `wp-plugin/translations/<lang>.json`.
+     - Translated with Sonnet, reviewed by Fable, all fixes applied, and checked mechanically: tags, code samples, brand name and dates are all intact.
+     - The review's one real error is fixed: the Arabic readme had translated the literal value `auto`.
+   - **Waiting for WordPress:** translate.wordpress.org creates the projects a few hours after the directory import. Until then its project pages return 404.
+   - **When they exist:**
+     1. `node wp-plugin/translations/build-po.mjs` downloads the exact originals and writes 14 `.po` files to `wp-plugin/translations/po/`. It reports any string it can't match instead of guessing.
+     2. You sign in at translate.wordpress.org in the built-in browser. I upload each file with "Import Translations" on the project page for that language.
+     3. The imported strings start out as "waiting". A language team's editor approves them, or you become editor for this plugin through a "PTE request" post on make.wordpress.org/polyglots.
+   - **Known limitation (code, not translation):** in `blocks/countdown/index.js` the colour hint is assembled as "Hex value such as" + " #ffffff. " + "Leave blank…", so Japanese, Korean and Arabic show an ASCII full stop. Fix it in 1.0.1 with one string containing a `%s`; that change makes these two strings need retranslating.
    - The description is translated at translate.wordpress.org. I'll prepare the text in all 7 languages, and you import it while signed in.
    - Each language's editors approve it. To speed that up, we can ask the language teams to make litocreative the translation editor for this plugin.
 5. **After approval: on our site** I'll add "or install the WordPress plugin" to `/expo-2027/countdown` and the German hub.

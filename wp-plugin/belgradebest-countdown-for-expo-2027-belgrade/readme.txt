@@ -22,7 +22,7 @@ English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default
 
 * **Block editor:** search for "Expo 2027" in the block inserter. Language and colours are in the block sidebar, with a live preview.
 * **Shortcode:** `[bbexpo_countdown]` anywhere shortcodes run, including page builders with a shortcode element.
-* **Classic widget:** an "BelgradeBest Countdown for Expo 2027 Belgrade" widget for themes that still use classic sidebars.
+* **Classic widget:** a "BelgradeBest Countdown for Expo 2027 Belgrade" widget for themes that still use classic sidebars.
 
 **Matches your theme**
 
