@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgctxt "block keyword"
+msgid "event"
+msgstr "행사"
+
+msgctxt "block keyword"
+msgid "expo 2027"
+msgstr "expo 2027"
+
+msgctxt "block keyword"
+msgid "belgrade"
+msgstr "베오그라드"
+
+msgctxt "block keyword"
+msgid "countdown"
+msgstr "카운트다운"
+
+msgctxt "block keyword"
+msgid "expo"
+msgstr "엑스포"
+
+msgctxt "block description"
+msgid "Days until Expo 2027 Belgrade opens (15 May 2027), or days left while it runs. Eight languages."
+msgstr "2027 베오그라드 엑스포(2027년 5월 15일) 개막까지 남은 일수, 또는 진행 중에는 폐막까지 남은 일수. 8개 언어 지원."
+
+msgctxt "block title"
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest 2027 베오그라드 엑스포 카운트다운"
+
+msgid "Off by default. The countdown works exactly the same either way."
+msgstr "기본적으로 꺼져 있습니다. 켜든 끄든 카운트다운은 똑같이 작동합니다."
+
+msgid "Credit link"
+msgstr "크레딧 링크"
+
+msgid "Accent colour"
+msgstr "강조 색상"
+
+msgid "Text colour"
+msgstr "텍스트 색상"
+
+msgid "Background colour"
+msgstr "배경 색상"
+
+msgid "Countdown settings"
+msgstr "카운트다운 설정"
+
+msgid "Leave blank for the default."
+msgstr "비워 두면 기본값을 사용합니다."
+
+msgid "Hex value such as"
+msgstr "다음과 같은 16진수 값:"
+
+msgid "Optional and off by default. The countdown works exactly the same either way."
+msgstr "선택 사항이며 기본적으로 꺼져 있습니다. 켜든 끄든 카운트다운은 똑같이 작동합니다."
+
+msgid "Show a small \"Countdown by BelgradeBest\" link"
+msgstr "작은 \"Countdown by BelgradeBest\" 링크 표시"
+
+msgid "Accent colour (hex, blank for the default)"
+msgstr "강조 색상(16진수, 비워 두면 기본값)"
+
+msgid "Text colour (hex, blank for the default)"
+msgstr "텍스트 색상(16진수, 비워 두면 기본값)"
+
+msgid "Background colour (hex, blank for the default)"
+msgstr "배경 색상(16진수, 비워 두면 기본값)"
+
+msgid "Same as the site (English if not available)"
+msgstr "사이트와 동일(사용할 수 없으면 영어)"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Title (optional)"
+msgstr "제목(선택 사항)"
+
+msgid "Days until Expo 2027 Belgrade opens, or days left while it runs."
+msgstr "2027 베오그라드 엑스포 개막까지 남은 일수, 또는 진행 중에는 폐막까지 남은 일수."
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking."
+msgstr "2027 베오그라드 엑스포(2027년 5월 15일~8월 15일)까지의 실시간 카운트다운을 8개 언어로 보여 줍니다. 블록, 쇼트코드, 클래식 위젯을 지원합니다. 외부 요청, 쿠키, 추적이 없습니다."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest 2027 베오그라드 엑스포 카운트다운"

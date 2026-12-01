@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. No external requests, no cookies, no tracking."
+msgstr "عدّ تنازلي مباشر لإكسبو 2027 بلغراد (15 مايو – 15 أغسطس 2027) بثماني لغات. بلا طلبات خارجية، ولا ملفات تعريف ارتباط، ولا تتبّع."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest للعد التنازلي لإكسبو 2027 بلغراد"
+
+msgid "Not from the settings, but language requests are welcome in the support forum."
+msgstr "ليس من الإعدادات، لكن طلبات اللغات مرحّب بها في منتدى الدعم."
+
+msgid "No. It is off by default and the countdown is identical either way. If you turn it on, the link opens the BelgradeBest Expo guide (in German, Slovak or Czech for those languages, otherwise in English) and carries <code>rel=\"nofollow\"</code>."
+msgstr "لا. هو معطّل افتراضيًا والعدّ التنازلي متطابق في الحالتين. وإذا فعّلته فإن الرابط يفتح دليل BelgradeBest لإكسبو (بالألمانية أو السلوفاكية أو التشيكية لهذه اللغات، وإلا بالإنجليزية) ويحمل <code>rel=\"nofollow\"</code>."
+
+msgid "Example: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+msgstr "مثال: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+
+msgid "lang (auto or a language code), <code>bg</code>, <code>fg</code> and <code>accent</code> (hex colours) and <code>credit</code> (yes or no)."
+msgstr "<code>lang</code> (auto أو رمز لغة) و<code>bg</code> و<code>fg</code> و<code>accent</code> (ألوان hex) و<code>credit</code> (yes أو no)."
+
+msgid "Leave the language on \"Same as the site\" and the countdown uses your site language if it is one of the eight, otherwise English. To fix a language, choose it in the block sidebar or the classic widget, or use the shortcode's <code>lang</code> attribute: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> or <code>ko</code>."
+msgstr "اترك اللغة على \"مثل الموقع\" فيستخدم العدّ التنازلي لغة موقعك إذا كانت إحدى اللغات الثماني، وإلا فالإنجليزية. ولتثبيت لغة معيّنة، اخترها من الشريط الجانبي للمكوّن أو من الودجت الكلاسيكي، أو استخدم السمة <code>lang</code> في الرمز القصير: <code>en</code> أو <code>de</code> أو <code>sk</code> أو <code>cs</code> أو <code>tr</code> أو <code>ar</code> أو <code>ja</code> أو <code>ko</code>."
+
+msgid "No. Everything the countdown needs is in the plugin. It makes no requests to any other site, sets no cookies and stores nothing."
+msgstr "لا. كل ما يحتاجه العدّ التنازلي موجود داخل الإضافة. لا يُرسل أي طلبات إلى أي موقع آخر، ولا يضبط ملفات تعريف ارتباط، ولا يخزّن شيئًا."
+
+msgid "Before the opening it counts the days until 15 May 2027. From 15 May to 15 August 2027 it counts the days left, including the current day. After 15 August 2027 it shows that the Expo has ended. Days are counted in your site's timezone, and the visitor's own calendar day after the page loads."
+msgstr "قبل الافتتاح يعدّ الأيام حتى 15 مايو 2027. من 15 مايو إلى 15 أغسطس 2027 يعدّ الأيام المتبقية، بما في ذلك اليوم الحالي. وبعد 15 أغسطس 2027 يعرض أن إكسبو قد انتهى. تُحسب الأيام وفق المنطقة الزمنية لموقعك، ووفق يوم تقويم الزائر نفسه بعد تحميل الصفحة."
+
+msgid "Can I add another language?"
+msgstr "هل يمكنني إضافة لغة أخرى؟"
+
+msgid "Is the credit link required?"
+msgstr "هل رابط النسب إلزامي؟"
+
+msgid "What are the shortcode attributes?"
+msgstr "ما سمات الرمز القصير؟"
+
+msgid "How do I choose the language?"
+msgstr "كيف أختار اللغة؟"
+
+msgid "Does it contact any server or track visitors?"
+msgstr "هل يتصل بأي خادم أو يتتبّع الزوار؟"
+
+msgid "Which dates does it count to?"
+msgstr "إلى أي تواريخ يعدّ؟"
+
+msgid "For a sidebar, go to Appearance → Widgets and add either the block or the classic widget, whichever your theme supports."
+msgstr "للشريط الجانبي، انتقل إلى المظهر ← الودجات وأضف المكوّن أو الودجت الكلاسيكي، أيهما يدعمه قالبك."
+
+msgid "Edit any post or page and add the <strong>BelgradeBest Countdown for Expo 2027 Belgrade</strong> block."
+msgstr "حرّر أي مقالة أو صفحة وأضف المكوّن <strong>BelgradeBest للعد التنازلي لإكسبو 2027 بلغراد</strong>."
+
+msgid "Activate it through the Plugins screen."
+msgstr "فعّل الإضافة من شاشة الإضافات."
+
+msgid "Install the plugin through Plugins → Add New, or upload the plugin folder to <code>/wp-content/plugins/</code>."
+msgstr "ثبّت الإضافة من الإضافات ← أضف جديد، أو ارفع مجلد الإضافة إلى <code>/wp-content/plugins/</code>."
+
+msgid "This plugin is made by BelgradeBest, an independent travel guide to Belgrade. It is not affiliated with or endorsed by the organisers of Expo 2027 Belgrade or the Bureau International des Expositions."
+msgstr "هذه الإضافة من إعداد BelgradeBest، وهو دليل سفر مستقل عن بلغراد. وهي غير تابعة لمنظمي إكسبو 2027 بلغراد أو للمكتب الدولي للمعارض (BIE) ولا معتمدة منهم."
+
+msgid "There is a setting to show a small \"Countdown by BelgradeBest\" link under the countdown. It is <strong>off by default</strong>, and the countdown works exactly the same whether it is on or off."
+msgstr "يوجد إعداد لإظهار رابط صغير \"Countdown by BelgradeBest\" أسفل العدّ التنازلي. وهو <strong>معطّل افتراضيًا</strong>، ويعمل العدّ التنازلي بالطريقة نفسها تمامًا سواء كان مفعّلًا أم معطّلًا."
+
+msgid "<strong>Credit link is optional</strong>"
+msgstr "<strong>رابط النسب اختياري</strong>"
+
+msgid "The countdown is rendered on your server. A small stylesheet and a short script load only on pages that show the countdown; the script just recounts the days in the visitor's own calendar when a page cache serves an older copy of the page. The plugin makes no external requests, sets no cookies, stores no data and adds no settings page."
+msgstr "يُنشأ العدّ التنازلي على خادمك. ولا يُحمَّل ملف تنسيق صغير وسكربت قصير إلا في الصفحات التي تعرض العدّ التنازلي؛ ويكتفي السكربت بإعادة حساب الأيام وفق تقويم الزائر نفسه عندما تقدّم ذاكرة التخزين المؤقت للصفحة نسخة أقدم منها. لا تُجري الإضافة أي طلبات خارجية، ولا تضبط ملفات تعريف ارتباط، ولا تخزّن أي بيانات، ولا تضيف صفحة إعدادات."
+
+msgid "<strong>Light and private</strong>"
+msgstr "<strong>خفيفة وتحترم الخصوصية</strong>"
+
+msgid "Background, text and accent colours accept any hex value. An invalid value falls back to the default colour, so a typo can never break your page."
+msgstr "تقبل ألوان الخلفية والنص والتمييز أي قيمة سداسية عشرية (hex). وإذا كانت القيمة غير صالحة يعود اللون إلى الافتراضي، فلا يمكن لخطأ مطبعي أن يعطّل صفحتك."
+
+msgid "<strong>Matches your theme</strong>"
+msgstr "<strong>ينسجم مع قالبك</strong>"
+
+msgid "<strong>Three ways to place it</strong>"
+msgstr "<strong>ثلاث طرق لوضعه</strong>"
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default the countdown follows your site's language and falls back to English; you can also pick a language per block, so a German page on an English site can show a German countdown. Arabic is laid out right to left, and Slovak and Czech use the correct plural for one, two to four, and five or more days."
+msgstr "الإنجليزية والألمانية والسلوفاكية والتشيكية والتركية والعربية واليابانية والكورية. افتراضيًا يتبع العدّ التنازلي لغة موقعك ويعود إلى الإنجليزية إن لم تكن متاحة؛ ويمكنك أيضًا اختيار لغة لكل مكوّن، فيمكن لصفحة ألمانية على موقع إنجليزي أن تعرض عدًّا تنازليًا بالألمانية. تُعرض العربية من اليمين إلى اليسار، وتستخدم السلوفاكية والتشيكية صيغة الجمع الصحيحة ليوم واحد، ومن يومين إلى أربعة أيام، وخمسة أيام أو أكثر."
+
+msgid "<strong>Eight languages</strong>"
+msgstr "<strong>ثماني لغات</strong>"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade adds a small card to any post, page or sidebar that counts the days until the world expo in Belgrade, Serbia opens on 15 May 2027. While the Expo runs it shows the days left until it closes on 15 August 2027, and afterwards it says the Expo has ended. You set it up once and never touch it again."
+msgstr "تضيف BelgradeBest للعد التنازلي لإكسبو 2027 بلغراد بطاقة صغيرة إلى أي مقالة أو صفحة أو شريط جانبي، تحسب الأيام المتبقية حتى افتتاح المعرض العالمي في بلغراد، صربيا، في 15 مايو 2027. وطوال فترة إقامة إكسبو تعرض الأيام المتبقية حتى اختتامه في 15 أغسطس 2027، وبعد ذلك تذكر أن إكسبو قد انتهى. تضبطها مرة واحدة ولا تحتاج إلى لمسها بعد ذلك."
+
+msgid "<strong>Classic widget:</strong> a \"BelgradeBest Countdown for Expo 2027 Belgrade\" widget for themes that still use classic sidebars."
+msgstr "<strong>الودجت الكلاسيكي:</strong> ودجت \"BelgradeBest للعد التنازلي لإكسبو 2027 بلغراد\" للقوالب التي ما زالت تستخدم الأشرطة الجانبية الكلاسيكية."
+
+msgid "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> anywhere shortcodes run, including page builders with a shortcode element."
+msgstr "<strong>الرمز القصير:</strong> <code>[bbexpo_countdown]</code> في أي مكان تعمل فيه الرموز القصيرة، بما في ذلك أدوات بناء الصفحات التي تتضمن عنصر رمز قصير."
+
+msgid "<strong>Block editor:</strong> search for \"Expo 2027\" in the block inserter. Language and colours are in the block sidebar, with a live preview."
+msgstr "<strong>محرر المكوّنات:</strong> ابحث عن \"Expo 2027\" في مُدرج المكوّنات. اللغة والألوان في الشريط الجانبي للمكوّن، مع معاينة مباشرة."
+
+msgid "Optional credit link, off by default."
+msgstr "رابط نسب اختياري، معطّل افتراضيًا."
+
+msgid "Background, text and accent colours."
+msgstr "ألوان الخلفية والنص والتمييز."
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean."
+msgstr "الإنجليزية والألمانية والسلوفاكية والتشيكية والتركية والعربية (من اليمين إلى اليسار) واليابانية والكورية."
+
+msgid "First release: countdown block, <code>[bbexpo_countdown]</code> shortcode and classic widget."
+msgstr "الإصدار الأول: مكوّن العدّ التنازلي، والرمز القصير <code>[bbexpo_countdown]</code>، والودجت الكلاسيكي."

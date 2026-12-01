@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. No external requests, no cookies, no tracking."
+msgstr "2027 베오그라드 엑스포(2027년 5월 15일~8월 15일)까지의 실시간 카운트다운을 8개 언어로 보여 줍니다. 외부 요청, 쿠키, 추적이 없습니다."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest 2027 베오그라드 엑스포 카운트다운"
+
+msgid "Not from the settings, but language requests are welcome in the support forum."
+msgstr "설정에서는 추가할 수 없지만, 언어 추가 요청은 지원 포럼에서 환영합니다."
+
+msgid "No. It is off by default and the countdown is identical either way. If you turn it on, the link opens the BelgradeBest Expo guide (in German, Slovak or Czech for those languages, otherwise in English) and carries <code>rel=\"nofollow\"</code>."
+msgstr "아니요. 기본적으로 꺼져 있으며, 켜든 끄든 카운트다운은 동일합니다. 켜면 이 링크는 BelgradeBest 엑스포 가이드로 연결되며(독일어, 슬로바키아어, 체코어는 해당 언어로, 그 밖에는 영어로) <code>rel=\"nofollow\"</code>가 붙습니다."
+
+msgid "Example: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+msgstr "예시: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+
+msgid "lang (auto or a language code), <code>bg</code>, <code>fg</code> and <code>accent</code> (hex colours) and <code>credit</code> (yes or no)."
+msgstr "<code>lang</code>(auto 또는 언어 코드), <code>bg</code>, <code>fg</code>, <code>accent</code>(16진수 색상), <code>credit</code>(yes 또는 no)가 있습니다."
+
+msgid "Leave the language on \"Same as the site\" and the countdown uses your site language if it is one of the eight, otherwise English. To fix a language, choose it in the block sidebar or the classic widget, or use the shortcode's <code>lang</code> attribute: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> or <code>ko</code>."
+msgstr "언어를 \"사이트와 동일\"로 두면, 사이트 언어가 8개 언어 중 하나일 때 그 언어를 사용하고 그렇지 않으면 영어를 사용합니다. 언어를 고정하려면 블록 사이드바나 클래식 위젯에서 선택하거나, 쇼트코드의 <code>lang</code> 속성을 사용하세요: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code>, <code>ko</code>."
+
+msgid "No. Everything the countdown needs is in the plugin. It makes no requests to any other site, sets no cookies and stores nothing."
+msgstr "아니요. 카운트다운에 필요한 모든 것이 플러그인 안에 들어 있습니다. 다른 사이트에 요청을 보내지 않고, 쿠키를 설정하지 않으며, 아무것도 저장하지 않습니다."
+
+msgid "Before the opening it counts the days until 15 May 2027. From 15 May to 15 August 2027 it counts the days left, including the current day. After 15 August 2027 it shows that the Expo has ended. Days are counted in your site's timezone, and the visitor's own calendar day after the page loads."
+msgstr "개막 전에는 2027년 5월 15일까지 남은 일수를 셉니다. 2027년 5월 15일부터 8월 15일까지는 당일을 포함해 남은 일수를 셉니다. 2027년 8월 15일 이후에는 엑스포가 끝났다고 표시합니다. 일수는 사이트의 시간대를 기준으로 계산하며, 페이지가 로드된 뒤에는 방문자 본인의 달력 날짜를 기준으로 계산합니다."
+
+msgid "Can I add another language?"
+msgstr "다른 언어를 추가할 수 있나요?"
+
+msgid "Is the credit link required?"
+msgstr "크레딧 링크는 필수인가요?"
+
+msgid "What are the shortcode attributes?"
+msgstr "쇼트코드 속성에는 무엇이 있나요?"
+
+msgid "How do I choose the language?"
+msgstr "언어는 어떻게 선택하나요?"
+
+msgid "Does it contact any server or track visitors?"
+msgstr "다른 서버에 접속하거나 방문자를 추적하나요?"
+
+msgid "Which dates does it count to?"
+msgstr "어느 날짜까지 카운트하나요?"
+
+msgid "For a sidebar, go to Appearance → Widgets and add either the block or the classic widget, whichever your theme supports."
+msgstr "사이드바에 넣으려면 외모 → 위젯으로 이동하여 테마가 지원하는 쪽, 즉 블록 또는 클래식 위젯을 추가하세요."
+
+msgid "Edit any post or page and add the <strong>BelgradeBest Countdown for Expo 2027 Belgrade</strong> block."
+msgstr "아무 글이나 페이지를 편집하여 <strong>BelgradeBest 2027 베오그라드 엑스포 카운트다운</strong> 블록을 추가하세요."
+
+msgid "Activate it through the Plugins screen."
+msgstr "플러그인 화면에서 활성화하세요."
+
+msgid "Install the plugin through Plugins → Add New, or upload the plugin folder to <code>/wp-content/plugins/</code>."
+msgstr "플러그인 → 새로 추가에서 플러그인을 설치하거나, 플러그인 폴더를 <code>/wp-content/plugins/</code>에 업로드하세요."
+
+msgid "This plugin is made by BelgradeBest, an independent travel guide to Belgrade. It is not affiliated with or endorsed by the organisers of Expo 2027 Belgrade or the Bureau International des Expositions."
+msgstr "이 플러그인은 베오그라드를 소개하는 독립 여행 가이드 BelgradeBest가 만들었습니다. 2027 베오그라드 엑스포 주최 측이나 국제박람회기구(BIE)와는 제휴하거나 승인받은 관계가 아닙니다."
+
+msgid "There is a setting to show a small \"Countdown by BelgradeBest\" link under the countdown. It is <strong>off by default</strong>, and the countdown works exactly the same whether it is on or off."
+msgstr "카운트다운 아래에 작은 \"Countdown by BelgradeBest\" 링크를 표시하는 설정이 있습니다. 이 설정은 <strong>기본적으로 꺼져 있으며</strong>, 켜든 끄든 카운트다운은 똑같이 작동합니다."
+
+msgid "<strong>Credit link is optional</strong>"
+msgstr "<strong>크레딧 링크는 선택 사항입니다</strong>"
+
+msgid "The countdown is rendered on your server. A small stylesheet and a short script load only on pages that show the countdown; the script just recounts the days in the visitor's own calendar when a page cache serves an older copy of the page. The plugin makes no external requests, sets no cookies, stores no data and adds no settings page."
+msgstr "카운트다운은 서버에서 렌더링됩니다. 작은 스타일시트와 짧은 스크립트는 카운트다운을 표시하는 페이지에서만 로드되며, 이 스크립트는 페이지 캐시가 이전 사본을 제공할 때 방문자 본인의 달력 기준으로 일수를 다시 계산할 뿐입니다. 이 플러그인은 외부 요청을 보내지 않고, 쿠키를 설정하지 않으며, 데이터를 저장하지 않고, 설정 페이지도 추가하지 않습니다."
+
+msgid "<strong>Light and private</strong>"
+msgstr "<strong>가볍고 개인정보를 지킵니다</strong>"
+
+msgid "Background, text and accent colours accept any hex value. An invalid value falls back to the default colour, so a typo can never break your page."
+msgstr "배경, 텍스트, 강조 색상에는 어떤 16진수 값이든 사용할 수 있습니다. 잘못된 값은 기본 색상으로 대체되므로 오타 때문에 페이지가 깨지는 일은 없습니다."
+
+msgid "<strong>Matches your theme</strong>"
+msgstr "<strong>테마에 맞춤</strong>"
+
+msgid "<strong>Three ways to place it</strong>"
+msgstr "<strong>세 가지 배치 방법</strong>"
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default the countdown follows your site's language and falls back to English; you can also pick a language per block, so a German page on an English site can show a German countdown. Arabic is laid out right to left, and Slovak and Czech use the correct plural for one, two to four, and five or more days."
+msgstr "영어, 독일어, 슬로바키아어, 체코어, 튀르키예어, 아랍어, 일본어, 한국어를 지원합니다. 기본적으로 카운트다운은 사이트 언어를 따르며, 해당 언어가 없으면 영어로 표시됩니다. 블록마다 언어를 따로 고를 수도 있어, 영어 사이트의 독일어 페이지에 독일어 카운트다운을 표시할 수 있습니다. 아랍어는 오른쪽에서 왼쪽으로 배치되며, 슬로바키아어와 체코어는 1일, 2~4일, 5일 이상에 맞는 올바른 복수형을 사용합니다."
+
+msgid "<strong>Eight languages</strong>"
+msgstr "<strong>8개 언어</strong>"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade adds a small card to any post, page or sidebar that counts the days until the world expo in Belgrade, Serbia opens on 15 May 2027. While the Expo runs it shows the days left until it closes on 15 August 2027, and afterwards it says the Expo has ended. You set it up once and never touch it again."
+msgstr "BelgradeBest 2027 베오그라드 엑스포 카운트다운은 모든 글, 페이지, 사이드바에 작은 카드를 추가해, 세르비아 베오그라드에서 열리는 세계 박람회가 2027년 5월 15일에 개막하기까지 남은 일수를 알려 줍니다. 엑스포가 진행되는 동안에는 2027년 8월 15일 폐막까지 남은 일수를 보여 주고, 그 이후에는 엑스포가 끝났다고 표시합니다. 한 번만 설정하면 다시 손댈 필요가 없습니다."
+
+msgid "<strong>Classic widget:</strong> a \"BelgradeBest Countdown for Expo 2027 Belgrade\" widget for themes that still use classic sidebars."
+msgstr "<strong>클래식 위젯:</strong> 아직 클래식 사이드바를 사용하는 테마를 위한 \"BelgradeBest 2027 베오그라드 엑스포 카운트다운\" 위젯입니다."
+
+msgid "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> anywhere shortcodes run, including page builders with a shortcode element."
+msgstr "<strong>쇼트코드:</strong> 쇼트코드가 실행되는 어디에서나 <code>[bbexpo_countdown]</code>를 사용할 수 있으며, 쇼트코드 요소가 있는 페이지 빌더도 포함됩니다."
+
+msgid "<strong>Block editor:</strong> search for \"Expo 2027\" in the block inserter. Language and colours are in the block sidebar, with a live preview."
+msgstr "<strong>블록 편집기:</strong> 블록 삽입기에서 \"Expo 2027\"을 검색하세요. 언어와 색상은 블록 사이드바에서 설정하며, 실시간 미리 보기가 제공됩니다."
+
+msgid "Optional credit link, off by default."
+msgstr "선택 사항인 크레딧 링크, 기본적으로 꺼져 있습니다."
+
+msgid "Background, text and accent colours."
+msgstr "배경, 텍스트, 강조 색상."
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean."
+msgstr "영어, 독일어, 슬로바키아어, 체코어, 튀르키예어, 아랍어(오른쪽에서 왼쪽), 일본어, 한국어."
+
+msgid "First release: countdown block, <code>[bbexpo_countdown]</code> shortcode and classic widget."
+msgstr "첫 번째 릴리스: 카운트다운 블록, <code>[bbexpo_countdown]</code> 쇼트코드, 클래식 위젯."

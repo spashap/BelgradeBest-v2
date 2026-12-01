@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. No external requests, no cookies, no tracking."
+msgstr "Ein Live-Countdown zur Expo 2027 Belgrad (15. Mai – 15. August 2027) in acht Sprachen. Keine externen Anfragen, keine Cookies, kein Tracking."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown für die Expo 2027 Belgrad"
+
+msgid "Not from the settings, but language requests are welcome in the support forum."
+msgstr "Nicht über die Einstellungen, aber Sprachwünsche sind im Support-Forum willkommen."
+
+msgid "No. It is off by default and the countdown is identical either way. If you turn it on, the link opens the BelgradeBest Expo guide (in German, Slovak or Czech for those languages, otherwise in English) and carries <code>rel=\"nofollow\"</code>."
+msgstr "Nein. Er ist standardmäßig ausgeschaltet, und der Countdown ist in beiden Fällen identisch. Wenn Sie ihn einschalten, führt der Link zum BelgradeBest-Expo-Guide (für Deutsch, Slowakisch und Tschechisch in der jeweiligen Sprache, sonst auf Englisch) und trägt <code>rel=\"nofollow\"</code>."
+
+msgid "Example: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+msgstr "Beispiel: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+
+msgid "lang (auto or a language code), <code>bg</code>, <code>fg</code> and <code>accent</code> (hex colours) and <code>credit</code> (yes or no)."
+msgstr "<code>lang</code> (auto oder ein Sprachcode), <code>bg</code>, <code>fg</code> und <code>accent</code> (Hex-Farben) sowie <code>credit</code> (yes oder no)."
+
+msgid "Leave the language on \"Same as the site\" and the countdown uses your site language if it is one of the eight, otherwise English. To fix a language, choose it in the block sidebar or the classic widget, or use the shortcode's <code>lang</code> attribute: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> or <code>ko</code>."
+msgstr "Lassen Sie die Sprache auf „Wie die Website“, dann verwendet der Countdown Ihre Website-Sprache, wenn sie eine der acht ist, sonst Englisch. Um eine Sprache festzulegen, wählen Sie sie in der Seitenleiste des Blocks oder im klassischen Widget oder verwenden das Attribut <code>lang</code> des Shortcodes: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> oder <code>ko</code>."
+
+msgid "No. Everything the countdown needs is in the plugin. It makes no requests to any other site, sets no cookies and stores nothing."
+msgstr "Nein. Alles, was der Countdown braucht, ist im Plugin enthalten. Er sendet keine Anfragen an andere Websites, setzt keine Cookies und speichert nichts."
+
+msgid "Before the opening it counts the days until 15 May 2027. From 15 May to 15 August 2027 it counts the days left, including the current day. After 15 August 2027 it shows that the Expo has ended. Days are counted in your site's timezone, and the visitor's own calendar day after the page loads."
+msgstr "Vor der Eröffnung zählt er die Tage bis zum 15. Mai 2027. Vom 15. Mai bis zum 15. August 2027 zählt er die verbleibenden Tage, den aktuellen Tag eingeschlossen. Nach dem 15. August 2027 zeigt er an, dass die Expo zu Ende ist. Die Tage werden in der Zeitzone Ihrer Website gezählt und nach dem Laden der Seite anhand des Kalendertags des Besuchers."
+
+msgid "Can I add another language?"
+msgstr "Kann ich eine weitere Sprache hinzufügen?"
+
+msgid "Is the credit link required?"
+msgstr "Ist der Credit-Link erforderlich?"
+
+msgid "What are the shortcode attributes?"
+msgstr "Welche Shortcode-Attribute gibt es?"
+
+msgid "How do I choose the language?"
+msgstr "Wie wähle ich die Sprache?"
+
+msgid "Does it contact any server or track visitors?"
+msgstr "Kontaktiert er einen Server oder trackt er Besucher?"
+
+msgid "Which dates does it count to?"
+msgstr "Auf welche Termine zählt er herunter?"
+
+msgid "For a sidebar, go to Appearance → Widgets and add either the block or the classic widget, whichever your theme supports."
+msgstr "Für eine Seitenleiste gehen Sie zu Design → Widgets und fügen entweder den Block oder das klassische Widget hinzu, je nachdem, was Ihr Theme unterstützt."
+
+msgid "Edit any post or page and add the <strong>BelgradeBest Countdown for Expo 2027 Belgrade</strong> block."
+msgstr "Bearbeiten Sie einen beliebigen Beitrag oder eine Seite und fügen Sie den Block <strong>BelgradeBest Countdown für die Expo 2027 Belgrad</strong> hinzu."
+
+msgid "Activate it through the Plugins screen."
+msgstr "Aktivieren Sie es auf der Seite „Plugins“."
+
+msgid "Install the plugin through Plugins → Add New, or upload the plugin folder to <code>/wp-content/plugins/</code>."
+msgstr "Installieren Sie das Plugin über Plugins → Installieren oder laden Sie den Plugin-Ordner nach <code>/wp-content/plugins/</code> hoch."
+
+msgid "This plugin is made by BelgradeBest, an independent travel guide to Belgrade. It is not affiliated with or endorsed by the organisers of Expo 2027 Belgrade or the Bureau International des Expositions."
+msgstr "Dieses Plugin stammt von BelgradeBest, einem unabhängigen Reiseführer für Belgrad. Es steht in keiner Verbindung zu den Veranstaltern der Expo 2027 Belgrad oder zum Bureau International des Expositions und wird von diesen nicht unterstützt."
+
+msgid "There is a setting to show a small \"Countdown by BelgradeBest\" link under the countdown. It is <strong>off by default</strong>, and the countdown works exactly the same whether it is on or off."
+msgstr "Es gibt eine Einstellung, die unter dem Countdown einen kleinen Link „Countdown by BelgradeBest“ anzeigt. Sie ist <strong>standardmäßig ausgeschaltet</strong>, und der Countdown funktioniert genau gleich, egal ob sie ein- oder ausgeschaltet ist."
+
+msgid "<strong>Credit link is optional</strong>"
+msgstr "<strong>Der Credit-Link ist optional</strong>"
+
+msgid "The countdown is rendered on your server. A small stylesheet and a short script load only on pages that show the countdown; the script just recounts the days in the visitor's own calendar when a page cache serves an older copy of the page. The plugin makes no external requests, sets no cookies, stores no data and adds no settings page."
+msgstr "Der Countdown wird auf Ihrem Server erzeugt. Ein kleines Stylesheet und ein kurzes Skript werden nur auf Seiten geladen, die den Countdown anzeigen; das Skript zählt lediglich die Tage im Kalender des Besuchers neu, wenn ein Seiten-Cache eine ältere Kopie der Seite ausliefert. Das Plugin sendet keine externen Anfragen, setzt keine Cookies, speichert keine Daten und fügt keine Einstellungsseite hinzu."
+
+msgid "<strong>Light and private</strong>"
+msgstr "<strong>Schlank und datenschutzfreundlich</strong>"
+
+msgid "Background, text and accent colours accept any hex value. An invalid value falls back to the default colour, so a typo can never break your page."
+msgstr "Hintergrund-, Text- und Akzentfarbe akzeptieren jeden Hex-Wert. Ein ungültiger Wert fällt auf die Standardfarbe zurück, sodass ein Tippfehler Ihre Seite nie beschädigen kann."
+
+msgid "<strong>Matches your theme</strong>"
+msgstr "<strong>Passt zu Ihrem Theme</strong>"
+
+msgid "<strong>Three ways to place it</strong>"
+msgstr "<strong>Drei Möglichkeiten, ihn einzubinden</strong>"
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default the countdown follows your site's language and falls back to English; you can also pick a language per block, so a German page on an English site can show a German countdown. Arabic is laid out right to left, and Slovak and Czech use the correct plural for one, two to four, and five or more days."
+msgstr "Englisch, Deutsch, Slowakisch, Tschechisch, Türkisch, Arabisch, Japanisch und Koreanisch. Standardmäßig folgt der Countdown der Sprache Ihrer Website und greift andernfalls auf Englisch zurück; Sie können die Sprache auch pro Block wählen, sodass eine deutsche Seite auf einer englischen Website einen deutschen Countdown zeigen kann. Arabisch wird von rechts nach links gesetzt, und Slowakisch und Tschechisch verwenden die korrekte Pluralform für einen, zwei bis vier sowie fünf oder mehr Tage."
+
+msgid "<strong>Eight languages</strong>"
+msgstr "<strong>Acht Sprachen</strong>"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade adds a small card to any post, page or sidebar that counts the days until the world expo in Belgrade, Serbia opens on 15 May 2027. While the Expo runs it shows the days left until it closes on 15 August 2027, and afterwards it says the Expo has ended. You set it up once and never touch it again."
+msgstr "BelgradeBest Countdown für die Expo 2027 Belgrad fügt jedem Beitrag, jeder Seite und jeder Seitenleiste eine kleine Karte hinzu, die die Tage bis zur Eröffnung der Weltausstellung in Belgrad, Serbien, am 15. Mai 2027 zählt. Solange die Expo läuft, zeigt sie die verbleibenden Tage bis zum Ende am 15. August 2027, danach weist sie darauf hin, dass die Expo zu Ende ist. Sie richten ihn einmal ein und müssen sich nie wieder darum kümmern."
+
+msgid "<strong>Classic widget:</strong> a \"BelgradeBest Countdown for Expo 2027 Belgrade\" widget for themes that still use classic sidebars."
+msgstr "<strong>Klassisches Widget:</strong> ein Widget „BelgradeBest Countdown für die Expo 2027 Belgrad“ für Themes, die noch klassische Seitenleisten verwenden."
+
+msgid "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> anywhere shortcodes run, including page builders with a shortcode element."
+msgstr "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> überall, wo Shortcodes ausgeführt werden, auch in Page-Buildern mit Shortcode-Element."
+
+msgid "<strong>Block editor:</strong> search for \"Expo 2027\" in the block inserter. Language and colours are in the block sidebar, with a live preview."
+msgstr "<strong>Block-Editor:</strong> Suchen Sie im Block-Inserter nach „Expo 2027“. Sprache und Farben finden Sie in der Seitenleiste des Blocks, mit Live-Vorschau."
+
+msgid "Optional credit link, off by default."
+msgstr "Optionaler Credit-Link, standardmäßig ausgeschaltet."
+
+msgid "Background, text and accent colours."
+msgstr "Hintergrund-, Text- und Akzentfarbe."
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean."
+msgstr "Englisch, Deutsch, Slowakisch, Tschechisch, Türkisch, Arabisch (von rechts nach links), Japanisch und Koreanisch."
+
+msgid "First release: countdown block, <code>[bbexpo_countdown]</code> shortcode and classic widget."
+msgstr "Erste Version: Countdown-Block, Shortcode <code>[bbexpo_countdown]</code> und klassisches Widget."

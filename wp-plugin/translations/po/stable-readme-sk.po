@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. No external requests, no cookies, no tracking."
+msgstr "Živé odpočítavanie do Expo 2027 Belehrad (15. mája – 15. augusta 2027) v ôsmich jazykoch. Žiadne externé požiadavky, žiadne cookies, žiadne sledovanie."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown pre Expo 2027 Belehrad"
+
+msgid "Not from the settings, but language requests are welcome in the support forum."
+msgstr "Nie z nastavení, ale požiadavky na ďalšie jazyky uvítame vo fóre podpory."
+
+msgid "No. It is off by default and the countdown is identical either way. If you turn it on, the link opens the BelgradeBest Expo guide (in German, Slovak or Czech for those languages, otherwise in English) and carries <code>rel=\"nofollow\"</code>."
+msgstr "Nie. Je predvolene vypnutý a odpočítavanie je v oboch prípadoch rovnaké. Ak ho zapnete, odkaz vedie na sprievodcu BelgradeBest o Expe (pri nemčine, slovenčine a češtine v danom jazyku, inak v angličtine) a obsahuje <code>rel=\"nofollow\"</code>."
+
+msgid "Example: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+msgstr "Príklad: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+
+msgid "lang (auto or a language code), <code>bg</code>, <code>fg</code> and <code>accent</code> (hex colours) and <code>credit</code> (yes or no)."
+msgstr "<code>lang</code> (auto alebo kód jazyka), <code>bg</code>, <code>fg</code> a <code>accent</code> (farby hex) a <code>credit</code> (yes alebo no)."
+
+msgid "Leave the language on \"Same as the site\" and the countdown uses your site language if it is one of the eight, otherwise English. To fix a language, choose it in the block sidebar or the classic widget, or use the shortcode's <code>lang</code> attribute: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> or <code>ko</code>."
+msgstr "Ponechajte jazyk na „Rovnaký ako web“ a odpočítavanie použije jazyk vášho webu, ak je jedným z ôsmich, inak angličtinu. Ak chcete jazyk pevne nastaviť, zvoľte ho v bočnom paneli bloku alebo v klasickom widgete, alebo použite atribút <code>lang</code> krátkeho kódu: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> alebo <code>ko</code>."
+
+msgid "No. Everything the countdown needs is in the plugin. It makes no requests to any other site, sets no cookies and stores nothing."
+msgstr "Nie. Všetko, čo odpočítavanie potrebuje, je v plugine. Neodosiela žiadne požiadavky na iné weby, nenastavuje cookies a nič neukladá."
+
+msgid "Before the opening it counts the days until 15 May 2027. From 15 May to 15 August 2027 it counts the days left, including the current day. After 15 August 2027 it shows that the Expo has ended. Days are counted in your site's timezone, and the visitor's own calendar day after the page loads."
+msgstr "Pred otvorením odpočítava dni do 15. mája 2027. Od 15. mája do 15. augusta 2027 odpočítava zostávajúce dni vrátane aktuálneho dňa. Po 15. auguste 2027 zobrazí, že Expo sa skončilo. Dni sa počítajú v časovom pásme vášho webu a po načítaní stránky podľa kalendárneho dňa samotného návštevníka."
+
+msgid "Can I add another language?"
+msgstr "Môžem pridať ďalší jazyk?"
+
+msgid "Is the credit link required?"
+msgstr "Je odkaz na autora povinný?"
+
+msgid "What are the shortcode attributes?"
+msgstr "Aké atribúty má krátky kód?"
+
+msgid "How do I choose the language?"
+msgstr "Ako zvolím jazyk?"
+
+msgid "Does it contact any server or track visitors?"
+msgstr "Kontaktuje nejaký server alebo sleduje návštevníkov?"
+
+msgid "Which dates does it count to?"
+msgstr "Do ktorých dátumov odpočítava?"
+
+msgid "For a sidebar, go to Appearance → Widgets and add either the block or the classic widget, whichever your theme supports."
+msgstr "Pre bočný panel prejdite na Vzhľad → Widgety a pridajte blok alebo klasický widget, podľa toho, čo vaša téma podporuje."
+
+msgid "Edit any post or page and add the <strong>BelgradeBest Countdown for Expo 2027 Belgrade</strong> block."
+msgstr "Upravte ľubovoľný článok alebo stránku a pridajte blok <strong>BelgradeBest Countdown pre Expo 2027 Belehrad</strong>."
+
+msgid "Activate it through the Plugins screen."
+msgstr "Aktivujte ho na obrazovke Pluginy."
+
+msgid "Install the plugin through Plugins → Add New, or upload the plugin folder to <code>/wp-content/plugins/</code>."
+msgstr "Nainštalujte plugin cez Pluginy → Pridať nový, alebo nahrajte priečinok pluginu do <code>/wp-content/plugins/</code>."
+
+msgid "This plugin is made by BelgradeBest, an independent travel guide to Belgrade. It is not affiliated with or endorsed by the organisers of Expo 2027 Belgrade or the Bureau International des Expositions."
+msgstr "Tento plugin vytvoril BelgradeBest, nezávislý cestovný sprievodca po Belehrade. Nie je spojený s organizátormi Expo 2027 Belehrad ani s Bureau International des Expositions a nie je nimi schválený."
+
+msgid "There is a setting to show a small \"Countdown by BelgradeBest\" link under the countdown. It is <strong>off by default</strong>, and the countdown works exactly the same whether it is on or off."
+msgstr "K dispozícii je nastavenie, ktoré pod odpočítavaním zobrazí malý odkaz „Countdown by BelgradeBest“. Je <strong>predvolene vypnutý</strong> a odpočítavanie funguje rovnako, či je zapnutý, alebo vypnutý."
+
+msgid "<strong>Credit link is optional</strong>"
+msgstr "<strong>Odkaz na autora je voliteľný</strong>"
+
+msgid "The countdown is rendered on your server. A small stylesheet and a short script load only on pages that show the countdown; the script just recounts the days in the visitor's own calendar when a page cache serves an older copy of the page. The plugin makes no external requests, sets no cookies, stores no data and adds no settings page."
+msgstr "Odpočítavanie sa vykresľuje na vašom serveri. Malá šablóna štýlov a krátky skript sa načítajú len na stránkach, ktoré odpočítavanie zobrazujú. Skript iba prepočíta dni podľa kalendára samotného návštevníka, keď medzipamäť stránky doručí staršiu kópiu. Plugin neodosiela žiadne externé požiadavky, nenastavuje cookies, neukladá žiadne údaje a nepridáva stránku s nastaveniami."
+
+msgid "<strong>Light and private</strong>"
+msgstr "<strong>Ľahké a šetrné k súkromiu</strong>"
+
+msgid "Background, text and accent colours accept any hex value. An invalid value falls back to the default colour, so a typo can never break your page."
+msgstr "Farba pozadia, textu a zvýraznenia akceptuje ľubovoľnú hodnotu hex. Neplatná hodnota sa nahradí predvolenou farbou, takže preklep nikdy nepokazí vašu stránku."
+
+msgid "<strong>Matches your theme</strong>"
+msgstr "<strong>Prispôsobí sa vašej téme</strong>"
+
+msgid "<strong>Three ways to place it</strong>"
+msgstr "<strong>Tri spôsoby umiestnenia</strong>"
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default the countdown follows your site's language and falls back to English; you can also pick a language per block, so a German page on an English site can show a German countdown. Arabic is laid out right to left, and Slovak and Czech use the correct plural for one, two to four, and five or more days."
+msgstr "Angličtina, nemčina, slovenčina, čeština, turečtina, arabčina, japončina a kórejčina. Odpočítavanie predvolene preberá jazyk vášho webu a ak ho nepozná, použije angličtinu. Jazyk môžete zvoliť aj pre každý blok zvlášť, takže nemecká stránka na anglickom webe môže zobrazovať nemecké odpočítavanie. Arabčina sa zobrazuje sprava doľava a slovenčina a čeština používajú správny tvar pre jeden, dva až štyri a päť alebo viac dní."
+
+msgid "<strong>Eight languages</strong>"
+msgstr "<strong>Osem jazykov</strong>"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade adds a small card to any post, page or sidebar that counts the days until the world expo in Belgrade, Serbia opens on 15 May 2027. While the Expo runs it shows the days left until it closes on 15 August 2027, and afterwards it says the Expo has ended. You set it up once and never touch it again."
+msgstr "BelgradeBest Countdown pre Expo 2027 Belehrad pridá do ľubovoľného článku, stránky alebo bočného panela malú kartu, ktorá odpočítava dni do otvorenia svetovej výstavy v Belehrade v Srbsku 15. mája 2027. Počas konania Expa ukazuje, koľko dní zostáva do jeho skončenia 15. augusta 2027, a potom oznámi, že Expo sa skončilo. Nastavíte ho raz a už sa ho nemusíte dotknúť."
+
+msgid "<strong>Classic widget:</strong> a \"BelgradeBest Countdown for Expo 2027 Belgrade\" widget for themes that still use classic sidebars."
+msgstr "<strong>Klasický widget:</strong> widget „BelgradeBest Countdown pre Expo 2027 Belehrad“ pre témy, ktoré stále používajú klasické bočné panely."
+
+msgid "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> anywhere shortcodes run, including page builders with a shortcode element."
+msgstr "<strong>Krátky kód:</strong> <code>[bbexpo_countdown]</code> všade, kde fungujú krátke kódy, vrátane page builderov s prvkom pre krátky kód."
+
+msgid "<strong>Block editor:</strong> search for \"Expo 2027\" in the block inserter. Language and colours are in the block sidebar, with a live preview."
+msgstr "<strong>Editor blokov:</strong> vyhľadajte v nástroji na vkladanie blokov „Expo 2027“. Jazyk a farby nájdete v bočnom paneli bloku so živým náhľadom."
+
+msgid "Optional credit link, off by default."
+msgstr "Voliteľný odkaz na autora, predvolene vypnutý."
+
+msgid "Background, text and accent colours."
+msgstr "Farby pozadia, textu a zvýraznenia."
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean."
+msgstr "Angličtina, nemčina, slovenčina, čeština, turečtina, arabčina (sprava doľava), japončina a kórejčina."
+
+msgid "First release: countdown block, <code>[bbexpo_countdown]</code> shortcode and classic widget."
+msgstr "Prvé vydanie: blok odpočítavania, krátky kód <code>[bbexpo_countdown]</code> a klasický widget."

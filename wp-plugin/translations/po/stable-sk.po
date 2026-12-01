@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sk\n"
+
+msgctxt "block keyword"
+msgid "event"
+msgstr "udalosť"
+
+msgctxt "block keyword"
+msgid "expo 2027"
+msgstr "expo 2027"
+
+msgctxt "block keyword"
+msgid "belgrade"
+msgstr "belehrad"
+
+msgctxt "block keyword"
+msgid "countdown"
+msgstr "odpočítavanie"
+
+msgctxt "block keyword"
+msgid "expo"
+msgstr "expo"
+
+msgctxt "block description"
+msgid "Days until Expo 2027 Belgrade opens (15 May 2027), or days left while it runs. Eight languages."
+msgstr "Dni do otvorenia Expo 2027 Belehrad (15. mája 2027), alebo zostávajúce dni počas jeho konania. Osem jazykov."
+
+msgctxt "block title"
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown pre Expo 2027 Belehrad"
+
+msgid "Off by default. The countdown works exactly the same either way."
+msgstr "Predvolene vypnuté. Odpočítavanie funguje rovnako v oboch prípadoch."
+
+msgid "Credit link"
+msgstr "Odkaz na autora"
+
+msgid "Accent colour"
+msgstr "Farba zvýraznenia"
+
+msgid "Text colour"
+msgstr "Farba textu"
+
+msgid "Background colour"
+msgstr "Farba pozadia"
+
+msgid "Countdown settings"
+msgstr "Nastavenia odpočítavania"
+
+msgid "Leave blank for the default."
+msgstr "Nechajte prázdne pre predvolenú hodnotu."
+
+msgid "Hex value such as"
+msgstr "Hodnota hex, napríklad"
+
+msgid "Optional and off by default. The countdown works exactly the same either way."
+msgstr "Voliteľné a predvolene vypnuté. Odpočítavanie funguje rovnako v oboch prípadoch."
+
+msgid "Show a small \"Countdown by BelgradeBest\" link"
+msgstr "Zobraziť malý odkaz „Countdown by BelgradeBest“"
+
+msgid "Accent colour (hex, blank for the default)"
+msgstr "Farba zvýraznenia (hex, prázdne pre predvolenú)"
+
+msgid "Text colour (hex, blank for the default)"
+msgstr "Farba textu (hex, prázdne pre predvolenú)"
+
+msgid "Background colour (hex, blank for the default)"
+msgstr "Farba pozadia (hex, prázdne pre predvolenú)"
+
+msgid "Same as the site (English if not available)"
+msgstr "Rovnaký ako web (angličtina, ak nie je k dispozícii)"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Title (optional)"
+msgstr "Nadpis (voliteľné)"
+
+msgid "Days until Expo 2027 Belgrade opens, or days left while it runs."
+msgstr "Dni do otvorenia Expo 2027 Belehrad, alebo zostávajúce dni počas jeho konania."
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking."
+msgstr "Živé odpočítavanie do Expo 2027 Belehrad (15. mája – 15. augusta 2027) v ôsmich jazykoch. Blok, krátky kód a klasický widget. Žiadne externé požiadavky, žiadne cookies, žiadne sledovanie."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown pre Expo 2027 Belehrad"

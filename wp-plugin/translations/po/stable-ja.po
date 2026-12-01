@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgctxt "block keyword"
+msgid "event"
+msgstr "イベント"
+
+msgctxt "block keyword"
+msgid "expo 2027"
+msgstr "expo 2027"
+
+msgctxt "block keyword"
+msgid "belgrade"
+msgstr "ベオグラード"
+
+msgctxt "block keyword"
+msgid "countdown"
+msgstr "カウントダウン"
+
+msgctxt "block keyword"
+msgid "expo"
+msgstr "万博"
+
+msgctxt "block description"
+msgid "Days until Expo 2027 Belgrade opens (15 May 2027), or days left while it runs. Eight languages."
+msgstr "2027年ベオグラード国際博覧会の開幕（2027年5月15日）までの日数、または開催中は閉幕までの残り日数。8言語に対応。"
+
+msgctxt "block title"
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest 2027年ベオグラード万博カウントダウン"
+
+msgid "Off by default. The countdown works exactly the same either way."
+msgstr "既定ではオフです。オンでもオフでもカウントダウンはまったく同じように動作します。"
+
+msgid "Credit link"
+msgstr "クレジットリンク"
+
+msgid "Accent colour"
+msgstr "アクセントカラー"
+
+msgid "Text colour"
+msgstr "文字色"
+
+msgid "Background colour"
+msgstr "背景色"
+
+msgid "Countdown settings"
+msgstr "カウントダウンの設定"
+
+msgid "Leave blank for the default."
+msgstr "空白にすると既定値になります。"
+
+msgid "Hex value such as"
+msgstr "16進数の値。例："
+
+msgid "Optional and off by default. The countdown works exactly the same either way."
+msgstr "任意で、既定ではオフです。オンでもオフでもカウントダウンはまったく同じように動作します。"
+
+msgid "Show a small \"Countdown by BelgradeBest\" link"
+msgstr "小さな「Countdown by BelgradeBest」リンクを表示する"
+
+msgid "Accent colour (hex, blank for the default)"
+msgstr "アクセントカラー（16進数、空白で既定値）"
+
+msgid "Text colour (hex, blank for the default)"
+msgstr "文字色（16進数、空白で既定値）"
+
+msgid "Background colour (hex, blank for the default)"
+msgstr "背景色（16進数、空白で既定値）"
+
+msgid "Same as the site (English if not available)"
+msgstr "サイトの言語と同じ（未対応の場合は英語）"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Title (optional)"
+msgstr "タイトル（任意）"
+
+msgid "Days until Expo 2027 Belgrade opens, or days left while it runs."
+msgstr "2027年ベオグラード国際博覧会の開幕までの日数、または開催中は閉幕までの残り日数。"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking."
+msgstr "2027年ベオグラード国際博覧会（2027年5月15日～8月15日）までのライブカウントダウンを8言語で表示します。ブロック、ショートコード、クラシックウィジェットに対応。外部リクエスト、Cookie、トラッキングは一切ありません。"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest 2027年ベオグラード万博カウントダウン"

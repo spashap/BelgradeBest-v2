@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgctxt "block keyword"
+msgid "event"
+msgstr "etkinlik"
+
+msgctxt "block keyword"
+msgid "expo 2027"
+msgstr "expo 2027"
+
+msgctxt "block keyword"
+msgid "belgrade"
+msgstr "belgrad"
+
+msgctxt "block keyword"
+msgid "countdown"
+msgstr "geri sayım"
+
+msgctxt "block keyword"
+msgid "expo"
+msgstr "expo"
+
+msgctxt "block description"
+msgid "Days until Expo 2027 Belgrade opens (15 May 2027), or days left while it runs. Eight languages."
+msgstr "Expo 2027 Belgrad'ın açılmasına (15 Mayıs 2027) kalan günler veya Expo sürerken kalan günler. Sekiz dil."
+
+msgctxt "block title"
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Expo 2027 Belgrad Geri Sayımı"
+
+msgid "Off by default. The countdown works exactly the same either way."
+msgstr "Varsayılan olarak kapalı. Geri sayım her iki durumda da tamamen aynı çalışır."
+
+msgid "Credit link"
+msgstr "Atıf bağlantısı"
+
+msgid "Accent colour"
+msgstr "Vurgu rengi"
+
+msgid "Text colour"
+msgstr "Metin rengi"
+
+msgid "Background colour"
+msgstr "Arka plan rengi"
+
+msgid "Countdown settings"
+msgstr "Geri sayım ayarları"
+
+msgid "Leave blank for the default."
+msgstr "Varsayılan için boş bırakın."
+
+msgid "Hex value such as"
+msgstr "Hex değeri, örneğin"
+
+msgid "Optional and off by default. The countdown works exactly the same either way."
+msgstr "İsteğe bağlı ve varsayılan olarak kapalı. Geri sayım her iki durumda da tamamen aynı çalışır."
+
+msgid "Show a small \"Countdown by BelgradeBest\" link"
+msgstr "Küçük bir \"Countdown by BelgradeBest\" bağlantısı göster"
+
+msgid "Accent colour (hex, blank for the default)"
+msgstr "Vurgu rengi (hex, varsayılan için boş bırakın)"
+
+msgid "Text colour (hex, blank for the default)"
+msgstr "Metin rengi (hex, varsayılan için boş bırakın)"
+
+msgid "Background colour (hex, blank for the default)"
+msgstr "Arka plan rengi (hex, varsayılan için boş bırakın)"
+
+msgid "Same as the site (English if not available)"
+msgstr "Siteyle aynı (yoksa İngilizce)"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Title (optional)"
+msgstr "Başlık (isteğe bağlı)"
+
+msgid "Days until Expo 2027 Belgrade opens, or days left while it runs."
+msgstr "Expo 2027 Belgrad'ın açılmasına kalan günler veya Expo sürerken kalan günler."
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking."
+msgstr "Expo 2027 Belgrad'a (15 Mayıs – 15 Ağustos 2027) sekiz dilde canlı geri sayım. Blok, kısa kod ve klasik bileşen. Harici istek yok, çerez yok, izleme yok."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Expo 2027 Belgrad Geri Sayımı"

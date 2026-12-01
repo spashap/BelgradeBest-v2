@@ -1,0 +1,89 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgctxt "block keyword"
+msgid "event"
+msgstr "veranstaltung"
+
+msgctxt "block keyword"
+msgid "expo 2027"
+msgstr "expo 2027"
+
+msgctxt "block keyword"
+msgid "belgrade"
+msgstr "belgrad"
+
+msgctxt "block keyword"
+msgid "countdown"
+msgstr "countdown"
+
+msgctxt "block keyword"
+msgid "expo"
+msgstr "expo"
+
+msgctxt "block description"
+msgid "Days until Expo 2027 Belgrade opens (15 May 2027), or days left while it runs. Eight languages."
+msgstr "Tage bis zur Eröffnung der Expo 2027 Belgrad (15. Mai 2027) oder verbleibende Tage, solange sie läuft. Acht Sprachen."
+
+msgctxt "block title"
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown für die Expo 2027 Belgrad"
+
+msgid "Off by default. The countdown works exactly the same either way."
+msgstr "Standardmäßig aus. Der Countdown funktioniert in beiden Fällen genau gleich."
+
+msgid "Credit link"
+msgstr "Credit-Link"
+
+msgid "Accent colour"
+msgstr "Akzentfarbe"
+
+msgid "Text colour"
+msgstr "Textfarbe"
+
+msgid "Background colour"
+msgstr "Hintergrundfarbe"
+
+msgid "Countdown settings"
+msgstr "Countdown-Einstellungen"
+
+msgid "Leave blank for the default."
+msgstr "Leer lassen für den Standard."
+
+msgid "Hex value such as"
+msgstr "Hex-Wert wie"
+
+msgid "Optional and off by default. The countdown works exactly the same either way."
+msgstr "Optional und standardmäßig aus. Der Countdown funktioniert in beiden Fällen genau gleich."
+
+msgid "Show a small \"Countdown by BelgradeBest\" link"
+msgstr "Kleinen Link „Countdown by BelgradeBest“ anzeigen"
+
+msgid "Accent colour (hex, blank for the default)"
+msgstr "Akzentfarbe (Hex, leer lassen für den Standard)"
+
+msgid "Text colour (hex, blank for the default)"
+msgstr "Textfarbe (Hex, leer lassen für den Standard)"
+
+msgid "Background colour (hex, blank for the default)"
+msgstr "Hintergrundfarbe (Hex, leer lassen für den Standard)"
+
+msgid "Same as the site (English if not available)"
+msgstr "Wie die Website (Englisch, falls nicht verfügbar)"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Title (optional)"
+msgstr "Titel (optional)"
+
+msgid "Days until Expo 2027 Belgrade opens, or days left while it runs."
+msgstr "Tage bis zur Eröffnung der Expo 2027 Belgrad oder verbleibende Tage, solange sie läuft."
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking."
+msgstr "Ein Live-Countdown zur Expo 2027 Belgrad (15. Mai – 15. August 2027) in acht Sprachen. Block, Shortcode und klassisches Widget. Keine externen Anfragen, keine Cookies, kein Tracking."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Countdown für die Expo 2027 Belgrad"

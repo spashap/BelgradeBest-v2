@@ -19,6 +19,26 @@ const LANGS = ["de", "sk", "cs", "tr", "ar", "ja", "ko"];
 const PROJECTS = { "stable-readme": "readme", stable: "code" };
 const CHECK = process.argv.includes("--check");
 
+// Plugin-header strings in the "stable" project. URLs and the author name stay
+// untranslated (WordPress then shows the original). The header Description is
+// readme passage 1 plus one sentence, so it is built from the reviewed passage.
+const KEEP = new Set(["https://belgradebest.com", "https://belgradebest.com/expo-2027/countdown", "BelgradeBest"]);
+const PLACES = {
+  de: "Block, Shortcode und klassisches Widget.",
+  sk: "Blok, krátky kód a klasický widget.",
+  cs: "Blok, shortcode a klasický widget.",
+  tr: "Blok, kısa kod ve klasik bileşen.",
+  ar: "مكوّن ورمز قصير وودجت كلاسيكي.",
+  ja: "ブロック、ショートコード、クラシックウィジェットに対応。",
+  ko: "블록, 쇼트코드, 클래식 위젯을 지원합니다.",
+};
+const HEADER_DESC = "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking.";
+const headerDesc = (lang, readme1) => {
+  const m = /^(.*[.。])\s*([^.。]+[.。])$/s.exec(readme1); // before the last sentence
+  const sep = lang === "ja" ? "" : " ";
+  return m[1] + sep + PLACES[lang] + sep + m[2];
+};
+
 const en = {
   readme: JSON.parse(fs.readFileSync(path.join(DIR, "readme-segments.en.json"), "utf8")),
   code: JSON.parse(fs.readFileSync(path.join(DIR, "code-strings.en.json"), "utf8")),
@@ -80,13 +100,14 @@ for (const lang of LANGS) {
     if (src.length !== dst.length) throw new Error(`${lang}.${kind}: ${dst.length} strings, expected ${src.length}`);
     const byNorm = new Map(src.map((s, i) => [norm(s), dst[i]]));
     const byBare = new Map(src.map((s, i) => [bare(s), dst[i]]));
+    if (kind === "code") byNorm.set(norm(HEADER_DESC), headerDesc(lang, tr.readme[1]));
     let pos;
     try { pos = await originals(project, lang); } catch (e) { console.log(`✗ ${e.message}`); problems++; continue; }
     const out = [`msgid ""`, `msgstr ""`, `"Content-Type: text/plain; charset=UTF-8\\n"`, `"Language: ${lang}\\n"`, ""];
     const missed = [];
     let hit = 0;
     for (const e of pos) {
-      if (e.msgid === "") continue;
+      if (e.msgid === "" || KEEP.has(e.msgid)) continue;
       const t = byNorm.get(norm(e.msgid)) ?? byBare.get(bare(e.msgid));
       if (!t) { missed.push(e.msgid); continue; }
       hit++;

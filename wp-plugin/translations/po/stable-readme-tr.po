@@ -1,0 +1,115 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgid "A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. No external requests, no cookies, no tracking."
+msgstr "Expo 2027 Belgrad'a (15 Mayıs – 15 Ağustos 2027) sekiz dilde canlı geri sayım. Harici istek yok, çerez yok, izleme yok."
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade"
+msgstr "BelgradeBest Expo 2027 Belgrad Geri Sayımı"
+
+msgid "Not from the settings, but language requests are welcome in the support forum."
+msgstr "Ayarlardan olmaz, ancak dil istekleri destek forumunda memnuniyetle karşılanır."
+
+msgid "No. It is off by default and the countdown is identical either way. If you turn it on, the link opens the BelgradeBest Expo guide (in German, Slovak or Czech for those languages, otherwise in English) and carries <code>rel=\"nofollow\"</code>."
+msgstr "Hayır. Varsayılan olarak kapalıdır ve geri sayım her iki durumda da aynıdır. Açarsanız bağlantı, BelgradeBest Expo rehberini açar (Almanca, Slovakça veya Çekçe için o dillerde, diğer durumlarda İngilizce) ve <code>rel=\"nofollow\"</code> taşır."
+
+msgid "Example: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+msgstr "Örnek: <code>[bbexpo_countdown lang=\"de\" bg=\"#ffffff\" accent=\"#0055a4\"]</code>"
+
+msgid "lang (auto or a language code), <code>bg</code>, <code>fg</code> and <code>accent</code> (hex colours) and <code>credit</code> (yes or no)."
+msgstr "<code>lang</code> (auto veya bir dil kodu), <code>bg</code>, <code>fg</code> ve <code>accent</code> (hex renkler) ile <code>credit</code> (yes veya no)."
+
+msgid "Leave the language on \"Same as the site\" and the countdown uses your site language if it is one of the eight, otherwise English. To fix a language, choose it in the block sidebar or the classic widget, or use the shortcode's <code>lang</code> attribute: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> or <code>ko</code>."
+msgstr "Dili \"Siteyle aynı\" olarak bırakırsanız geri sayım, site diliniz sekiz dilden biriyse onu, değilse İngilizceyi kullanır. Bir dili sabitlemek için blok kenar çubuğunda veya klasik bileşende seçin ya da kısa kodun <code>lang</code> özniteliğini kullanın: <code>en</code>, <code>de</code>, <code>sk</code>, <code>cs</code>, <code>tr</code>, <code>ar</code>, <code>ja</code> veya <code>ko</code>."
+
+msgid "No. Everything the countdown needs is in the plugin. It makes no requests to any other site, sets no cookies and stores nothing."
+msgstr "Hayır. Geri sayımın ihtiyaç duyduğu her şey eklentinin içindedir. Başka hiçbir siteye istek yapmaz, çerez bırakmaz ve hiçbir şey saklamaz."
+
+msgid "Before the opening it counts the days until 15 May 2027. From 15 May to 15 August 2027 it counts the days left, including the current day. After 15 August 2027 it shows that the Expo has ended. Days are counted in your site's timezone, and the visitor's own calendar day after the page loads."
+msgstr "Açılıştan önce 15 Mayıs 2027'ye kalan günleri sayar. 15 Mayıs ile 15 Ağustos 2027 arasında, içinde bulunulan gün dahil kalan günleri sayar. 15 Ağustos 2027'den sonra Expo'nun sona erdiğini gösterir. Günler sitenizin saat dilimine göre, sayfa yüklendikten sonra ise ziyaretçinin kendi takvim gününe göre sayılır."
+
+msgid "Can I add another language?"
+msgstr "Başka bir dil ekleyebilir miyim?"
+
+msgid "Is the credit link required?"
+msgstr "Atıf bağlantısı zorunlu mu?"
+
+msgid "What are the shortcode attributes?"
+msgstr "Kısa kod öznitelikleri nelerdir?"
+
+msgid "How do I choose the language?"
+msgstr "Dili nasıl seçerim?"
+
+msgid "Does it contact any server or track visitors?"
+msgstr "Herhangi bir sunucuyla iletişim kuruyor mu veya ziyaretçileri izliyor mu?"
+
+msgid "Which dates does it count to?"
+msgstr "Hangi tarihlere kadar sayıyor?"
+
+msgid "For a sidebar, go to Appearance → Widgets and add either the block or the classic widget, whichever your theme supports."
+msgstr "Kenar çubuğu için Görünüm → Bileşenler bölümüne gidin ve temanızın desteklediğine göre bloğu veya klasik bileşeni ekleyin."
+
+msgid "Edit any post or page and add the <strong>BelgradeBest Countdown for Expo 2027 Belgrade</strong> block."
+msgstr "Herhangi bir yazıyı veya sayfayı düzenleyin ve <strong>BelgradeBest Expo 2027 Belgrad Geri Sayımı</strong> bloğunu ekleyin."
+
+msgid "Activate it through the Plugins screen."
+msgstr "Eklentiler ekranından etkinleştirin."
+
+msgid "Install the plugin through Plugins → Add New, or upload the plugin folder to <code>/wp-content/plugins/</code>."
+msgstr "Eklentiyi Eklentiler → Yeni ekle bölümünden yükleyin veya eklenti klasörünü <code>/wp-content/plugins/</code> dizinine yükleyin."
+
+msgid "This plugin is made by BelgradeBest, an independent travel guide to Belgrade. It is not affiliated with or endorsed by the organisers of Expo 2027 Belgrade or the Bureau International des Expositions."
+msgstr "Bu eklenti, Belgrad için bağımsız bir seyahat rehberi olan BelgradeBest tarafından hazırlanmıştır. Expo 2027 Belgrad organizatörleriyle veya Bureau International des Expositions ile bağlantısı yoktur ve onlar tarafından onaylanmamıştır."
+
+msgid "There is a setting to show a small \"Countdown by BelgradeBest\" link under the countdown. It is <strong>off by default</strong>, and the countdown works exactly the same whether it is on or off."
+msgstr "Geri sayımın altında küçük bir \"Countdown by BelgradeBest\" bağlantısı göstermek için bir ayar vardır. Bu ayar <strong>varsayılan olarak kapalıdır</strong> ve ayar açık da olsa kapalı da olsa geri sayım tamamen aynı çalışır."
+
+msgid "<strong>Credit link is optional</strong>"
+msgstr "<strong>Atıf bağlantısı isteğe bağlı</strong>"
+
+msgid "The countdown is rendered on your server. A small stylesheet and a short script load only on pages that show the countdown; the script just recounts the days in the visitor's own calendar when a page cache serves an older copy of the page. The plugin makes no external requests, sets no cookies, stores no data and adds no settings page."
+msgstr "Geri sayım sunucunuzda oluşturulur. Küçük bir stil dosyası ve kısa bir betik yalnızca geri sayımı gösteren sayfalarda yüklenir; betik, sayfa önbelleği sayfanın eski bir kopyasını sunduğunda günleri ziyaretçinin kendi takvimine göre yeniden sayar. Eklenti harici istek yapmaz, çerez bırakmaz, veri saklamaz ve ayar sayfası eklemez."
+
+msgid "<strong>Light and private</strong>"
+msgstr "<strong>Hafif ve gizliliğe saygılı</strong>"
+
+msgid "Background, text and accent colours accept any hex value. An invalid value falls back to the default colour, so a typo can never break your page."
+msgstr "Arka plan, metin ve vurgu renkleri herhangi bir onaltılık (hex) değeri kabul eder. Geçersiz bir değer varsayılan renge döner, böylece bir yazım hatası sayfanızı asla bozamaz."
+
+msgid "<strong>Matches your theme</strong>"
+msgstr "<strong>Temanıza uyar</strong>"
+
+msgid "<strong>Three ways to place it</strong>"
+msgstr "<strong>Yerleştirmenin üç yolu</strong>"
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic, Japanese and Korean. By default the countdown follows your site's language and falls back to English; you can also pick a language per block, so a German page on an English site can show a German countdown. Arabic is laid out right to left, and Slovak and Czech use the correct plural for one, two to four, and five or more days."
+msgstr "İngilizce, Almanca, Slovakça, Çekçe, Türkçe, Arapça, Japonca ve Korece. Geri sayım varsayılan olarak sitenizin diline uyar, bulunamazsa İngilizceye döner; ayrıca blok başına dil seçebilirsiniz, böylece İngilizce bir sitedeki Almanca bir sayfa Almanca geri sayım gösterebilir. Arapça sağdan sola dizilir; Slovakça ve Çekçe bir, iki ila dört ve beş veya daha fazla gün için doğru çoğul biçimini kullanır."
+
+msgid "<strong>Eight languages</strong>"
+msgstr "<strong>Sekiz dil</strong>"
+
+msgid "BelgradeBest Countdown for Expo 2027 Belgrade adds a small card to any post, page or sidebar that counts the days until the world expo in Belgrade, Serbia opens on 15 May 2027. While the Expo runs it shows the days left until it closes on 15 August 2027, and afterwards it says the Expo has ended. You set it up once and never touch it again."
+msgstr "BelgradeBest Expo 2027 Belgrad Geri Sayımı, herhangi bir yazıya, sayfaya veya kenar çubuğuna, Sırbistan'ın Belgrad kentindeki dünya fuarının 15 Mayıs 2027'de açılmasına kalan günleri sayan küçük bir kart ekler. Expo sürerken 15 Ağustos 2027'de kapanmasına kalan günleri gösterir, sonrasında ise Expo'nun sona erdiğini belirtir. Bir kez kurarsınız, bir daha dokunmanız gerekmez."
+
+msgid "<strong>Classic widget:</strong> a \"BelgradeBest Countdown for Expo 2027 Belgrade\" widget for themes that still use classic sidebars."
+msgstr "<strong>Klasik bileşen:</strong> hâlâ klasik kenar çubukları kullanan temalar için \"BelgradeBest Expo 2027 Belgrad Geri Sayımı\" bileşeni."
+
+msgid "<strong>Shortcode:</strong> <code>[bbexpo_countdown]</code> anywhere shortcodes run, including page builders with a shortcode element."
+msgstr "<strong>Kısa kod:</strong> <code>[bbexpo_countdown]</code>, kısa kodların çalıştığı her yerde, kısa kod öğesi bulunan sayfa oluşturucular dahil."
+
+msgid "<strong>Block editor:</strong> search for \"Expo 2027\" in the block inserter. Language and colours are in the block sidebar, with a live preview."
+msgstr "<strong>Blok düzenleyici:</strong> blok ekleyicide \"Expo 2027\" arayın. Dil ve renkler, canlı önizlemeyle birlikte blok kenar çubuğundadır."
+
+msgid "Optional credit link, off by default."
+msgstr "İsteğe bağlı atıf bağlantısı, varsayılan olarak kapalı."
+
+msgid "Background, text and accent colours."
+msgstr "Arka plan, metin ve vurgu renkleri."
+
+msgid "English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean."
+msgstr "İngilizce, Almanca, Slovakça, Çekçe, Türkçe, Arapça (sağdan sola), Japonca ve Korece."
+
+msgid "First release: countdown block, <code>[bbexpo_countdown]</code> shortcode and classic widget."
+msgstr "İlk sürüm: geri sayım bloğu, <code>[bbexpo_countdown]</code> kısa kodu ve klasik bileşen."

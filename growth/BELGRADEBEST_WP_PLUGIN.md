@@ -115,8 +115,13 @@ WordPress.org also has a page in each language for every plugin (de., sk., cs., 
      - They are stored in `wp-plugin/translations/<lang>.json`.
      - Translated with Sonnet, reviewed by Fable, all fixes applied, and checked mechanically: tags, code samples, brand name and dates are all intact.
      - The review's one real error is fixed: the Arabic readme had translated the literal value `auto`.
-   - **Waiting for WordPress:** translate.wordpress.org creates the projects a few hours after the directory import. Until then its project pages return 404.
-   - **When they exist:**
+   - **Imported 1 Dec 2026 (BB-CHG-0075).**
+     - All 7 languages: 37 readme strings and 26 interface strings each, status "waiting".
+     - The German set also went into **German (Formal)**, because it uses "Sie" and the main German locale uses "du". If the German editors reject "Sie" in the main locale, a "du" version is the fix.
+     - Left untranslated on purpose: the two plugin-header URLs and the author name "BelgradeBest".
+     - The header Description is built from readme passage 1 plus one sentence per language ("Block, shortcode and classic widget."), in `build-po.mjs`.
+   - **Next:** each language's editors approve the strings. Once a language is approved, its readme appears on that language's WordPress.org (e.g. de.wordpress.org/plugins/…). To speed it up, post a PTE request on make.wordpress.org/polyglots.
+   - **How it was done:**
      1. `node wp-plugin/translations/build-po.mjs` downloads the exact originals and writes 14 `.po` files to `wp-plugin/translations/po/`. It reports any string it can't match instead of guessing.
      2. You sign in at translate.wordpress.org in the built-in browser. I upload each file with "Import Translations" on the project page for that language.
      3. The imported strings start out as "waiting". A language team's editor approves them, or you become editor for this plugin through a "PTE request" post on make.wordpress.org/polyglots.
