@@ -21,6 +21,8 @@ import LABELS from "../../data/countdown-labels.json";
 const LANG_LIST = Object.entries(LABELS.languages).map(([code, l]) => ({ code, name: l.name }));
 const PATH = "/expo-2027/countdown";
 
+// WordPress.org listing of the same countdown (approved 28 Nov 2026).
+const WP_PLUGIN_URL = "https://wordpress.org/plugins/belgradebest-countdown-for-expo-2027-belgrade/";
 const EMBED = `<div data-bb-expo-countdown></div>
 <script src="${SITE.origin}/widgets/expo-countdown.js" async><\/script>`;
 
@@ -68,7 +70,13 @@ const schemas: object[] = [
     <SectionHead title="Add it to your site" intro="Copy the two lines below and paste them where the countdown should appear." />
     <Snippet label="Embed code" code={EMBED} />
     <ul>
-      <li><strong>WordPress:</strong> add a <em>Custom HTML</em> block and paste the code.</li>
+      <li>
+        <strong>WordPress:</strong> install the free plugin{" "}
+        <a href={WP_PLUGIN_URL} rel="noopener">BelgradeBest Countdown for Expo 2027 Belgrade</a>{" "}
+        from the WordPress plugin directory (Plugins → Add New, search "Expo 2027 Belgrade"). It adds a
+        block, a <code>[bbexpo_countdown]</code> shortcode and a classic sidebar widget, in the same
+        eight languages, with no external requests. Or add a <em>Custom HTML</em> block and paste the code.
+      </li>
       <li><strong>Wix / Squarespace:</strong> use the <em>Embed HTML / Code</em> element and paste the code.</li>
       <li><strong>Any other site:</strong> paste it into the page's HTML — it works anywhere plain HTML works.</li>
     </ul>

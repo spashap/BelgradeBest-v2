@@ -21,6 +21,14 @@
     - shows the change list and waits for Enter;
     - commits, then tags `1.0.0`.
   - A dry run on 28 Nov, which stopped before the commit, showed exactly the 12 plugin files and 2 icons.
+- **Published 1 Dec 2026** (SVN r3836864: trunk, tag 1.0.0, icons).
+  - **How it was published:**
+    - I prepared the working copy.
+    - You committed with `wp-plugin\svn-commit.ps1`, which reads the password from a temporary `.env` that you deleted afterwards.
+  - **The SVN password is separate from your WordPress.org login,** because the account uses an authenticator app. Generate a new one under Account & Security whenever you need it.
+- **Site links (1 Dec, BB-CHG-0074):**
+  - `/expo-2027/countdown` offers the plugin on its WordPress line.
+  - `/de/expo-2027` links the German directory page.
 - **The DNS TXT record** `wordpressorg-litocreative-verification` is no longer needed after approval. Leaving it in place does no harm.
 
 ## Review round 1 (email of 27 Nov) and the fix

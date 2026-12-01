@@ -1,14 +1,15 @@
-WordPress plugin approved: SVN publish script and directory icons
+Countdown page and German Expo hub: link the WordPress plugin
 
-WordPress.org approved "BelgradeBest Countdown for Expo 2027 Belgrade"
-on 28 Nov 2026 (slug belgradebest-countdown-for-expo-2027-belgrade).
+The plugin "BelgradeBest Countdown for Expo 2027 Belgrade" is live in
+the WordPress.org directory.
 
-- wp-plugin/svn-publish.ps1: the owner runs it with his SVN password.
-  It checks the build, checks out to C:\projects\wporg-svn\<slug>,
-  mirrors the plugin into trunk/ and the icons into assets/, shows
-  the change list, commits, then tags the Stable tag version.
-- wp-plugin/wporg-assets: 128 and 256 px icons from the site's B mark.
-- Guide: approval status and publish steps.
-- Change log BB-CHG-0073.
+- /expo-2027/countdown: the WordPress line now offers the plugin
+  (block, shortcode, classic widget, same eight languages) before the
+  Custom HTML route.
+- /de/expo-2027: the "only in English" note mentions the plugin, with
+  a link to its German directory page.
+- wp-plugin/svn-commit.ps1: owner-run commit helper (password from a
+  temporary .env, never stored in the repo). Published as SVN r3836864.
+- Guide status updated; change log BB-CHG-0074.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
