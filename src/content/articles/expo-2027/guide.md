@@ -7,6 +7,7 @@ description: "Expo 2027 Belgrade visitor guide: how many days you need, what to 
 lede: "Belgrade hosts a Specialised Expo from 15 May to 15 August 2027 at Surčin. This is the visitor hub — how many days to plan, what to book first, when it's busiest, what's confirmed versus still unknown, and where to go next for tickets, getting there, and where to stay."
 heroLabel: "Expo 2027 complete guide / hero"
 heroAlt: "Expo 2027 and the Belgrade skyline at golden hour — the complete visitor guide"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-16"
 order: 2
 visible: true

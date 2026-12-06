@@ -7,6 +7,7 @@ description: "Vstupenky na Expo 2027 v Bělehradě stále nejsou v prodeji: plá
 lede: "Vstupenky na Expo 2027 v Bělehradě stále nejsou v prodeji a stále nemají zveřejněnou cenu. Pořadatelův vlastní tendr na tisk vstupenek počítal se zahájením prodeje 15. září 2026; toto datum v tichosti uplynulo a je to už druhý nedodržený termín – po ministrově slibu, že prodej začne 15. května 2026. Uplynul i třetí termín – 1. listopad 2026, začátek prodeje balíčků přes slovenské cestovní kanceláře – bez zveřejněného balíčku a bez ceny. Tato stránka sleduje, co je potvrzeno, co se posunulo a co zůstává neznámé."
 heroLabel: "Vstupenky na Expo 2027 / hero"
 heroAlt: "Vstup na Expo 2027 v Bělehradě při zlaté hodince"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-15"
 order: 6
 visible: true

@@ -31,6 +31,7 @@ Kurz gesagt:
 - **Kostenlos:** Nehmen Sie **Bus 72** bis Zeleni venac im Zentrum.
 - **Schnell und günstig, mit Platz fürs Gepäck:** Nehmen Sie den kostenpflichtigen **Minibus A1** zum Slavija-Platz, rund 400 RSD in bar.
 - **Von Tür zu Tür:** Nutzen Sie das **offizielle Taxi mit Festpreis-Voucher** des Flughafens, kurz Voucher-Taxi (Festpreis nach Zone, 3.500 RSD in die Altstadt) oder eine **Ride-Hail-App** wie Yandex Go oder [CarGo (EN)](/glossary/cargo). In Belgrad gibt es weder Uber noch Bolt.
+- **Empfang in der Ankunftshalle, Preis vor dem Flug fest:** ein [vorgebuchter Transfer](aff:go/airport-transfer), rund 34 € zum Platz der Republik (ein Angebot, Oktober 2026). Er kostet etwas mehr als das Voucher-Taxi; [wann er sich lohnt](#wann-lohnt-sich-ein-vorgebuchter-transfer).
 
 Eine direkte Bahnverbindung zwischen Flughafen und Stadt ist im Bau, fährt aber noch nicht.
 

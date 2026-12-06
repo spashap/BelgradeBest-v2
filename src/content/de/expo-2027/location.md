@@ -7,6 +7,7 @@ description: "Wo die Expo 2027 Belgrad liegt: das Gelände in Surčin, ~13,5 km 
 lede: "Die Expo 2027 liegt nicht im Zentrum von Belgrad. Sie entsteht auf freiem Gelände in Surčin am westlichen Stadtrand, etwa 13,5 km vom Zentrum und 5 km vom Flughafen Nikola Tesla entfernt. Eine Straßenadresse gibt es noch nicht. Diese Seite erklärt deshalb, wo das Gelände liegt, was es umgibt, wie groß es ist und wie Sie hinkommen — und kennzeichnet, was bestätigt und was nur angekündigt ist."
 heroLabel: "Expo-2027-Gelände in Surčin, Luftaufnahme"
 heroAlt: "Luftaufnahme der flachen Ebene von Surčin am westlichen Stadtrand von Belgrad, wo der Expo-2027-Bezirk entsteht"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-15"
 order: 5
 visible: true

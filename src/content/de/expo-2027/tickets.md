@@ -7,6 +7,7 @@ description: "Expo-2027-Tickets Belgrad sind weiterhin nicht im Verkauf: Der fü
 lede: "Tickets für die Expo 2027 Belgrad sind weiterhin nicht im Verkauf, und es gibt weiterhin keinen veröffentlichten Preis. Die eigene Druckausschreibung des Veranstalters sah den Verkaufsstart für den 15. September 2026 vor; dieses Datum ist inzwischen kommentarlos verstrichen – nach dem Versprechen eines Ministers für den 15. Mai 2026 bereits das zweite verschobene Startdatum. Auch ein dritter Termin – der 1. November 2026 für Paketverkäufe über slowakische Reisebüros – ist ohne veröffentlichtes Paket und ohne Preis verstrichen. Diese Seite verfolgt, was bestätigt ist, was sich verschoben hat und was noch unbekannt ist."
 heroLabel: "Expo-2027-Tickets / Hero"
 heroAlt: "Der Eingang zur Expo 2027 in Belgrad zur goldenen Stunde"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-15"
 order: 6
 visible: true

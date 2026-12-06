@@ -98,7 +98,7 @@ Ja, und genau über diese Regel stolpern Besucher. Jeder Ausländer muss seine *
 
 Der Nachweis ist eine weiße Karte (*bela karta*), die zeigt, dass Sie an einer bestimmten Adresse gemeldet sind.
 
-**In einem Hotel merken Sie davon nichts.** Hotels, Hostels und registrierte Apartments erledigen das beim Check-in, und Sie müssen selten zur Polizei. Wenn Sie sich gar nicht darum kümmern möchten, ist eine registrierte Unterkunft die einfache Antwort: siehe [Unterkunft in Belgrad (EN)](/where-to-stay).
+**In einem Hotel merken Sie davon nichts.** Hotels, Hostels und registrierte Apartments erledigen das beim Check-in, und Sie müssen selten zur Polizei. Wenn Sie sich gar nicht darum kümmern möchten, ist eine registrierte Unterkunft die einfache Antwort: siehe [Unterkunft in Belgrad](/de/where-to-stay/where-to-stay-in-belgrade).
 
 **In einer Privatwohnung vorher nachfragen.** Wenn Sie in einer Privatwohnung, bei Freunden oder Verwandten oder in einer nicht registrierten Mietunterkunft übernachten, muss der Gastgeber Sie binnen 24 Stunden bei der örtlichen Polizeistation anmelden, oder Sie gehen selbst hin. Manche Kurzzeitvermieter kümmern sich nicht darum, sodass Gäste nicht angemeldet sind, ohne es zu merken. Fragen Sie den Gastgeber vor der Buchung, ob er Sie anmelden wird, und achten Sie darauf, dass Sie die weiße Karte erhalten.
 
@@ -118,7 +118,7 @@ Sobald Sie am Flughafen Belgrad durch die Grenzkontrolle sind, stehen praktische
 
 - **In die Stadt kommen:** ein kostenloser Bus, ein Minibus für 400 Dinar oder ein Taxi zum Festpreis. Unser [Ratgeber vom Flughafen in die Stadt](/de/plan-your-trip/airport-to-city) vergleicht sie, mit der jeweiligen Bezahlweise.
 - **Bargeld:** Für den Minibus brauchen Sie Dinar, und die Wechselkurse am Flughafen sind schlecht. Siehe [Geld in Belgrad (EN)](/plan-your-trip/money).
-- **Ein Bett, das Sie anmeldet:** [Unterkunft in Belgrad (EN)](/where-to-stay) vergleicht die Stadtviertel.
+- **Ein Bett, das Sie anmeldet:** [Unterkunft in Belgrad](/de/where-to-stay/where-to-stay-in-belgrade) vergleicht die Stadtviertel.
 
 ## Was noch unklar ist
 

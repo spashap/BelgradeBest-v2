@@ -7,6 +7,7 @@ description: "Programm und Themen der Expo 2027 Belgrad: Pavillons, Nationaltage
 lede: "Das Motto der Expo 2027 — Play for Humanity: Sport and Music for All (Spiel für die Menschheit: Sport und Musik für alle) — gibt den Rahmen für das offizielle Programm vor. Diese Seite ist Ihr Leitfaden zu allem, was geboten wird: die Pavillons und thematischen Bereiche, das Sport- und Musikprogramm, die Nationaltage sowie eine ehrliche Bestandsaufnahme dessen, welche Termine, Öffnungszeiten und Top-Acts noch nicht veröffentlicht sind."
 heroLabel: "Expo-2027-Programm / Hero"
 heroAlt: "Die Promenade der Expo 2027 in Belgrad zur goldenen Stunde — Sport, Musik und Spiel"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-20"
 order: 3
 visible: true

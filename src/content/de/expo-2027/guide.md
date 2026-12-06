@@ -7,6 +7,7 @@ description: "Besucherguide zur Expo 2027 in Belgrad, Serbien: wie viele Tage Si
 lede: "Belgrad ist vom 15. Mai bis 15. August 2027 Gastgeber einer Specialised Expo in Surčin. Dies ist der Besucher-Hub – wie viele Tage Sie einplanen sollten, was Sie zuerst buchen sollten, wann es am vollsten ist, was schon feststeht und was noch offen ist, und wohin es als Nächstes für Tickets, Anreise und Unterkunft geht."
 heroLabel: "Expo 2027 Komplettguide / Hero"
 heroAlt: "Die Expo 2027 und die Skyline von Belgrad im Abendlicht – der komplette Besucherguide"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-16"
 order: 2
 visible: true
@@ -17,7 +18,7 @@ isFaqCandidate: true
 linksTo:
   - "/plan-your-trip"
   - "/visit-belgrade"
-  - "/where-to-stay"
+  - "/expo-2027/where-to-stay-for-expo"
 faqs:
   - answer: "Unabhängige Einschätzungen empfehlen 2–3 Tage für die Expo selbst oder 4–5 Tage, wenn Sie sie mit einer Besichtigung Belgrads verbinden möchten. Ein Tag reicht, um das Gelände kennenzulernen; ein zweiter oder dritter erlaubt es, sich vertieft mit den Pavillons zu beschäftigen, einen National Day mitzuerleben und es ruhiger angehen zu lassen. Nutzen Sie die zusätzlichen Tage für die Stadt – die Festung, die Flüsse, das Nachtleben –, die die Veranstaltung überdauert."
     question: "Wie viele Tage brauche ich für die Expo 2027?"
@@ -40,7 +41,7 @@ unknowns: []
 
 **Kurzantwort für die Planung:** Belgrad ist vom **15. Mai bis 15. August 2027** Gastgeber einer [Specialised Expo (EN)](/glossary/specialised-expo) in **Surčin**, neben dem [Flughafen Nikola Tesla (EN)](/glossary/nikola-tesla-airport). Planen Sie für die Expo selbst **2–3 Tage** ein, oder **4–5 Tage**, um die Stadt mit einzubeziehen. **Klären Sie zuerst die Unterkunft**: Anders als Tickets, die noch nicht im Verkauf sind, lässt sie sich schon jetzt stornierbar buchen. Rechnen Sie damit, dass **die Eröffnungswoche und die Wochenenden am vollsten sind**. Alles Weitere unten – und auf den verlinkten Detailseiten – ist das Detail dahinter.
 
-Diese Seite ist der Besucher-Hub. Sie orientiert Sie und führt Sie dann zu den vertiefenden Seiten: [was eine Specialised Expo eigentlich ist](/de/expo-2027/what-is-it), [Anreise](/de/expo-2027/getting-there), [Tickets](/de/expo-2027/tickets), [teilnehmende Länder (EN)](/expo-2027/tracker) und [das Programm](/de/expo-2027/programme) – sowie die evergreen Belgrad-Bereiche [Unterkunft (EN)](/where-to-stay) und den praktischen Teil einer Reise unter [Reise planen (EN)](/plan-your-trip).
+Diese Seite ist der Besucher-Hub. Sie orientiert Sie und führt Sie dann zu den vertiefenden Seiten: [was eine Specialised Expo eigentlich ist](/de/expo-2027/what-is-it), [Anreise](/de/expo-2027/getting-there), [Tickets](/de/expo-2027/tickets), [teilnehmende Länder (EN)](/expo-2027/tracker) und [das Programm](/de/expo-2027/programme) – sowie die evergreen Belgrad-Bereiche [Unterkunft zur Expo](/de/expo-2027/where-to-stay-for-expo) und den praktischen Teil einer Reise unter [Reise planen (EN)](/plan-your-trip).
 
 ## Was ist die Expo 2027 Belgrad?
 
@@ -52,7 +53,7 @@ Eine „Specialised“ Expo ist kürzer und kompakter als die großen Universal-
 
 Das Expo-Gelände liegt in der Gemeinde Surčin, südwestlich der Belgrader Innenstadt, nahe dem Flughafen Nikola Tesla und der Save. Es ist rund 5 km vom Flughafen und etwa 13,5 km von der Innenstadt Belgrads entfernt. Das gesicherte Expo-Gelände umfasst 25 Hektar, während der weitere Komplex – einschließlich Dorf, Serviceeinrichtungen und Parkplätzen – 113 Hektar umfasst. (Planungsdokumente nennen für die kombinierte Zone aus Nationalstadion und Expo eine noch größere Zahl – rund 167 Hektar; die unterschiedlichen Angaben spiegeln das Kerngelände gegenüber dem weiter gefassten geplanten Komplex wider, nicht eine vereinheitlichte Gesamtzahl.) Der Komplex wurde vom spanischen Büro Fenwick Iribarren Architects geplant, dessen Entwurf die Grundlage von Serbiens erfolgreicher Bewerbung bildete; er umfasst ein neues Nationalstadion (Kapazität rund 52.000), ein Schwimmzentrum und das Expo-Dorf, verbunden durch eine zentrale begrünte Promenade. Unabhängige Quellen beschreiben das Gelände als in drei Hauptzonen gegliedert – internationale Pavillons, eine Themenzone sowie einen Bereich für Unternehmen und „Best Practices“ mit rund 45 modularen Holzpavillons –, wobei diese Aufteilung aus einem inoffiziellen Guide stammt und nicht von den Organisatoren.
 
-Da das Gelände direkt neben dem Flughafen liegt, kommen viele Besucher praktisch schon mittendrin an. Die zentrale Verkehrsgeschichte – die neue Bahnverbindung zwischen Flughafen, Stadt und Expo, die Elektrobus-Flotte und die realistischen Optionen für jetzt – behandeln wir weiter unten in einem eigenen Abschnitt sowie ausführlich auf unserer Seite [Anreise zur Expo 2027](/de/expo-2027/getting-there). Für die Fahrt vom Flughafen selbst siehe [Vom Flughafen in die Stadt (EN)](/plan-your-trip/airport-to-city).
+Da das Gelände direkt neben dem Flughafen liegt, kommen viele Besucher praktisch schon mittendrin an. Die zentrale Verkehrsgeschichte – die neue Bahnverbindung zwischen Flughafen, Stadt und Expo, die Elektrobus-Flotte und die realistischen Optionen für jetzt – behandeln wir weiter unten in einem eigenen Abschnitt sowie ausführlich auf unserer Seite [Anreise zur Expo 2027](/de/expo-2027/getting-there). Für die Fahrt vom Flughafen selbst siehe [Vom Flughafen in die Stadt](/de/plan-your-trip/airport-to-city).
 
 ## Wie viele Länder nehmen teil?
 
@@ -70,7 +71,7 @@ Das bedeutet: **Auf der Ticketseite gibt es derzeit nichts zu buchen**, was die 
 
 Es gibt kein angekündigtes Expo-spezifisches Visum oder eine Visumsbefreiung für gewöhnliche ausländische Besucher; ein „Expo-Visum“ existiert zwar, gilt aber nur für akkreditierte Teilnehmer und Personal, nicht für normale Besucher. Nur als allgemeiner Hintergrund: Serbien verfolgt seit Langem eine visafreie Politik für rund 90 Länder, und die meisten Besucher aus der EU, den USA und dem Vereinigten Königreich benötigen kein Visum. Nichts davon ist Expo-spezifisch. Prüfen Sie den Status Ihres eigenen Landes vor der Buchung beim [serbischen Außenministerium](https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime).
 
-Eine serbienspezifische Regel überrascht viele Besucher: Sie müssen sich innerhalb von **24 Stunden** nach Ankunft **registrieren lassen**. Hotels und registrierte Unterkünfte übernehmen das automatisch; private Gastgeber müssen Sie bei der Polizei anmelden. Das sowie Geld, SIM-Karten und die übrigen praktischen Details der ersten 24 Stunden finden Sie unter [Reise planen (EN)](/plan-your-trip) – konkret unter [Einreisebestimmungen und Registrierung (EN)](/plan-your-trip/visa-and-entry) und [Geld in Belgrad (EN)](/plan-your-trip/money). Visums- und Geldfragen behandeln wir dort; dieser Hub verweist nur dorthin.
+Eine serbienspezifische Regel überrascht viele Besucher: Sie müssen sich innerhalb von **24 Stunden** nach Ankunft **registrieren lassen**. Hotels und registrierte Unterkünfte übernehmen das automatisch; private Gastgeber müssen Sie bei der Polizei anmelden. Das sowie Geld, SIM-Karten und die übrigen praktischen Details der ersten 24 Stunden finden Sie unter [Reise planen (EN)](/plan-your-trip) – konkret unter [Einreisebestimmungen und Registrierung](/de/plan-your-trip/visa-and-entry) und [Geld in Belgrad (EN)](/plan-your-trip/money). Visums- und Geldfragen behandeln wir dort; dieser Hub verweist nur dorthin.
 
 ## Anreise: die Bahn, die Busse, und was man jetzt nutzen sollte
 
@@ -80,7 +81,7 @@ Die zentrale Verkehrsgeschichte ist eine neue Bahnverbindung zwischen Flughafen,
 
 Daneben soll Serbien Berichten zufolge eine Flotte von Elektrobussen beschaffen, um das Gelände in Surčin mit dem Flughafen, der Innenstadt und den umliegenden Gemeinden zu verbinden; die Flotte soll anschließend an den GSP Belgrad für den Regelbetrieb übergehen. Eigene Expo-Buslinien wurden angekündigt: vier Stadtlinien (EKSPO 2–5) ab dem 1. November 2026, eine Flughafenlinie ab dem 1. April 2027 und weitere ab dem 1. Mai 2027. Haltestellen, Tarife und eine Bestätigung, dass sie tatsächlich fahren, stehen noch aus; Details unter [Anreise zur Expo 2027](/de/expo-2027/getting-there). Der weiter gefasste Plan „Serbia 2027“ verweist zudem auf eine geplante Belgrader Metrolinie auf einem ähnlichen Korridor Zemun Polje–Flughafen–Expo sowie auf neue Brücken und Stationen – mehrjährige Vorhaben, bei denen sich Umfang und Zeitplan eher noch verschieben dürften als bei den Kern-Expo-Terminen.
 
-**Was man jetzt nutzen sollte:** Solange nichts davon bestätigt ist, planen Sie mit den bestehenden Flughafenbussen (Linien wie A1, 72 und 600), offiziellen Taxis, die am Voucher-Schalter am Flughafen gebucht werden, und dem regulären Stadtverkehr. Details zum Bau und zu den Optionen zwischen Flughafen und Gelände finden Sie in unserem [ausführlichen Anreise-Guide](/de/expo-2027/getting-there); für die Fahrt vom Flughafen [Vom Flughafen in die Stadt (EN)](/plan-your-trip/airport-to-city); und zur allgemeinen Orientierung [Sich in Belgrad fortbewegen (EN)](/plan-your-trip/getting-around).
+**Was man jetzt nutzen sollte:** Solange nichts davon bestätigt ist, planen Sie mit den bestehenden Flughafenbussen (Linien wie A1, 72 und 600), offiziellen Taxis, die am Voucher-Schalter am Flughafen gebucht werden, und dem regulären Stadtverkehr. Details zum Bau und zu den Optionen zwischen Flughafen und Gelände finden Sie in unserem [ausführlichen Anreise-Guide](/de/expo-2027/getting-there); für die Fahrt vom Flughafen [Vom Flughafen in die Stadt](/de/plan-your-trip/airport-to-city); und zur allgemeinen Orientierung [Sich in Belgrad fortbewegen (EN)](/plan-your-trip/getting-around).
 
 ## Was gibt es vor Ort, und ist es gut für Kinder?
 
@@ -98,13 +99,13 @@ Die Tageswerte sollte man genau lesen. Die Participants-FAQ modelliert im Schnit
 
 Das ist der Teil, bei dem Sie jetzt handeln sollten. Analysen weisen darauf hin, dass über vier Millionen Besucher in drei Monaten fast dem **Dreifachen von Belgrads normalem Jahres-Touristenvolumen** entsprächen – ein Vergleich, den man vorsichtig lesen sollte, denn Expo-*Besuche* umfassen Einwohner, Tagesgäste und Wiedereintritte, während Touristenzahlen Ankünfte zählen – gegenüber einer Stadt mit derzeit rund **8.000 Hotelzimmern** (rund 116 Hotelbetrieben), einer gemeldeten Pipeline von vielleicht acht bis fünfzehn neuen Hotels mit rund 2.000 Zimmern bis 2027 und einem geplanten 378-Zimmer-Hotel direkt auf dem Expo-Gelände. Die serbische Regierung hat über 80 Mio. € an Subventionen für den Hotelbau an die Expo-Vorbereitungen geknüpft. Wie viele Besucher ein Bett brauchen, hat allerdings niemand veröffentlicht; behandeln Sie einen angespannten Markt daher als Risiko, nicht als Prognose. Genau deshalb lohnt es sich, **die Unterkunft zuerst zu klären**: Anders als Tickets (nicht im Verkauf) lässt sie sich schon jetzt stornierbar buchen, sobald Ihre Reisedaten feststehen.
 
-Dieser Hub bewertet keine Hotels und nennt keine Preise – das gehört auf die dedizierte Seite. Kurz gefasst: Der historische Kern hält Sie in der Stadt, die Sie vermutlich ohnehin sehen wollten, während die Seite Neu-Belgrad und Surčin näher am Expo-Gelände liegt und Atmosphäre gegen eine geringere Entfernung zum Gelände eintauscht. Die Aufschlüsselung nach Vierteln und wie Sie wählen, finden Sie unter [Unterkunft in Belgrad (EN)](/where-to-stay).
+Dieser Hub bewertet keine Hotels und nennt keine Preise – das gehört auf die dedizierte Seite. Kurz gefasst: Der historische Kern hält Sie in der Stadt, die Sie vermutlich ohnehin sehen wollten, während die Seite Neu-Belgrad und Surčin näher am Expo-Gelände liegt und Atmosphäre gegen eine geringere Entfernung zum Gelände eintauscht. Die Aufschlüsselung nach Vierteln und wie Sie wählen, finden Sie unter [Wo übernachten zur Expo 2027](/de/expo-2027/where-to-stay-for-expo) – jedes Viertel mit seiner Expo-Buslinie und konkreten Hotels –, den allgemeinen Überblick unter [Unterkunft in Belgrad](/de/where-to-stay/where-to-stay-in-belgrade).
 
 ## Eine einfache Planungsreihenfolge
 
 Wenn Sie aus alldem eine geordnete Checkliste möchten:
 
-1. **[Klären Sie zuerst die Unterkunft](aff:near/belgrade-flex)** – sie lässt sich schon jetzt stornierbar buchen; entscheiden Sie sich zwischen Innenstadt und Gelände-Nähe und buchen Sie, sobald Ihre Reisedaten feststehen. Siehe [Unterkunft (EN)](/where-to-stay).
+1. **[Klären Sie zuerst die Unterkunft](aff:near/belgrade-flex)** – sie lässt sich schon jetzt stornierbar buchen; entscheiden Sie sich zwischen Innenstadt und Gelände-Nähe und buchen Sie, sobald Ihre Reisedaten feststehen. Siehe [Wo übernachten zur Expo 2027](/de/expo-2027/where-to-stay-for-expo).
 2. **[Buchen Sie Flüge](aff:go/air-serbia)**, sobald Ihre Reisedaten und Ihr Standort feststehen.
 3. **Klären Sie Visum und Geld** – prüfen Sie Ihren eigenen Visumsstatus und Serbiens 24-Stunden-Registrierungsregel, und planen Sie, in Dinar zu bezahlen. Siehe [Reise planen (EN)](/plan-your-trip).
 4. **Behalten Sie die Tickets im Blick** – noch nichts zu kaufen; wir aktualisieren die Seite [Tickets](/de/expo-2027/tickets), sobald der Verkauf startet.

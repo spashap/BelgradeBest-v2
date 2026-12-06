@@ -30,6 +30,7 @@ The short answer:
 - **Free:** take **bus 72** to Zeleni venac in the centre.
 - **Fast and cheap with luggage room:** take the paid **A1 minibus** to Slavija, about 400 RSD in cash.
 - **Door to door:** use the airport's **official voucher taxi** (a fixed fare by zone, 3,500 RSD to the old town) or a **ride-hail app** such as Yandex Go or [CarGo](/glossary/cargo). There is no Uber or Bolt in Belgrade.
+- **Met in the arrivals hall, price fixed before you fly:** a [pre-booked transfer](aff:go/airport-transfer), about €34 to Republic Square (one quote, October 2026). It costs a little more than the voucher taxi; [when it is worth it](#when-is-a-pre-booked-transfer-worth-it).
 
 A direct airport–city train is being built but is not running yet.
 

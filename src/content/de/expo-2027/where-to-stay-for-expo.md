@@ -118,7 +118,7 @@ Der Preis ist der Fluss. Die Altstadt liegt am rechten Ufer der Save, sodass jed
 - **Geeignet für:** Reisende, die einen Teil der Reise auf der Expo und den Rest in der Stadt verbringen und Abende in den historischen Straßen schätzen.
 - **Vor der Buchung prüfen:** wie weit Sie von Terazije oder Zeleni venac entfernt sind und ob die Straße eine Ausgehmeile ist, falls Sie früh schlafen möchten.
 
-Eine ausführlichere Aufschlüsselung von Belgrads Vierteln, Hoteltypen und Buchungsmechanik finden Sie im [Leitfaden zur Unterkunftswahl (EN)](/where-to-stay); diese Seite behandelt nur die Expo-spezifische Wahl.
+Eine ausführlichere Aufschlüsselung von Belgrads Vierteln, Hoteltypen und Buchungsmechanik finden Sie im [Leitfaden zur Unterkunftswahl](/de/where-to-stay/where-to-stay-in-belgrade); diese Seite behandelt nur die Expo-spezifische Wahl.
 
 [Unterkünfte](aff:pick/stari-grad)
 
@@ -149,7 +149,7 @@ Was das nahelegt, ohne es vorherzusagen:
 
 **So suchen Sie.** Suchen Sie nach Viertel, nicht nur nach Stadt: Schauen Sie sich Neu-Belgrad, Zemun, Surčin, Stari Grad, Vračar und Savski venac getrennt an. Filtern Sie nach kostenloser Stornierung, damit Sie [jetzt ein Zimmer buchen](aff:near/belgrade-flex) und umbuchen können, falls ein besser gelegenes auftaucht. Prüfen Sie die Lage jeder Unterkunft auf der Karte, nicht nur ihren Namen: „Belgrad“ in einem Inserat kann alles zwischen der Altstadt und dem äußersten Rand von Neu-Belgrad bedeuten.
 
-Wir nennen bewusst keine konkreten Preise oder Echtzeit-Verfügbarkeiten: Diese Zahlen ändern sich von Woche zu Woche. Der dauerhafte Rat betrifft die Strategie: **stornierbar buchen, sobald Ihre Reisedaten feststehen.** Prüfen Sie vor der Bestätigung Stornofrist, Anzahlung und Vorauszahlung. Details zur Buchungsplattform-Mechanik und zum Vergleich Apartment versus Hotel finden Sie im [Leitfaden zur Unterkunftswahl (EN)](/where-to-stay).
+Wir nennen bewusst keine konkreten Preise oder Echtzeit-Verfügbarkeiten: Diese Zahlen ändern sich von Woche zu Woche. Der dauerhafte Rat betrifft die Strategie: **stornierbar buchen, sobald Ihre Reisedaten feststehen.** Prüfen Sie vor der Bestätigung Stornofrist, Anzahlung und Vorauszahlung. Details zur Buchungsplattform-Mechanik und zum Vergleich Apartment versus Hotel finden Sie im [Leitfaden zur Unterkunftswahl](/de/where-to-stay/where-to-stay-in-belgrade).
 
 ## Kurzübersicht
 

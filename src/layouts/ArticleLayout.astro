@@ -13,13 +13,14 @@ import AffClick from "../components/AffClick.astro";
 import { hasAffRefs, resolveAffHtml } from "../lib/aff-inline";
 import { STAY_PARTNER, partnerOfTarget } from "../lib/affiliates";
 import stayReg from "../data/hotel-picks.json";
+import NextStep from "../components/NextStep.astro";
 import InternalLinkBlock from "../components/InternalLinkBlock.astro";
 import Schema from "../components/Schema.astro";
 import { articleSchema, breadcrumbSchema } from "../lib/schemas";
 import { SITE, CONFIG, interp } from "../lib/site";
 import { clusterBySlug } from "../lib/clusters";
 import { heroForPath, thumbForPath } from "../lib/hero";
-import { relatedFor } from "../lib/links";
+import { relatedFor, linkFor } from "../lib/links";
 import { pageMetadata } from "../lib/metadata";
 import type { Article } from "../lib/articles";
 import { UI, alternates, langPath, twinLangs, fmtDate, PAGE_TWINS, type Lang, type TrLang } from "../lib/i18n";
@@ -125,6 +126,25 @@ if (isTr) {
   targets = await relatedFor(leg, d.slug);
 }
 
+// "Next step" card (frontmatter nextStep): the page's money-page hand-off,
+// shown above the body instead of only in the closing paragraph. In a
+// translated page it resolves to the twin in that language when one exists,
+// otherwise to the English page marked "(EN)".
+let next: { href: string; title: string; body?: string } | null = null;
+if (d.nextStep) {
+  if (isTr) {
+    const tw = (await getCollection(lang as TrLang)).find(
+      (e) => `/${e.data.leg}/${e.data.slug}` === d.nextStep && e.data.visible !== false,
+    );
+    if (tw) next = { href: langPath(lang, d.nextStep), title: tw.data.title, body: tw.data.description };
+  }
+  if (!next) {
+    const en = await linkFor(d.nextStep);
+    if (!en) throw new Error(`nextStep ${d.nextStep} on ${enHref} does not resolve`);
+    next = isTr ? { ...en, title: `${en.title} (EN)` } : en;
+  }
+}
+
 // Human-readable freshness stamp (same source as schema dateModified).
 const updatedLabel = Number.isNaN(Date.parse(d.lastUpdated)) ? null : fmtDate(d.lastUpdated, lang);
 
@@ -210,6 +230,17 @@ const schemas: object[] = [
 
   <Container variant="article">
     <div class="u-stack-lg">
+      {
+        next ? (
+          <NextStep
+            kicker={T ? T.nextStep : "Next step"}
+            href={next.href}
+            title={next.title}
+            body={next.body}
+            hreflang={isTr && !next.href.startsWith(`/${lang}/`) ? "en" : undefined}
+          />
+        ) : null
+      }
       <ArticleToc headings={headings} lang={lang} />
       <article class="c-article">
         {aff ? <Fragment set:html={aff.html} /> : <Content />}

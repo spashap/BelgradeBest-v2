@@ -49,6 +49,11 @@ const articleSchema = z.object({
     stayTargets: z.array(z.string()).default([]),
     // Travel-partner keys (transfers, flights, eSIM) -> src/data/partner-links.json.
     partnerTargets: z.array(z.string()).default([]),
+    // One internal href (English path) shown as a "next step" card above the
+    // article body — the routing card that sends Expo readers to the money page.
+    // A reference only: title/teaser come from the target page (its twin in the
+    // reader's language when one exists).
+    nextStep: z.string().optional(),
 });
 
 const articles = defineCollection({

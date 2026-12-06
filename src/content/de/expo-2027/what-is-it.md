@@ -7,6 +7,7 @@ description: "Was ist die Expo 2027 Belgrad? Keine Weltausstellung, sondern die 
 lede: "Die Expo 2027 Belgrad ist die erste Spezialisierte Expo (Specialised Expo), die je auf dem Westbalkan stattfindet — eine vom BIE anerkannte, themenfokussierte internationale Ausstellung, die vom 15. Mai bis 15. August 2027 in Surčin unter dem Motto „Play for Humanity: Sport and Music for All“ läuft. Hier erfahren Sie, was das bedeutet — und ob sich ein Besuch lohnt."
 heroLabel: "Was ist eine Spezialisierte Expo / Hero"
 heroAlt: "Belgrads Flüsse und Skyline zur goldenen Stunde — die Gastgeberstadt der Expo 2027"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-20"
 order: 1
 visible: true

@@ -228,6 +228,7 @@ export type Chrome = {
   hub: string;
   feedbackText: string;
   feedbackLink: string;
+  nextStep: string;
   // Leg names for translated pages outside the Expo cluster (eyebrow +
   // breadcrumb label); their hubs stay English, so the crumb links there.
   legs?: Record<string, string>;
@@ -247,6 +248,7 @@ export const UI: Record<TrLang, Chrome> = {
     hub: "/de/expo-2027",
     feedbackText: "Etwas falsch, veraltet oder fehlt in diesem Leitfaden? ",
     feedbackLink: "Schreiben Sie uns, was Sie gesucht haben",
+    nextStep: "Nächster Schritt",
     legs: { "plan-your-trip": "Reiseplanung", "where-to-stay": "Übernachten" },
   },
   sk: {
@@ -268,6 +270,7 @@ export const UI: Record<TrLang, Chrome> = {
     hub: "/sk/expo-2027",
     feedbackText: "Niečo v tomto sprievodcovi nesedí, je zastarané alebo chýba? ",
     feedbackLink: "Napíšte nám, čo ste hľadali",
+    nextStep: "Ďalší krok",
   },
   cs: {
     nav: [
@@ -288,5 +291,6 @@ export const UI: Record<TrLang, Chrome> = {
     hub: "/cs/expo-2027",
     feedbackText: "Je v tomto průvodci něco špatně, zastaralé nebo chybí? ",
     feedbackLink: "Napište nám, co jste hledali",
+    nextStep: "Další krok",
   },
 };

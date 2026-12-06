@@ -19,6 +19,8 @@ import { articlesForLeg } from "../../lib/articles";
 import { hubMetadata } from "../../lib/metadata";
 import { alternates, dePath, langPath, PAGE_TWINS } from "../../lib/i18n";
 import LangNote from "../../components/LangNote.astro";
+import NextStep from "../../components/NextStep.astro";
+import { linkFor } from "../../lib/links";
 import { breadcrumbSchema, expoEventSchema, faqSchema } from "../../lib/schemas";
 import {
   participants,
@@ -136,6 +138,10 @@ const gtk = [
   { label: "Theme", text: EXPO.theme, href: `/${LEG}/what-is-it` },
 ];
 
+// The hub's hand-off to the money page, under the quick answers: the Expo stay
+// page converts (~1 Booking click per 3 views, Nov 2026) but got 2% of views.
+const stayNext = await linkFor(`/${LEG}/where-to-stay-for-expo`);
+
 const unknowns = [
   "Final list of confirmed countries (rolling announcements continue)",
   "Most pavilion locations and designs",
@@ -242,6 +248,9 @@ const schemas: object[] = [
     </div>
     <div class="u-stack-md"></div>
     <GoodToKnow items={gtk} />
+    {stayNext ? (
+      <NextStep kicker="Next step: book a bed" href={stayNext.href} title={stayNext.title} body={stayNext.body} />
+    ) : null}
   </Container>
 
   {/* The German Expo cluster's main inbound link from the English site. Before

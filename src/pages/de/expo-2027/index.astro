@@ -18,6 +18,7 @@ import Note from "../../../components/Note.astro";
 import Faq from "../../../components/Faq.astro";
 import ArticleHero from "../../../components/ArticleHero.astro";
 import Schema from "../../../components/Schema.astro";
+import NextStep from "../../../components/NextStep.astro";
 import { pageMetadata } from "../../../lib/metadata";
 import { SITE, EXPO, CONFIG } from "../../../lib/site";
 import { breadcrumbSchema, faqSchema, expoEventSchema } from "../../../lib/schemas";
@@ -87,6 +88,10 @@ const facts = [
   { label: "Teilnehmer", text: `${officialCount} registrierte Länder laut Veranstalter (Stand August 2026); ${namedCount} davon namentlich bekannt`, href: `/${LEG}/tracker` },
 ];
 
+// Hand-off to the German Expo stay page under the facts table (it converts;
+// the busiest German pages linked the English stay hub until Dec 2026).
+const stayDe = (await getCollection("de")).find((e) => e.data.leg === LEG && e.data.slug === "where-to-stay-for-expo");
+
 const faqs = [
   {
     question: "Wann und wo findet die Expo 2027 statt?",
@@ -152,6 +157,14 @@ const schemas: object[] = [
         </tbody>
       </table>
     </div>
+    {stayDe ? (
+      <NextStep
+        kicker="Nächster Schritt: Unterkunft"
+        href={dePath(`/${LEG}/where-to-stay-for-expo`)}
+        title={stayDe.data.title}
+        body={stayDe.data.description}
+      />
+    ) : null}
   </Container>
 
   <Container>

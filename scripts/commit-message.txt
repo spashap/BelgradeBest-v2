@@ -1,12 +1,20 @@
-WordPress plugin: translations imported on translate.wordpress.org
+Route Expo readers to the stay pages; airport transfer in the short answer
 
-- build-po.mjs: handles the plugin-header strings (URLs and author stay
-  untranslated; the header Description is built from the reviewed readme
-  passage plus one sentence per language). All originals now match.
-- po/: the 14 import files (7 languages x readme + interface).
-- Imported 1 Dec as "waiting": 37 readme + 26 interface strings in
-  German, Slovak, Czech, Turkish, Arabic, Japanese and Korean; German
-  also into German (Formal), since it uses "Sie".
-- Guide and change log (BB-CHG-0075).
+From the 6 Dec traffic analysis (growth/BELGRADEBEST_TRAFFIC_ANALYSIS_2026-12.md,
+included): the Expo stay pages convert about 1 Booking click per 3 views but
+got 2% of page views, and the #1 page (the German guide) linked the English
+stay hub.
+
+- German pages: the guide's stay links now go to the German Expo stay page;
+  airport, visa and general stay links go to their German twins (no "(EN)").
+- "Next step" card above the body of the Expo guide, tickets, what-is-it,
+  programme and location pages (EN + DE; SK/CS tickets point to the English
+  page marked "(EN)"), and under the quick answers on both Expo hubs.
+  New frontmatter field nextStep (a reference; title and teaser come from
+  the target in the reader's language) and components/NextStep.astro on the
+  existing c-linkcard pattern.
+- Airport page (EN + DE): the pre-booked transfer is now in the short answer,
+  with the dated EUR 34 quote and a link to "when is it worth it".
+- Change log BB-CHG-0076..0078.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -7,6 +7,7 @@ description: "Where Expo 2027 Belgrade is: the Surčin site, ~13.5 km from the c
 lede: "Expo 2027 is not in central Belgrade. It is being built on open ground in Surčin, on the city's western edge, about 13.5 km from the centre and 5 km from Nikola Tesla Airport. There is no street address yet, so this page explains where the site is, what surrounds it, how big it is and how you will reach it — and marks what is confirmed and what is only announced."
 heroLabel: "Expo 2027 site at Surčin, aerial"
 heroAlt: "Aerial view of the flat Surčin plain on Belgrade's western edge, where the Expo 2027 district is being built"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-15"
 order: 5
 visible: true

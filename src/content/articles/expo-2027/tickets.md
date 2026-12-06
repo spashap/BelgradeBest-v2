@@ -7,6 +7,7 @@ description: "Expo 2027 Belgrade tickets are still not on sale: the planned 15 S
 lede: "Expo 2027 Belgrade tickets are still not on sale, and still have no published price. The organiser's own printing tender scheduled sales to start on 15 September 2026; that date has now passed in silence, the second start date to slip after a minister's promise of 15 May 2026. A third date — 1 November 2026, for package sales through Slovak travel agencies — has also passed without a published package or price. This page tracks what's confirmed, what slipped, and what's still unknown."
 heroLabel: "Expo 2027 tickets / hero"
 heroAlt: "The entrance to Expo 2027 in Belgrade at golden hour"
+nextStep: "/expo-2027/where-to-stay-for-expo"
 lastUpdated: "2026-11-15"
 order: 6
 visible: true
