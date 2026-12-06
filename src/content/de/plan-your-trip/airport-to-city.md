@@ -65,7 +65,7 @@ Der [Flughafen Nikola Tesla (EN)](/glossary/nikola-tesla-airport) (BEG) liegt au
 - Der Slavija-Platz, wo der A1 endet, und Zeleni venac, wo Bus 72 endet, liegen beide zentral.
 - Neu-Belgrad (Novi Beograd) liegt zwischen Flughafen und Altstadt, deshalb ist seine Taxizone günstiger.
 
-Wie Sie nach der Ankunft in der Stadt unterwegs sind, lesen Sie in unserem Ratgeber [Unterwegs in Belgrad (EN)](/plan-your-trip/getting-around).
+Wie Sie nach der Ankunft in der Stadt unterwegs sind, lesen Sie in unserem Ratgeber [Unterwegs in Belgrad](/de/plan-your-trip/getting-around).
 
 ## Ist Bus 72 ins Stadtzentrum kostenlos, und wohin fährt er?
 

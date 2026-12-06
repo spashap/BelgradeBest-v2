@@ -116,9 +116,9 @@
    - It's free, and the only Google lever we have this month.
 5. **German: deepen, don't widen.** Planning; build only after steps 1–2.
    - German is 2.3× more engaged and converts. The next German twins with booking value are:
-     - the Expo **location** page (where the site is);
      - **getting around Belgrade**;
      - the **taxi** page (Welcome Pickups).
+   - (The Expo location page already has a German twin.) Both were built on 6 Dec 2026 (BB-CHG-0079).
    - Each twin doubles the upkeep for that page (the twin rule), so add only pages on the booking route.
 6. **Leave alone for now:**
    - **Slovak and Czech:** wait for the ticket news; the on-sale kit is ready.
