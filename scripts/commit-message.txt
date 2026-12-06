@@ -1,18 +1,12 @@
-German twins: getting around Belgrade and taxis in Belgrade
+Traffic analysis steps 4 and 6: Google indexing requested, report closed out
 
-Step 5 of the 6 Dec traffic analysis: German is the winning language, so
-deepen the German booking route instead of adding languages.
-
-- New /de/plan-your-trip/getting-around and /de/plan-your-trip/taxis-in-belgrade
-  (Sonnet translation, Fable review; facts, figures and hedges match the
-  English; the taxi page keeps the Welcome Pickups transfer link).
-- Listed on the German Expo hub under "Reise planen"; the German guide,
-  getting-there and airport pages now link the German getting-around page.
-- Traffic report: step 5 corrected (the Expo location page already had a
-  German twin).
-- Change log BB-CHG-0079.
-
-From now on these two pages follow the twin rule: change both languages in
-the same commit.
+- Search Console "Request indexing" for 9 pages: the Expo and city stay
+  pages (EN + DE), airport, tickets, visa, the German Expo guide, and the
+  two new German travel pages. /expo-2027/tracker was already indexed.
+- Step 6 re-checked: no official ticket prices or on-sale date yet, so the
+  Slovak/Czech kit stays parked.
+- German guide and getting-there: link text to the German getting-around
+  page now matches its title ("Unterwegs in Belgrad").
+- Report updated; change log BB-CHG-0080.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

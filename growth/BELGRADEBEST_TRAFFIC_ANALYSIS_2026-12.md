@@ -114,6 +114,9 @@
      - `/plan-your-trip/visa-and-entry`;
      - `/expo-2027/tracker`.
    - It's free, and the only Google lever we have this month.
+   - **Done 6 Dec 2026.** Requested for 7 of the 8 pages, plus the two new German pages (`/de/plan-your-trip/taxis-in-belgrade`, `/de/plan-your-trip/getting-around`). `/expo-2027/tracker` was already indexed, so it was skipped. Inspection on the day showed:
+     - `/plan-your-trip/airport-to-city` and `/de/expo-2027/guide` were "URL is unknown to Google";
+     - the English stay pages and tickets were "Crawled – currently not indexed", with the last crawl back in July/August.
 5. **German: deepen, don't widen.** Planning; build only after steps 1–2.
    - German is 2.3× more engaged and converts. The next German twins with booking value are:
      - **getting around Belgrade**;
@@ -124,6 +127,7 @@
    - **Slovak and Czech:** wait for the ticket news; the on-sale kit is ready.
    - **New languages:** none is above 25 sessions.
    - **The English hub title:** position 5 on "expo 2027" against the official sites; 2.2% CTR is normal there.
+   - **Checked 6 Dec 2026:** no official ticket prices or on-sale date yet, so the Slovak/Czech kit stays parked.
 
 ## TL;DR
 
