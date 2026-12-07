@@ -1,13 +1,13 @@
 ---
 leg: "expo-2027"
 slug: "where-to-stay-for-expo"
-title: "Wo übernachten für die Expo 2027: Die besten Viertel Belgrads"
+title: "Expo 2027 Belgrad: Hotels und Unterkünfte – wo übernachten?"
 shortTitle: "Wo übernachten"
-description: "Wo Sie zur Expo 2027 übernachten: Neu-Belgrad, Zemun, die Flughafenseite, Belgrade Waterfront oder die Altstadt. Auf welcher Seite der Save jedes Viertel liegt, welche Expo-Buslinie oder Bahn es bedient und was Sie vor der Buchung prüfen sollten."
+description: "Hotels und Unterkünfte zur Expo 2027 Belgrad – wo Sie übernachten: Neu-Belgrad, Zemun, die Flughafenseite, Belgrade Waterfront oder die Altstadt. Auf welcher Seite der Save jedes Viertel liegt, welche Expo-Buslinie oder Bahn es bedient und was Sie vor der Buchung prüfen sollten."
 lede: "Das Expo-Gelände liegt in Surčin, auf derselben Seite der Save wie Neu-Belgrad und Zemun; dort liegen daher die nächstgelegenen Unterkünfte. Die Altstadt, Vračar und Belgrade Waterfront liegen jenseits des Flusses, doch angekündigte Expo-Buslinien und die geplante Bahn beginnen in ihrer Nähe. Diese Seite vergleicht jede Basis danach, wie Sie das Gelände tatsächlich erreichen würden, trennt Angekündigtes von Bestätigtem und nennt, was Sie vor der Buchung prüfen sollten. Wie viele Besucher ein Bett brauchen, hat niemand veröffentlicht; buchen Sie daher ein stornierbares Zimmer, sobald Ihre Reisedaten feststehen."
 heroLabel: "Wo übernachten für Expo 2027 / Hero"
 heroAlt: "Kartenartige Ansicht von Belgrad mit dem Expo-Gelände in Surčin, Neu-Belgrad und der Altstadt jenseits der Save"
-lastUpdated: "2026-11-16"
+lastUpdated: "2026-12-07"
 order: 90
 visible: true
 intent: "both"
@@ -79,7 +79,7 @@ Für die meisten Besucher ist Neu-Belgrad die beste Balance.
 
 [Unterkünfte](aff:pick/new-belgrade)
 
-## Die Flughafenseite und Surčin
+## Die Flughafenseite und Surčin: die Hotels am nächsten zum Gelände
 
 Das Gebiet **Surčin und Flughafenumgebung** liegt am nächsten am Gelände und eignet sich für sehr kurze Aufenthalte oder den Ankunftstag. Es ist auch die am wenigsten städtische Option: wenig Restaurants, Sehenswürdigkeiten und Straßenleben. Betrachten Sie es als logistische Basis, nicht als Ort, um die Stadt zu erleben.
 

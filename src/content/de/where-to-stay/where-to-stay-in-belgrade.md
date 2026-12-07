@@ -1,13 +1,13 @@
 ---
 leg: "where-to-stay"
 slug: "where-to-stay-in-belgrade"
-title: "Wo übernachten in Belgrad? Die besten Stadtviertel im Überblick"
+title: "Wo übernachten in Belgrad? Die 7 besten Viertel, mit Hoteltipps"
 shortTitle: "Wo übernachten"
 description: "Wo übernachten in Belgrad? Die beste Gegend je Reisetyp, vom Erstbesuch bis zur Geschäftsreise, mit Kurzprofil jedes Viertels, Preisstufen und Regeln vor Ort."
 lede: "Für den ersten Besuch passen meist Stari Grad, Dorćol oder Savamala am besten: zentral, mit dem Platz der Republik und der Festung in Gehweite. Für Ruhe und Familienkomfort eignen sich Vračar, Neu-Belgrad oder Zemun; für Geschäftsreisen oder die Expo die Seite von Neu-Belgrad."
 heroLabel: "Wo übernachten in Belgrad / Hero"
 heroAlt: "Belgrads Unterkunftsviertel, von den Dächern der Altstadt bis zu den Türmen von Neu-Belgrad jenseits der Save"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-07"
 order: 1
 visible: true
 intent: "both"
@@ -55,6 +55,18 @@ Je nach Reise passt eine andere Basis. Hier die Kurzfassung für die häufigsten
 - **Expo-2027-Besucher:** Neu-Belgrad, Zemun oder die Flughafenseite, mit dem Zentrum als Alternative für das Stadterlebnis. Unser [Leitfaden zur Unterkunft für die Expo](/de/expo-2027/where-to-stay-for-expo) vergleicht jedes Viertel nach seiner angekündigten Expo-Buslinie.
 
 Das sind Ausgangspunkte, keine Rangfolgen. Eine ausführlichere Entscheidungshilfe für die Wahl beim ersten Besuch finden Sie unter [Wo übernachten beim ersten Mal in Belgrad (EN)](/where-to-stay/where-to-stay-in-belgrade-first-time).
+
+## Die Viertel Belgrads im Vergleich
+
+| Viertel | Am besten für | Der Haken | Preisniveau |
+|---|---|---|---|
+| Stari Grad | Den ersten Besuch, Sehenswürdigkeiten zu Fuß | In den Barstraßen bleibt es lange laut | Meist teurer |
+| Dorćol | Cafés, Spaziergänge an der Donau, Viertelgefühl | Laute Barecken; überwiegend Apartments | Teurer in den besten Straßen |
+| Savamala | Restaurants, Nachtleben, den Fluss | Nicht ruhig; bergauf zur Altstadt | Teurer nahe Belgrade Waterfront |
+| Vračar | Familien, längere Aufenthalte | Verkehr um Slavija; Hügel | Teurer im Zentrum, weiter draußen günstiger |
+| Savski venac | Geschäftsreisen, gute Verkehrsanbindung | Je nach Straße sehr unterschiedlich | Teurer in den besten Lagen |
+| Neu-Belgrad | Geschäftsreisen, die Expo 2027, Platz und Parken | Wenig Atmosphäre; Bus oder Taxi zur Altstadt | Oft mehr Platz fürs Geld |
+| Zemun | Paare, ruhigere und längere Aufenthalte | Weit vom Platz der Republik | Oft mehr Platz fürs Geld |
 
 ## Die wichtigsten Viertel im Kurzprofil
 

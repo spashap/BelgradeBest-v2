@@ -1,13 +1,13 @@
 ---
 leg: "expo-2027"
 slug: "where-to-stay-for-expo"
-title: "Where to Stay for Expo 2027: Best Areas in Belgrade"
+title: "Expo 2027 Belgrade hotels and accommodation: where to stay"
 shortTitle: "Where to stay"
-description: "Where to stay for Expo 2027: New Belgrade, Zemun, the airport side, the Waterfront or the old town. Which side of the Sava each is on, which Expo bus or train line serves it, and what to check before you book."
+description: "Hotels and accommodation for Expo 2027 Belgrade: New Belgrade, Zemun, the airport side, the Waterfront or the old town. Which Expo bus or train line serves each area, hotel picks, and when to book."
 lede: "The Expo site is at Surčin, on the same side of the Sava as New Belgrade and Zemun, so the closest beds are there. The old town, Vračar and the Belgrade Waterfront are across the river, but announced Expo bus lines and the planned railway start near them. This page compares each base by how you would actually reach the site, separates what is announced from what is confirmed, and says what to check before you book. Nobody has published how many visitors will need a bed, so book a refundable room once your dates are firm."
 heroLabel: "Where to stay for Expo 2027 / hero"
 heroAlt: "Map-style view of Belgrade showing the Surčin Expo site, New Belgrade and the old town across the Sava"
-lastUpdated: "2026-11-16"
+lastUpdated: "2026-12-07"
 order: 90
 visible: true
 intent: "both"
@@ -79,7 +79,7 @@ For most visitors, New Belgrade is the best balance.
 
 [Places to stay](aff:pick/new-belgrade)
 
-## The airport side and Surčin
+## The airport side and Surčin: the hotels nearest the site
 
 The **Surčin and airport area** is the closest to the site and suits very short or arrival-day stays. It is also the least urban option: thin on restaurants, sights and street life. Treat it as a logistics base, not a place to experience the city.
 

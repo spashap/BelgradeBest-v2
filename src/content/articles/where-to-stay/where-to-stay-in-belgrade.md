@@ -1,13 +1,13 @@
 ---
 leg: "where-to-stay"
 slug: "where-to-stay-in-belgrade"
-title: "Where to stay in Belgrade — best areas by traveller type"
+title: "Where to stay in Belgrade: 7 best areas, with hotel picks"
 shortTitle: "Where to stay"
-description: "Where to stay in Belgrade: the best area by traveller type, from first-timers and families to nightlife and business, with a brief on each district."
+description: "Where to stay in Belgrade: Stari Grad for a first visit, Dorćol and Vračar for cafés and families, Savamala for nightlife, New Belgrade for business and Expo 2027, Zemun for calm. Hotel picks in each."
 lede: "For a first visit, the best fit is usually Stari Grad, Dorćol or Savamala — central, walkable to Republic Square and the fortress. For quiet and family comfort, Vračar, New Belgrade or Zemun; for business or Expo, the New Belgrade side."
 heroLabel: "Where to stay in Belgrade / hero"
 heroAlt: "Belgrade's lodging areas, from the old-town rooftops to the towers of New Belgrade across the Sava"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-07"
 order: 1
 visible: true
 intent: "both"
@@ -67,6 +67,18 @@ Different trips reward different bases. Here is the one-line version for the mos
 - **Expo 2027 visitor:** New Belgrade, Zemun or the airport side, with the centre as a city-experience alternative. Our [Expo stay guide](/expo-2027/where-to-stay-for-expo) compares each area by its announced Expo bus line.
 
 These are starting points, not rankings. For a fuller, decision-by-decision walk-through of the first-visit choice, see [where to stay for your first time in Belgrade](/where-to-stay/where-to-stay-in-belgrade-first-time).
+
+## Belgrade's areas compared
+
+| Area | Best for | The trade-off | Price level |
+|---|---|---|---|
+| Stari Grad | A first visit, sights on foot | Bar streets stay lively late | Usually pricier |
+| Dorćol | Cafés, Danube walks, a local feel | Noisy bar pockets; mostly apartments | Pricier on prime streets |
+| Savamala | Restaurants, nightlife, the river | Not quiet; uphill walk to the Old Town | Pricier near the Waterfront |
+| Vračar | Families, longer stays | Traffic near Slavija; hills | Pricier in the centre, better value further out |
+| Savski Venac | Business, transport access | Varies street by street | Pricier on prime streets |
+| New Belgrade | Business, Expo 2027, space and parking | Little atmosphere; bus or taxi to the Old Town | Often better value for space |
+| Zemun | Couples, slower and longer stays | Far from Republic Square | Often better value for space |
 
 ## The main areas, briefly
 
