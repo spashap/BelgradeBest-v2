@@ -11,6 +11,7 @@
 	var el = wp.element.createElement;
 	var Fragment = wp.element.Fragment;
 	var __ = wp.i18n.__;
+	var sprintf = wp.i18n.sprintf;
 	var registerBlockType = wp.blocks.registerBlockType;
 	var InspectorControls = wp.blockEditor.InspectorControls;
 	var useBlockProps = wp.blockEditor.useBlockProps;
@@ -32,7 +33,11 @@
 		return el( C.TextControl, {
 			key: key,
 			label: label,
-			help: __( 'Hex value such as', 'belgradebest-countdown-for-expo-2027-belgrade' ) + ' ' + placeholder + '. ' + __( 'Leave blank for the default.', 'belgradebest-countdown-for-expo-2027-belgrade' ),
+			help: sprintf(
+				/* translators: %s: an example hex colour, such as #ffffff. */
+				__( 'Hex value such as %s. Leave blank for the default.', 'belgradebest-countdown-for-expo-2027-belgrade' ),
+				placeholder
+			),
 			placeholder: placeholder,
 			value: attributes[ key ],
 			onChange: function ( value ) {

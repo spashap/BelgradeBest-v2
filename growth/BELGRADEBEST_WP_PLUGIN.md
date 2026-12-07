@@ -125,7 +125,9 @@ WordPress.org also has a page in each language for every plugin (de., sk., cs., 
      1. `node wp-plugin/translations/build-po.mjs` downloads the exact originals and writes 14 `.po` files to `wp-plugin/translations/po/`. It reports any string it can't match instead of guessing.
      2. You sign in at translate.wordpress.org in the built-in browser. I upload each file with "Import Translations" on the project page for that language.
      3. The imported strings start out as "waiting". A language team's editor approves them, or you become editor for this plugin through a "PTE request" post on make.wordpress.org/polyglots.
-   - **Known limitation (code, not translation):** in `blocks/countdown/index.js` the colour hint is assembled as "Hex value such as" + " #ffffff. " + "Leave blank…", so Japanese, Korean and Arabic show an ASCII full stop. Fix it in 1.0.1 with one string containing a `%s`; that change makes these two strings need retranslating.
+   - **Colour-hint fix (1.0.1, 7 Dec 2026):** the hint used to be glued together from "Hex value such as" + " #ffffff. " + "Leave blank…", so Japanese, Korean and Arabic got an ASCII full stop. It is now one string, `Hex value such as %s. Leave blank for the default.`, with a translators comment.
+    - The 7 translations of the new string are in `translations/<lang>.json`, built from the reviewed halves; Japanese now uses `（例：%s）。`.
+    - Once 1.0.1 is live, translate.wordpress.org lists the new string. Then run `build-po.mjs` again and import the 7 `stable` files, the same way as before.
    - The description is translated at translate.wordpress.org. I'll prepare the text in all 7 languages, and you import it while signed in.
    - Each language's editors approve it. To speed that up, we can ask the language teams to make litocreative the translation editor for this plugin.
 5. **After approval: on our site** I'll add "or install the WordPress plugin" to `/expo-2027/countdown` and the German hub.

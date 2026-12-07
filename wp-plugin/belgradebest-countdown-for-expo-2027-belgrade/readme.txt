@@ -4,7 +4,7 @@ Tags: countdown, expo, expo 2027, belgrade, event countdown
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,9 @@ Not from the settings, but language requests are welcome in the support forum.
 
 == Changelog ==
 
+= 1.0.1 =
+* The colour hint in the block settings is now one translatable sentence, so every language can use its own punctuation.
+
 = 1.0.0 =
 * First release: countdown block, `[bbexpo_countdown]` shortcode and classic widget.
 * English, German, Slovak, Czech, Turkish, Arabic (right to left), Japanese and Korean.
@@ -83,6 +86,9 @@ Not from the settings, but language requests are welcome in the support forum.
 * Optional credit link, off by default.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Translation fix for the colour hint in the block settings.
 
 = 1.0.0 =
 First release.

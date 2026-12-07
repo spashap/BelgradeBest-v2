@@ -1,12 +1,13 @@
-Traffic analysis steps 4 and 6: Google indexing requested, report closed out
+WordPress plugin 1.0.1: colour hint as one translatable sentence
 
-- Search Console "Request indexing" for 9 pages: the Expo and city stay
-  pages (EN + DE), airport, tickets, visa, the German Expo guide, and the
-  two new German travel pages. /expo-2027/tracker was already indexed.
-- Step 6 re-checked: no official ticket prices or on-sale date yet, so the
-  Slovak/Czech kit stays parked.
-- German guide and getting-there: link text to the German getting-around
-  page now matches its title ("Unterwegs in Belgrad").
-- Report updated; change log BB-CHG-0080.
+The block's colour hint was glued together from two strings plus " #ffffff. ",
+so Japanese, Korean and Arabic showed an ASCII full stop. It is now one
+string with %s and a translators comment, via wp.i18n.sprintf.
+
+- Version 1.0.1 in the plugin header, constant, block.json and Stable tag;
+  changelog and upgrade notice.
+- translations/: code-strings.en.json and the 7 language files carry the
+  new merged string in place of the two old halves.
+- Zip rebuilt. Release to WordPress.org is the owner's svn-publish.ps1 run.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

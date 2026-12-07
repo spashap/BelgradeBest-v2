@@ -3,7 +3,7 @@
  * Plugin Name:       BelgradeBest Countdown for Expo 2027 Belgrade
  * Plugin URI:        https://belgradebest.com/expo-2027/countdown
  * Description:       A live countdown to Expo 2027 Belgrade (15 May – 15 August 2027) in eight languages. Block, shortcode and classic widget. No external requests, no cookies, no tracking.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            BelgradeBest
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BBEXPO_COUNTDOWN_VERSION', '1.0.0' );
+define( 'BBEXPO_COUNTDOWN_VERSION', '1.0.1' );
 define( 'BBEXPO_COUNTDOWN_FILE', __FILE__ );
 define( 'BBEXPO_COUNTDOWN_DIR', plugin_dir_path( __FILE__ ) );
 
