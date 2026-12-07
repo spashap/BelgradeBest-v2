@@ -1,13 +1,15 @@
-WordPress plugin 1.0.1: colour hint as one translatable sentence
+Stay hub short answer with hotel cards; Bing snippets on three pages
 
-The block's colour hint was glued together from two strings plus " #ffffff. ",
-so Japanese, Korean and Arabic showed an ASCII full stop. It is now one
-string with %s and a translators comment, via wp.i18n.sprintf.
+Sure things only: conversion on pages that already get traffic.
 
-- Version 1.0.1 in the plugin header, constant, block.json and Stable tag;
-  changelog and upgrade notice.
-- translations/: code-strings.en.json and the 7 language files carry the
-  new merged string in place of the two old halves.
-- Zip rebuilt. Release to WordPress.org is the owner's svn-publish.ps1 run.
+- /where-to-stay: a short answer above the guide grid (Stari Grad for a
+  first visit, New Belgrade for the Expo or business) with the two
+  existing Booking.com hotel cards. The hub had 0 Booking clicks in four
+  weeks. New optional leg field bodyTop in site-schema.json, rendered by
+  LegHubLayout with aff: references resolved at build, like article bodies.
+- Bing titles/descriptions rewritten on what-is-it, programme and
+  staying-safe (low CTR, never retitled). Pages retitled since October are
+  left alone so their results stay readable.
+- Change log BB-CHG-0081, BB-CHG-0082.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

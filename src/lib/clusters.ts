@@ -19,6 +19,8 @@ export type Cluster = {
   noindex?: boolean;
   tagline: string;
   intro: string;
+  // Short answer above the guide grid; may hold aff: references (lib/aff-inline.ts).
+  bodyTop?: string;
   body?: string;
   bodyBelow?: string;
   hidden?: boolean;
@@ -39,6 +41,7 @@ export const clusters: Cluster[] = [...schema.legs]
     noindex: (leg as { noindex?: boolean }).noindex ?? false,
     tagline: leg.tagline,
     intro: leg.intro,
+    bodyTop: (leg as { bodyTop?: string }).bodyTop ?? "",
     body: leg.body ?? "",
     bodyBelow: (leg as { bodyBelow?: string }).bodyBelow ?? "",
     hidden: leg.visible === false,

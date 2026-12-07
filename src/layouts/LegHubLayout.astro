@@ -12,6 +12,9 @@ import { heroForLeg, heroForSlug, thumbForSlug } from "../lib/hero";
 import { getPlannedChildren } from "../lib/content-plan";
 import { articlesForLeg } from "../lib/articles";
 import { hubMetadata } from "../lib/metadata";
+import AffClick from "../components/AffClick.astro";
+import { resolveAffHtml } from "../lib/aff-inline";
+import { marked } from "marked";
 
 // Shared T2 leg/hub template — the STAGE design (promoted 2026-10-14): a
 // full-bleed photo stage, a bento of the BUILT guides in schema order (tile 0
@@ -35,6 +38,11 @@ const extraSchemas =
 // Widen tiles from the end until the 4-column grid closes with no hole
 // (cells = 4 for the hero tile + one per other tile + one extra per wide).
 const wides = items.length > 1 ? (4 - ((4 + items.length - 1) % 4)) % 4 : 0;
+// Optional short answer above the guides (site-schema `bodyTop`). On a money
+// hub it carries aff:pick cards, resolved at build like article bodies.
+const top = cluster.bodyTop?.trim()
+  ? resolveAffHtml(marked.parse(cluster.bodyTop, { async: false }) as string, "en", clusterSlug)
+  : null;
 const crumbs = [{ name: CONFIG.chrome.article.breadcrumbRoot, href: "/" }, { name: cluster.title }];
 ---
 <BaseLayout meta={meta} preloadImage={legHero ? { src: legHero.src, srcset: legHero.srcset, sizes: "100vw" } : null}>
@@ -51,6 +59,15 @@ const crumbs = [{ name: CONFIG.chrome.article.breadcrumbRoot, href: "/" }, { nam
     </div>
   </section>
   <Breadcrumbs crumbs={crumbs} />
+
+  {top ? (
+    <section class="u-section u-section--tight" id="short-answer">
+      <Container variant="read">
+        <article class="c-article"><Fragment set:html={top.html} /></article>
+      </Container>
+      {top.picks || top.links ? <AffClick /> : null}
+    </section>
+  ) : null}
 
   <section class="u-section" id="guides">
     <Container>

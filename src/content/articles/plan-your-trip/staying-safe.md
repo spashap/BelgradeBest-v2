@@ -1,7 +1,7 @@
 ---
 leg: "plan-your-trip"
 slug: "staying-safe"
-title: "Is Belgrade safe? Scams, night safety and health basics"
+title: "Is Belgrade safe for tourists? Mostly yes: the scams to know"
 shortTitle: "Staying safe"
 description: "Is Belgrade safe? An honest answer for tourists and solo travellers — safety at night, the scams that exist, emergency numbers, tap water and insurance."
 lede: "Is Belgrade safe? For most visitors the answer is yes — it is a comfortable, broadly safe city, and treating it as dangerous would mislead you. The useful version is specific: the handful of scams worth knowing, a little nightlife sense, the emergency numbers, whether the tap water is fine, and how healthcare and insurance work if something goes wrong."

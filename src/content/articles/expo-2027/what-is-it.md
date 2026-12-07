@@ -1,9 +1,9 @@
 ---
 leg: "expo-2027"
 slug: "what-is-it"
-title: "What is Expo 2027 Belgrade — and is it worth visiting?"
+title: "Expo 2027 Belgrade explained: dates, theme, and is it worth going?"
 shortTitle: "What is it"
-description: "What is Expo 2027 Belgrade? A plain-English guide to the first Specialised Expo in the Western Balkans — dates, theme, site, legacy, whether to go."
+description: "Expo 2027 Belgrade runs 15 May–15 August 2027 in Surčin, near the airport: a Specialised Expo on sport and music for all. What it is, what you will see, and whether to go."
 lede: "Expo 2027 Belgrade is the first Specialised Expo ever held in the Western Balkans — a BIE-recognised, theme-focused international exposition running 15 May to 15 August 2027 in Surčin, under the theme \"Play for Humanity: Sport and Music for All.\" Here's what that means, and whether it's worth your time."
 heroLabel: "What is a Specialised Expo / hero"
 heroAlt: "Belgrade's rivers and skyline at golden hour — the host city of Expo 2027"
