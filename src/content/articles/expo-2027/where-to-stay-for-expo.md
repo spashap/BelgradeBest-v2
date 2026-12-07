@@ -41,6 +41,8 @@ faqs:
 
 ## Where should you stay for Expo 2027?
 
+**Short answer: stay in New Belgrade.** It is on the same side of the Sava as the Expo site at Surčin, three of the announced Expo bus lines run through it and two more will start there, and a large share of Belgrade's newer hotels are here. Zemun suits a stay with more character; the airport side suits one or two nights.
+
 [Expo 2027](https://www.bie-paris.org/site/en/2027-belgrade) runs from 15 May to 15 August 2027 at **Surčin**, on Belgrade's western edge: about 13.5 km from the city centre and 5 km from [Nikola Tesla Airport](/glossary/nikola-tesla-airport). The site is on the **same side of the Sava as New Belgrade and Zemun**; the old town, Vračar and the Belgrade Waterfront are across the river.
 
 Match your base to the purpose of your trip:
@@ -48,8 +50,6 @@ Match your base to the purpose of your trip:
 - **Mostly Expo:** New Belgrade, or the airport side for a short stay.
 - **Expo plus a place with character on the same side:** Zemun.
 - **Belgrade as much as the Expo:** the old town, Vračar or the Waterfront. Announced Expo bus lines and the planned railway start near them.
-
-For most visitors, New Belgrade is the best balance.
 
 ## Access at a glance
 

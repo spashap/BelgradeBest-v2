@@ -1,15 +1,8 @@
-Stay pages aimed at the winnable keywords (EN + DE)
+Expo stay page: direct answer first, for Bing's answer box (EN + DE)
 
-From the 7 Dec keyword and competition study.
-
-- Expo stay page (EN + DE): title and description lead with "hotels and
-  accommodation" / "Hotels und Unterkünfte"; the airport-side heading names
-  the hotels nearest the site. The Expo guide's accommodation links now go
-  to this page instead of the general stay hub (the guide was ranking for
-  "expo 2027 belgrade accommodation" in its place).
-- Main stay page (EN + DE): "7 best areas, with hotel picks" title, a new
-  description naming each area's use, and an area comparison table (best
-  for, trade-off, price level) built from the page's own facts.
-- Change log BB-CHG-0083, BB-CHG-0084.
+"Where should you stay for Expo 2027?" now opens with the verdict (New
+Belgrade) and its reasons, taken from the page's own access table, instead
+of ending the section with it. belgradelife.com holds Bing's answer box for
+this query while we rank #2. Change log BB-CHG-0085.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

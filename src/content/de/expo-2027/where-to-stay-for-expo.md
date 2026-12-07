@@ -41,6 +41,8 @@ faqs:
 
 ## Wo sollten Sie zur Expo 2027 übernachten?
 
+**Kurz gesagt: in Neu-Belgrad.** Es liegt auf derselben Seite der Save wie das Expo-Gelände in Surčin, drei der angekündigten Expo-Buslinien führen hindurch, zwei weitere sollen dort beginnen, und ein großer Teil der neueren Hotels Belgrads steht hier. Zemun passt für einen Aufenthalt mit mehr Charakter, die Flughafenseite für ein, zwei Nächte.
+
 Die [Expo 2027](https://www.bie-paris.org/site/en/2027-belgrade) findet vom 15. Mai bis 15. August 2027 in **Surčin** am westlichen Rand Belgrads statt: etwa 13,5 km vom Stadtzentrum und 5 km vom [Flughafen Nikola Tesla (EN)](/glossary/nikola-tesla-airport) entfernt. Das Gelände liegt auf **derselben Seite der Save wie Neu-Belgrad und Zemun**; die Altstadt, Vračar und Belgrade Waterfront liegen jenseits des Flusses.
 
 Stimmen Sie Ihre Basis auf den Zweck Ihrer Reise ab:
@@ -48,8 +50,6 @@ Stimmen Sie Ihre Basis auf den Zweck Ihrer Reise ab:
 - **Vor allem Expo:** Neu-Belgrad oder, für einen kurzen Aufenthalt, die Flughafenseite.
 - **Expo plus ein Ort mit Charakter auf derselben Seite:** Zemun.
 - **Belgrad ebenso wichtig wie die Expo:** die Altstadt, Vračar oder Belgrade Waterfront. Angekündigte Expo-Buslinien und die geplante Bahn beginnen in ihrer Nähe.
-
-Für die meisten Besucher ist Neu-Belgrad die beste Balance.
 
 ## Zugang auf einen Blick
 
