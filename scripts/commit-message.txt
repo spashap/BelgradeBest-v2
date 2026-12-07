@@ -1,15 +1,8 @@
-Stay hub short answer with hotel cards; Bing snippets on three pages
+Report: money keywords and Bing/Google competition, December 2026
 
-Sure things only: conversion on pages that already get traffic.
-
-- /where-to-stay: a short answer above the guide grid (Stari Grad for a
-  first visit, New Belgrade for the Expo or business) with the two
-  existing Booking.com hotel cards. The hub had 0 Booking clicks in four
-  weeks. New optional leg field bodyTop in site-schema.json, rendered by
-  LegHubLayout with aff: references resolved at build, like article bodies.
-- Bing titles/descriptions rewritten on what-is-it, programme and
-  staying-safe (low CTR, never retitled). Pages retitled since October are
-  left alone so their results stay readable.
-- Change log BB-CHG-0081, BB-CHG-0082.
+growth/BELGRADEBEST_KEYWORDS_AND_COMPETITION_2026-12.md: our Bing positions
+on the money keywords, the top 5 on Bing (29 queries, EN + DE) and Google
+(6 queries), who the real competitors are, and which keywords to fight or
+skip. Research only; no site change.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
