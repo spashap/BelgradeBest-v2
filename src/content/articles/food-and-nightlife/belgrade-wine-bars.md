@@ -7,7 +7,7 @@ description: "Belgrade wine bars and Serbian wine tasting — the regions and in
 lede: "Beyond the clubs, Belgrade has a quieter going-out mode built on Serbian wine and rakija. Here's the wine renaissance and its regions, the indigenous grapes to try, the Belgrade wine bars worth a visit, where to do a wine tasting, and how the fruit-brandy tradition actually works."
 heroLabel: "Belgrade wine bars and rakija / hero"
 heroAlt: "Glasses of Serbian wine and rakija bottles on a wine-bar counter"
-lastUpdated: "2026-11-15"
+lastUpdated: "2026-12-08"
 order: 10
 visible: true
 intent: "leisure"
@@ -23,7 +23,7 @@ faqs:
   - question: "Is Serbian wine worth trying in Belgrade?"
     answer: "Yes, Serbian wine is genuinely worth seeking out, as it has become an interesting choice rather than a dutiful one. This shift is due to a wine-production renaissance over the last two decades, led by small family wineries returning to quality winemaking with ancient indigenous grapes."
   - question: "What are some good wine bars to visit in Belgrade?"
-    answer: "Two notable wine bars in Belgrade are IL Grappolo and Proces Wine Bar, both of which have been operating since at least 2018. IL Grappolo offers a broad selection of domestic and foreign wines, while Proces focuses on Serbian wines and has a social atmosphere."
+    answer: "Two notable wine bars in Belgrade are IL Grappolo and Proces Wine Bar, both of which have been operating since at least 2018. IL Grappolo offers a broad selection of domestic and foreign wines, while Proces focuses on Serbian wines and has a social atmosphere. Demokratija, a newer cocktail-and-wine bar near Skadarlija, is a gentle first step: its team steers newcomers from familiar grapes towards Prokupac and Tamjanika."
   - question: "What types of rakija can I taste in Belgrade?"
     answer: "Rakija is a fruit brandy central to Serbian hospitality, with the iconic variety being šljivovica, made from plums. Other common varieties include apricot, quince, pear, and apple, and tastings often involve knowledgeable staff guiding you through the differences."
   - question: "Where can I experience rakija tastings in Belgrade?"
@@ -59,6 +59,10 @@ Because the scene skews young, it's worth being honest about which places have a
 **IL Grappolo**, on **Obilićev venac** in the city centre — the cluster of cafe-lined passages just off the [Knez Mihailova](/glossary/knez-mihailova) pedestrian spine, a few minutes' walk from Republic Square — is a wine bar with a broad domestic and foreign selection representing all of Serbia's wine regions, alongside brandies and craft beer. It has been operating at least since 2018, which by the standards of this scene counts as settled. **Proces Wine Bar** is the other regular fixture, focused on Serbian wines — including amber and skin-contact labels — with knowledgeable staff and a social atmosphere. It is consistently cited by wine media, though still relatively young.
 
 Beyond those, **Naše Vino** and **Wine bar Passage** are worth naming as examples — the former a Serbian-wine-focused bar and shop pairing wines with tapas, the latter a small tasting-room-style bar (capacity around 20) pouring wines from different Serbian regions alongside cold cuts. Both have strong early reputations but limited long-term track records, so treat them as starting points rather than institutions and check they're still trading before you make a special trip.
+
+> **Tip: Demokratija.** A newer cocktail-and-wine bar at **Zetska 13**, on the pedestrian street between [Skadarlija](/glossary/skadarlija) and Cetinjska. The wine list is short and the cocktails lead (15 signature cocktails and eight house-made liqueurs), but the team likes to walk first-timers into Serbian wine: in a May 2026 interview they described starting guests on Serbian Merlot, Cabernet Franc or Sauvignon Blanc before moving on to Prokupac, Vranac and Tamjanika, so ask rather than order from the menu. Sixteen tables, no bar counter, a non-smoking room, a terrace, dogs welcome, and snacks and sharing platters. Tables are booked by phone or WhatsApp. Hours per its website in December 2026: Monday 18:00–00:00, Tuesday–Thursday and Sunday 15:00–00:00, Friday–Saturday 15:00–01:00.
+>
+> *The bar sent us this tip itself. We included it because it fits this page, and checked the details against its own website and an independent interview; nothing was paid or asked in return.*
 
 If you'd rather have someone walk you through it, **guided Serbian wine tastings** are run regularly for visitors — typically a flight of several Balkan or Serbian wines paired with local snacks, hosted in English, often in the **Dorćol** district (the cafe- and bar-heavy inner-city neighbourhood just north-east of the centre). These are an easy, structured entry point if you don't want to navigate a list yourself, and several operators run them most days; book ahead and confirm the current schedule.
 
