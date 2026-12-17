@@ -7,7 +7,7 @@ description: "No visa for US, UK, EU, Canadian or Australian citizens: up to 90 
 lede: "Do you need a visa for Serbia? For US, UK, EU, Canadian and Australian citizens, no: you can visit for up to 90 days in any 180-day period. EU, Swiss, Norwegian and Icelandic citizens can even enter with a national ID card. Serbia is not in Schengen, so its 90 days are separate from your Schengen days. The rule that catches visitors out is different: everyone must be registered with the police within 24 hours of arrival. Here's how entry and registration work, and where to check your own passport."
 heroLabel: "Serbia entry & registration / hero"
 heroAlt: "Entry rules and registration for visiting Serbia"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-17"
 order: 6
 visible: true
 intent: "both"
@@ -125,6 +125,10 @@ Keeping your paperwork in order is part of a smooth trip. For the broader pictur
 Tourist and short business visits are capped at 90 days within 180 days. Longer stays, employment and many forms of study need a temporary or permanent residence permit and the matching entry visa, such as a D visa. Permanent residents follow a different registration rule: eight days to register an address rather than 24 hours.
 
 Residence, work and digital-nomad routes are beyond this arrival-focused page.
+
+> **Listed on request: a relocation and business-setup service.** Novera Management Business Solutions (Vespučijeva 20, New Belgrade; novera.rs) asked to be listed here. According to its website, it helps companies set up in Serbia, recruit staff, and arrange work and residence permits and relocation for employees and their families, in English and Serbian.
+>
+> *Listing note: the firm contacted us. We have not used or reviewed its services, it does not pay us, and this is not a recommendation; we checked only that the company and the services on its website exist. Check any adviser's credentials and terms yourself, and the Serbian authorities for the permit rules.*
 
 ## After passport control
 

@@ -7,7 +7,7 @@ description: "Serbien: kein Visum für EU-Bürger und Schweizer, bis zu 90 Tage 
 lede: "Brauchen Sie ein Visum für Serbien? Für Bürger der USA, des Vereinigten Königreichs, der EU, Kanadas und Australiens nicht: Sie dürfen bis zu 90 Tage innerhalb von 180 Tagen bleiben. Bürger der EU, der Schweiz, Norwegens und Islands können sogar mit dem nationalen Personalausweis (Identitätskarte) einreisen. Serbien gehört nicht zum Schengen-Raum, seine 90 Tage zählen also getrennt von Ihren Schengen-Tagen. Die Regel, über die Besucher stolpern, ist eine andere: Jeder muss binnen 24 Stunden nach der Ankunft bei der Polizei gemeldet sein. Hier steht, wie Einreise und Anmeldung funktionieren und wo Sie die Regeln für Ihren eigenen Pass nachprüfen können."
 heroLabel: "Serbien Einreise & Anmeldung / Hero"
 heroAlt: "Einreisebestimmungen und Anmeldung für den Besuch in Serbien"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-17"
 order: 6
 visible: true
 intent: "both"
@@ -111,6 +111,10 @@ Ordentliche Papiere gehören zu einer reibungslosen Reise. Mehr dazu steht in un
 Touristen- und kurze Geschäftsaufenthalte sind auf 90 Tage innerhalb von 180 Tagen begrenzt. Längere Aufenthalte, Beschäftigung und viele Formen des Studiums erfordern eine befristete oder unbefristete Aufenthaltserlaubnis und das passende Einreisevisum, etwa ein D-Visum. Für Personen mit unbefristetem Aufenthalt gilt eine andere Meldepflicht: acht Tage für die Anmeldung einer Adresse statt 24 Stunden.
 
 Wege zu Aufenthaltserlaubnis, Arbeit und einem Aufenthalt als digitaler Nomade gehen über diese auf die Ankunft ausgerichtete Seite hinaus.
+
+> **Auf Anfrage gelistet: ein Dienstleister für Umzug und Firmengründung.** Novera Management Business Solutions (Vespučijeva 20, Neu-Belgrad; novera.rs) hat darum gebeten, hier genannt zu werden. Laut seiner Website unterstützt das Unternehmen bei der Firmengründung in Serbien, bei der Personalsuche sowie bei Arbeits- und Aufenthaltserlaubnissen und dem Umzug von Mitarbeitenden und ihren Familien, auf Englisch und Serbisch.
+>
+> *Hinweis zur Nennung: Das Unternehmen ist auf uns zugekommen. Wir haben seine Leistungen weder genutzt noch geprüft, es bezahlt uns nicht, und dies ist keine Empfehlung; geprüft haben wir nur, dass es das Unternehmen und die auf seiner Website beschriebenen Leistungen gibt. Prüfen Sie Qualifikation und Konditionen jedes Beraters selbst und die Regeln für Aufenthaltstitel bei den serbischen Behörden.*
 
 ## Nach der Passkontrolle
 

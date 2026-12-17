@@ -1,10 +1,12 @@
-Wine bars page: add Demokratija as a disclosed tip
+Visa pages: relocation service listed on request (EN + DE)
 
-The bar sent a tip by email. Added as a "Tip" box in the wine-bar section
-with facts checked against its website and a May 2026 interview; the note
-says the bar sent it and nothing was asked in return. The email's claim
-that Prokupac and Tamjanika are on the list is not on the bar's own menu,
-so the entry says the team steers guests to them. FAQ answer extended to
-match. Change log BB-CHG-0086.
+Novera Management Business Solutions asked to be listed after the
+/for-businesses form failed for them. Added at the end of "When a short
+stay becomes something longer" as a disclosed note: listed on request,
+not used or reviewed by us, unpaid, not a recommendation; domain as
+plain text, no link. Facts checked against the firm's website.
+
+Found while checking: the get-listed form returns save-failed because
+saving via GitHub commit fails (GITHUB_TOKEN on Vercel).
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
