@@ -68,7 +68,7 @@ const widgetFaqs = [
   {
     question: "How do I get my business listed on BelgradeBest?",
     answer:
-      "Use the get-listed form on this page (or email us). We set up your page free of charge and send you a private edit link — no account or password needed — so you control your text and photos yourself.",
+      "Email us (see Get listed on this page). We review the request, set up your page free of charge and send you a private edit link — no account or password needed — so you control your text and photos yourself.",
   },
 ];
 
@@ -297,39 +297,18 @@ const WIDGETS = [
       <SectionHead
         eyebrow="Get listed"
         title="Tell us about your business"
-        intro="Fill this in and we'll set up your page and send you the private edit link. No obligations, no cost."
+        intro="Send us an email and we'll review your business and reply, usually within a couple of days. No obligations, no cost."
       />
-      <div id="bb-form-sent" hidden>
-        <Note tone="ok">
-          <strong>Received — thank you.</strong> We'll review your request and reply to the email
-          you gave us, usually within a couple of days.
-        </Note>
-      </div>
-      <div id="bb-form-error" hidden>
-        <Note tone="warn">
-          <strong>That didn't go through.</strong> Please try again, or email us directly at{" "}
-          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
-        </Note>
-      </div>
-      <form method="post" action="/api/listing-request" class="c-listing-form" id="bb-listing-form">
-        <label>Business name *<input type="text" name="business" required maxlength="120" /></label>
-        <label>Category *
-          <select name="category" required>
-            <option value="expo-exhibitor">Expo 2027 exhibitor / booth</option>
-            <option value="restaurant-bar">Restaurant / café / bar / club</option>
-            <option value="hotel-apartments">Hotel / apartments</option>
-            <option value="clinic">Clinic / medical</option>
-            <option value="tour-attraction">Tour / attraction</option>
-            <option value="other">Other</option>
-          </select>
-        </label>
-        <label>Contact person<input type="text" name="person" maxlength="80" /></label>
-        <label>Email *<input type="email" name="email" required maxlength="120" /></label>
-        <label>Website / social<input type="text" name="website" maxlength="200" /></label>
-        <label>Anything we should know<textarea name="message" rows="3" maxlength="1000"></textarea></label>
-        <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
-        <button class="c-btn" type="submit">Request my free page</button>
-      </form>
+      <p>Email us with:</p>
+      <ul>
+        <li>your business name and category (Expo exhibitor, restaurant or bar, hotel, tour, other);</li>
+        <li>your address, website or social page;</li>
+        <li>a contact name, and anything visitors should know.</li>
+      </ul>
+      <p class="u-stack-md">
+        <a class="c-btn" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Listing request: ")}`}>Email us to get listed</a>
+      </p>
+      <p>Or write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> from any mail app.</p>
     </Container>
   </section>
 
@@ -357,7 +336,7 @@ const WIDGETS = [
 
   <script is:inline>
     // Widget showroom wiring: color/country controls re-render the live
-    // preview AND rewrite the embed snippet; copy buttons; form result notes.
+    // preview AND rewrite the embed snippet; copy buttons.
     (function () {
       var ORIGIN = "https://belgradebest.com";
       var DEFAULTS = { bg: "#f7f3ec", fg: "#211b16", accent: "#b5462b" };
@@ -436,14 +415,6 @@ const WIDGETS = [
         });
       });
 
-      // Get-listed form result states (?sent=1 / ?error=…).
-      var p = new URLSearchParams(location.search);
-      if (p.get("sent") === "1") {
-        document.getElementById("bb-form-sent").hidden = false;
-        document.getElementById("bb-listing-form").hidden = true;
-      } else if (p.get("error")) {
-        document.getElementById("bb-form-error").hidden = false;
-      }
     })();
   </script>
 </BaseLayout>

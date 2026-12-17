@@ -1,12 +1,9 @@
-Visa pages: relocation service listed on request (EN + DE)
+For businesses: replace the broken get-listed form with an email button
 
-Novera Management Business Solutions asked to be listed after the
-/for-businesses form failed for them. Added at the end of "When a short
-stay becomes something longer" as a disclosed note: listed on request,
-not used or reviewed by us, unpaid, not a recommendation; domain as
-plain text, no link. Facts checked against the firm's website.
-
-Found while checking: the get-listed form returns save-failed because
-saving via GitHub commit fails (GITHUB_TOKEN on Vercel).
+The form saved each request as a GitHub commit, which failed on every
+submission (error=save-failed). Listings are frozen, so instead of
+renewing the token the section now asks businesses to email us, with a
+mailto button (prefilled subject) and a short list of what to include.
+FAQ answer and script comments updated. Change log BB-CHG-0088.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
