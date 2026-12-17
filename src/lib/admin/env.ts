@@ -1,4 +1,4 @@
-import { createHash } from "node:crypto";
+import { createHash, timingSafeEqual } from "node:crypto";
 
 // Runtime env that works both in `astro dev` (Vite → import.meta.env) and in
 // Vercel serverless functions (process.env). Server-only — never import from a
@@ -22,3 +22,11 @@ export function authToken(pw: string): string {
 }
 
 export const AUTH_COOKIE = "bb_admin";
+
+// Constant-time string comparison (password and session cookie checks), so
+// response timing can't leak how much of a guess was right.
+export function safeEqual(a: string, b: string): boolean {
+  const ha = createHash("sha256").update(a).digest();
+  const hb = createHash("sha256").update(b).digest();
+  return timingSafeEqual(ha, hb) && a.length === b.length;
+}

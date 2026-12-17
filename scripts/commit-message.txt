@@ -1,9 +1,11 @@
-For businesses: replace the broken get-listed form with an email button
+Security: remove the old listing-form endpoint, harden the admin login
 
-The form saved each request as a GitHub commit, which failed on every
-submission (error=save-failed). Listings are frozen, so instead of
-renewing the token the section now asks businesses to email us, with a
-mailto button (prefilled subject) and a short list of what to include.
-FAQ answer and script comments updated. Change log BB-CHG-0088.
+- /api/listing-request deleted. The form became an email button, but the
+  endpoint still accepted POSTs; now no public endpoint takes free-text
+  input.
+- Admin password and session-cookie checks are constant-time (no timing
+  leak), the password input is capped, and every wrong password waits
+  1.5 s to slow brute-force guessing.
+Change log BB-CHG-0089.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
