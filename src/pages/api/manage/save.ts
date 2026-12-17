@@ -39,6 +39,9 @@ export const POST: APIRoute = async ({ request, redirect }) => {
       if (!m) return back("error=bad-image-format");
       const b64 = m[1];
       if (Buffer.byteLength(b64, "base64") > MAX_IMG_BYTES) return back("error=image-too-large");
+      // Must really be a JPEG (magic bytes FF D8 FF), not any file renamed.
+      const head = Buffer.from(b64.slice(0, 8), "base64");
+      if (head.length < 3 || head[0] !== 0xff || head[1] !== 0xd8 || head[2] !== 0xff) return back("error=bad-image-format");
       const rel = `public/images/listings/${listing.leg}/${listing.slug}/photo-${n}.jpg`;
       // Overwrites need the current blob sha in GitHub mode.
       let sha: string | null = null;
@@ -67,6 +70,8 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   } catch (e) {
     const msg = (e as Error).message;
     if (msg.includes("invalid token")) return redirect("/manage");
-    return back(`error=${encodeURIComponent(msg.slice(0, 120))}`);
+    // Details stay in the server log; the business sees a fixed code only.
+    console.error("manage save failed:", msg);
+    return back("error=save-failed");
   }
 };

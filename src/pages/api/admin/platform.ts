@@ -21,7 +21,7 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   const leg = String(form.get("leg") ?? "");
   const slug = String(form.get("slug") ?? "");
   const back = String(form.get("back") ?? "/admin/platform");
-  const safeBack = back.startsWith("/admin/platform") ? back : "/admin/platform";
+  const safeBack = /^\/admin\/platform[A-Za-z0-9\-/?=&%._]*$/.test(back) ? back : "/admin/platform";
   try {
     if (form.get("action") === "create") {
       const created = await createListing({
@@ -52,7 +52,7 @@ a{color:var(--accent)}button{background:var(--accent);color:#fff;border:0;border
 <code id="l">${link}</code>
 <p><button onclick="navigator.clipboard.writeText(document.getElementById('l').textContent).then(()=>this.textContent='copied ✓')">Copy link</button></p>
 <p class="muted">Paste it into your email to the business. They open it, edit their page, save — it goes live in ~2 minutes. Revoke any time from the category screen.</p></div>
-<p><a href="${back.startsWith("/admin/platform") ? back : "/admin/platform"}">← back</a></p></body></html>`;
+<p><a href="${safeBack}">← back</a></p></body></html>`;
       return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8" } });
     }
     if (form.get("action") === "restore") {

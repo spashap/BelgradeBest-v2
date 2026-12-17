@@ -1,4 +1,4 @@
-import { createHash, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 
 // Runtime env that works both in `astro dev` (Vite → import.meta.env) and in
 // Vercel serverless functions (process.env). Server-only — never import from a
@@ -30,3 +30,30 @@ export function safeEqual(a: string, b: string): boolean {
   const hb = createHash("sha256").update(b).digest();
   return timingSafeEqual(ha, hb) && a.length === b.length;
 }
+
+// Admin session cookie: "<issued-at ms>.<HMAC>". The HMAC key is
+// ADMIN_SESSION_SECRET when set (rotate it to log every session out), else the
+// password itself. Sessions expire server-side after SESSION_MAX_AGE_S, and a
+// stolen cookie no longer equals a plain hash of the password.
+export const SESSION_MAX_AGE_S = 60 * 60 * 24 * 30;
+function sessionKey(pw: string): string {
+  return env("ADMIN_SESSION_SECRET") || "bb-v2-admin:" + pw;
+}
+function sessionMac(pw: string, iat: string): string {
+  return createHmac("sha256", sessionKey(pw)).update("admin-session:" + iat).digest("hex");
+}
+export function makeSession(pw: string): string {
+  const iat = String(Date.now());
+  return `${iat}.${sessionMac(pw, iat)}`;
+}
+export function validSession(cookie: string, pw: string): boolean {
+  const m = /^(\d{13})\.([a-f0-9]{64})$/.exec(cookie);
+  if (!m) return false;
+  const age = Date.now() - Number(m[1]);
+  if (age < 0 || age > SESSION_MAX_AGE_S * 1000) return false;
+  return safeEqual(m[2], sessionMac(pw, m[1]));
+}
+
+// True on Vercel (preview or production). Used to fail closed when no admin
+// password is configured there.
+export const ON_VERCEL_RUNTIME = typeof process !== "undefined" && !!process.env.VERCEL;

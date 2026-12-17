@@ -21,7 +21,14 @@ Astro.response.headers.set("Referrer-Policy", "no-referrer");
 
 const token = Astro.url.searchParams.get("token") ?? "";
 const saved = Astro.url.searchParams.get("saved") === "1";
-const error = Astro.url.searchParams.get("error");
+const ERRORS: Record<string, string> = {
+  "bad-image-format": "a photo was not a JPEG image",
+  "image-too-large": "a photo was too large",
+  "save-failed": "something went wrong on our side",
+};
+const errorCode = Astro.url.searchParams.get("error");
+// Only fixed messages are shown, never text taken from the URL.
+const error = errorCode ? (ERRORS[errorCode] ?? ERRORS["save-failed"]) : null;
 const listing = token ? await findByToken(token) : null;
 
 const meta = pageMetadata({

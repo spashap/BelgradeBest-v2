@@ -184,6 +184,7 @@ export async function listingHistory(leg: string, slug: string): Promise<GhCommi
 export async function restoreListingVersion(leg: string, slug: string, ref: string): Promise<void> {
   if (!usingGitHub()) throw new Error("restore needs GitHub mode (prod)");
   if (!/^[a-f0-9]{7,40}$/.test(ref)) throw new Error("bad ref");
+  if (!/^[a-z0-9-]+$/.test(leg) || !/^[a-z0-9-]+$/.test(slug)) throw new Error("bad leg/slug");
   const rel = `${DIR}/${leg}/${slug}.json`;
   const at = (await gh(`contents/${rel}?ref=${ref}`)) as { content: string };
   const oldText = Buffer.from(at.content, "base64").toString("utf8");
@@ -210,6 +211,7 @@ export async function issueManageToken(leg: string, slug: string): Promise<strin
 }
 
 export async function revokeManageToken(leg: string, slug: string): Promise<void> {
+  if (!/^[a-z0-9-]+$/.test(leg) || !/^[a-z0-9-]+$/.test(slug)) throw new Error("bad leg/slug");
   const rel = `${DIR}/${leg}/${slug}.json`;
   const { text, sha } = await getFileForWrite(rel);
   const l = JSON.parse(text) as Listing;

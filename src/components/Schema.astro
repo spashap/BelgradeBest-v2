@@ -5,4 +5,4 @@ interface Props {
 }
 const { schemas } = Astro.props;
 ---
-{schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+{schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g, "\\u003c")} />)}

@@ -7,7 +7,9 @@ import { setRadarActioned, triggerRadarWorkflow } from "../../../lib/admin/store
 export const POST: APIRoute = async ({ request, redirect }) => {
   const form = await request.formData();
   const action = String(form.get("action") ?? "");
-  const back = String(form.get("back") ?? "/admin/radar") || "/admin/radar";
+  const rawBack = String(form.get("back") ?? "");
+  // Only same-admin relative paths (no open redirect).
+  const back = /^\/admin\/[A-Za-z0-9\-/?=&%._]*$/.test(rawBack) ? rawBack : "/admin/radar";
   const sep = back.includes("?") ? "&" : "?";
   try {
     if (action === "run") {

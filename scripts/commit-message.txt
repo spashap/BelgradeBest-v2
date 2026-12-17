@@ -1,11 +1,18 @@
-Security: remove the old listing-form endpoint, harden the admin login
+Security hardening after a full scan: admin sessions, CSRF, manage portal
 
-- /api/listing-request deleted. The form became an email button, but the
-  endpoint still accepted POSTs; now no public endpoint takes free-text
-  input.
-- Admin password and session-cookie checks are constant-time (no timing
-  leak), the password input is capped, and every wrong password waits
-  1.5 s to slow brute-force guessing.
-Change log BB-CHG-0089.
+- Admin session cookie is now signed and expires after 30 days on the
+  server (was a fixed hash of the password, valid forever). Optional
+  ADMIN_SESSION_SECRET rotates all sessions. Existing sessions log out once.
+- Admin fails closed on Vercel when no password is configured (was open).
+- /api/admin/* and /api/manage/*: POST only (405 instead of a 500 crash),
+  cross-site Origin rejected with 403 (CSRF guard).
+- Admin and /manage responses are sent with Cache-Control: private, no-store.
+- Admin "back" targets limited to /admin paths (no open redirect, no HTML
+  injection on the manage-link page); restore/revoke validate leg/slug.
+- /manage: fixed error messages instead of URL text or GitHub error bodies;
+  uploaded photos must really be JPEGs.
+- JSON-LD escapes "<".
+- npm audit fix: 32 -> 18 advisories; the rest need the astro 7 upgrade.
+Change log BB-CHG-0090.
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

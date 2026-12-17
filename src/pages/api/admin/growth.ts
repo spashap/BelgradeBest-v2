@@ -7,7 +7,9 @@ import { setGrowthTask } from "../../../lib/admin/store";
 export const POST: APIRoute = async ({ request, redirect }) => {
   const form = await request.formData();
   const id = String(form.get("id") ?? "");
-  const back = String(form.get("back") ?? "/admin/growth") || "/admin/growth";
+  const rawBack = String(form.get("back") ?? "");
+  // Only same-admin relative paths (no open redirect).
+  const back = /^\/admin\/[A-Za-z0-9\-/?=&%._]*$/.test(rawBack) ? rawBack : "/admin/growth";
   const sep = back.includes("?") ? "&" : "?";
   try {
     const done = form.has("done") ? form.get("done") === "1" : undefined;
