@@ -8,7 +8,8 @@ lede: "Belgrad ist vom 15. Mai bis 15. August 2027 Gastgeber einer Specialised E
 heroLabel: "Expo 2027 Komplettguide / Hero"
 heroAlt: "Die Expo 2027 und die Skyline von Belgrad im Abendlicht – der komplette Besucherguide"
 nextStep: "/expo-2027/where-to-stay-for-expo"
-lastUpdated: "2026-11-16"
+nextStepText: "Die Unterkunft können Sie schon jetzt stornierbar buchen. Die Viertel im Vergleich, mit konkreten Hotels."
+lastUpdated: "2026-12-24"
 order: 2
 visible: true
 intent: "both"
@@ -39,7 +40,7 @@ faqs:
 unknowns: []
 ---
 
-**Kurzantwort für die Planung:** Belgrad ist vom **15. Mai bis 15. August 2027** Gastgeber einer [Specialised Expo (EN)](/glossary/specialised-expo) in **Surčin**, neben dem [Flughafen Nikola Tesla (EN)](/glossary/nikola-tesla-airport). Planen Sie für die Expo selbst **2–3 Tage** ein, oder **4–5 Tage**, um die Stadt mit einzubeziehen. **Klären Sie zuerst die Unterkunft**: Anders als Tickets, die noch nicht im Verkauf sind, lässt sie sich schon jetzt stornierbar buchen. Rechnen Sie damit, dass **die Eröffnungswoche und die Wochenenden am vollsten sind**. Alles Weitere unten – und auf den verlinkten Detailseiten – ist das Detail dahinter.
+**Kurzantwort für die Planung:** Belgrad ist vom **15. Mai bis 15. August 2027** Gastgeber einer [Specialised Expo (EN)](/glossary/specialised-expo) in **Surčin**, neben dem [Flughafen Nikola Tesla (EN)](/glossary/nikola-tesla-airport). Planen Sie für die Expo selbst **2–3 Tage** ein, oder **4–5 Tage**, um die Stadt mit einzubeziehen. **Klären Sie zuerst die [Unterkunft zur Expo](/de/expo-2027/where-to-stay-for-expo)**: Anders als Tickets, die noch nicht im Verkauf sind, lässt sie sich schon jetzt stornierbar buchen. Rechnen Sie damit, dass **die Eröffnungswoche und die Wochenenden am vollsten sind**. Alles Weitere unten – und auf den verlinkten Detailseiten – ist das Detail dahinter.
 
 Diese Seite ist der Besucher-Hub. Sie orientiert Sie und führt Sie dann zu den vertiefenden Seiten: [was eine Specialised Expo eigentlich ist](/de/expo-2027/what-is-it), [Anreise](/de/expo-2027/getting-there), [Tickets](/de/expo-2027/tickets), [teilnehmende Länder (EN)](/expo-2027/tracker) und [das Programm](/de/expo-2027/programme) – sowie die evergreen Belgrad-Bereiche [Unterkunft zur Expo](/de/expo-2027/where-to-stay-for-expo) und den praktischen Teil einer Reise unter [Reise planen (EN)](/plan-your-trip).
 
@@ -99,7 +100,9 @@ Die Tageswerte sollte man genau lesen. Die Participants-FAQ modelliert im Schnit
 
 Das ist der Teil, bei dem Sie jetzt handeln sollten. Analysen weisen darauf hin, dass über vier Millionen Besucher in drei Monaten fast dem **Dreifachen von Belgrads normalem Jahres-Touristenvolumen** entsprächen – ein Vergleich, den man vorsichtig lesen sollte, denn Expo-*Besuche* umfassen Einwohner, Tagesgäste und Wiedereintritte, während Touristenzahlen Ankünfte zählen – gegenüber einer Stadt mit derzeit rund **8.000 Hotelzimmern** (rund 116 Hotelbetrieben), einer gemeldeten Pipeline von vielleicht acht bis fünfzehn neuen Hotels mit rund 2.000 Zimmern bis 2027 und einem geplanten 378-Zimmer-Hotel direkt auf dem Expo-Gelände. Die serbische Regierung hat über 80 Mio. € an Subventionen für den Hotelbau an die Expo-Vorbereitungen geknüpft. Wie viele Besucher ein Bett brauchen, hat allerdings niemand veröffentlicht; behandeln Sie einen angespannten Markt daher als Risiko, nicht als Prognose. Genau deshalb lohnt es sich, **die Unterkunft zuerst zu klären**: Anders als Tickets (nicht im Verkauf) lässt sie sich schon jetzt stornierbar buchen, sobald Ihre Reisedaten feststehen.
 
-Dieser Hub bewertet keine Hotels und nennt keine Preise – das gehört auf die dedizierte Seite. Kurz gefasst: Der historische Kern hält Sie in der Stadt, die Sie vermutlich ohnehin sehen wollten, während die Seite Neu-Belgrad und Surčin näher am Expo-Gelände liegt und Atmosphäre gegen eine geringere Entfernung zum Gelände eintauscht. Die Aufschlüsselung nach Vierteln und wie Sie wählen, finden Sie unter [Wo übernachten zur Expo 2027](/de/expo-2027/where-to-stay-for-expo) – jedes Viertel mit seiner Expo-Buslinie und konkreten Hotels –, den allgemeinen Überblick unter [Unterkunft in Belgrad](/de/where-to-stay/where-to-stay-in-belgrade).
+Diese Seite nennt keine Preise und bewertet nicht jedes Hotel. Kurz gefasst: Der historische Kern hält Sie in der Stadt, die Sie vermutlich ohnehin sehen wollten, während die Seite Neu-Belgrad und Surčin näher am Expo-Gelände liegt und Atmosphäre gegen eine geringere Entfernung zum Gelände eintauscht. Die Aufschlüsselung nach Vierteln und wie Sie wählen, finden Sie unter [Wo übernachten zur Expo 2027](/de/expo-2027/where-to-stay-for-expo) – jedes Viertel mit seiner Expo-Buslinie und konkreten Hotels –, den allgemeinen Überblick unter [Unterkunft in Belgrad](/de/where-to-stay/where-to-stay-in-belgrade).
+
+[Unterkünfte](aff:pick/new-belgrade)
 
 ## Eine einfache Planungsreihenfolge
 

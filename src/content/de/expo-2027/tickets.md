@@ -8,7 +8,8 @@ lede: "Tickets für die Expo 2027 Belgrad sind weiterhin nicht im Verkauf, und e
 heroLabel: "Expo-2027-Tickets / Hero"
 heroAlt: "Der Eingang zur Expo 2027 in Belgrad zur goldenen Stunde"
 nextStep: "/expo-2027/where-to-stay-for-expo"
-lastUpdated: "2026-11-15"
+nextStepText: "Tickets gibt es noch nicht, stornierbare Hotelzimmer schon. Die Viertel im Vergleich, mit konkreten Hotels."
+lastUpdated: "2026-12-24"
 order: 6
 visible: true
 intent: "both"
@@ -48,6 +49,12 @@ _Zuletzt geprüft: 15. November 2026._
 Nein. Stand **15. November 2026** sind Tickets für die Expo 2027 Belgrad **nicht im Verkauf**, und es wurden keine Preise bekannt gegeben. Die offizielle Programmseite der Expo 2027 zeigt weiterhin den Status **„Tickets available soon“** auf Englisch und **„Ulaznice uskoro dostupne“** auf Serbisch – denselben Status wie seit dem Sommer.
 
 Entscheidend ist, was *nicht* geschehen ist. Der eigene Zeitplan des Veranstalters sah den Verkaufsstart für den **15. September 2026** vor. Dieser Tag verstrich ohne Verkaufsbeginn, ohne Preisliste und ohne Ankündigung einer Verschiebung. Serbische Medien berichten nahezu täglich über die Expo 2027 und meldeten zwischen dem 15. und 17. September durchgehend Expo-Nachrichten – Jamaikas Teilnahmevertrag, ein Abkommen zur technischen Zusammenarbeit, slowakische Reisepakete –, aber nichts über einen Ticketverkaufsstart.
+
+## Was Sie jetzt schon buchen können: die Unterkunft
+
+Für die Planung müssen Sie nicht auf den Ticketverkauf warten. Ein Hotelzimmer lässt sich schon jetzt buchen; achten Sie auf einen stornierbaren Tarif, solange Tickets und Preise offen sind. Am nächsten am Gelände liegen Surčin und Neu-Belgrad, auf derselben Seite der Save. Alle Viertel im Vergleich, mit den angekündigten Expo-Buslinien: [Wo übernachten zur Expo 2027](/de/expo-2027/where-to-stay-for-expo).
+
+[Unterkünfte](aff:pick/expo)
 
 ## Zwei Starttermine sind inzwischen verstrichen
 

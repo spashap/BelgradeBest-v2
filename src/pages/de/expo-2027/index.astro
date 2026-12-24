@@ -19,6 +19,8 @@ import Faq from "../../../components/Faq.astro";
 import ArticleHero from "../../../components/ArticleHero.astro";
 import Schema from "../../../components/Schema.astro";
 import NextStep from "../../../components/NextStep.astro";
+import AffClick from "../../../components/AffClick.astro";
+import { pickHtml } from "../../../lib/aff-inline";
 import { pageMetadata } from "../../../lib/metadata";
 import { SITE, EXPO, CONFIG } from "../../../lib/site";
 import { breadcrumbSchema, faqSchema, expoEventSchema } from "../../../lib/schemas";
@@ -82,8 +84,8 @@ const facts = [
   { label: "Termine", text: `${dates} – 93 Tage`, href: dePath(`/${LEG}/guide`) },
   { label: "Ort", text: `${EXPO.venue}, im Westen Belgrads – rund 5 km vom Flughafen Nikola Tesla`, href: dePath(`/${LEG}/getting-there`) },
   { label: "Tickets", text: "Weiterhin nicht im Verkauf – drei angekündigte Starttermine sind verstrichen (zuletzt Pakete slowakischer Reisebüros, 1. November 2026); keine Preise, kein neues Datum", href: dePath(`/${LEG}/tickets`) },
+  { label: "Übernachten", text: "Schon jetzt stornierbar buchbar: Neu-Belgrad, Zemun oder Flughafennähe für das Gelände, die Altstadt für die Stadt", href: dePath(`/${LEG}/where-to-stay-for-expo`) },
   { label: "Anreise", text: "Ankunft am Flughafen: Bus 72, Minibus A1, Taxi und Transfer im Vergleich", href: dePath("/plan-your-trip/airport-to-city") },
-  { label: "Übernachten", text: "Neu-Belgrad, Zemun oder Flughafennähe für das Gelände, die Altstadt für die Stadt", href: dePath(`/${LEG}/where-to-stay-for-expo`) },
   { label: "Thema", text: `${EXPO.theme} – Spiel, Sport und Musik als verbindende Sprache`, href: dePath(`/${LEG}/what-is-it`) },
   { label: "Teilnehmer", text: `${officialCount} registrierte Länder laut Veranstalter (Stand August 2026); ${namedCount} davon namentlich bekannt`, href: `/${LEG}/tracker` },
 ];
@@ -91,6 +93,9 @@ const facts = [
 // Hand-off to the German Expo stay page under the facts table (it converts;
 // the busiest German pages linked the English stay hub until Dec 2026).
 const stayDe = (await getCollection("de")).find((e) => e.data.leg === LEG && e.data.slug === "where-to-stay-for-expo");
+// Three named hotels on the hub itself (Dec 2026): most hub readers go on to
+// the tickets page, almost none to the stay page. "" while Booking.com is off.
+const hotels = pickHtml("expo", "de", LEG);
 
 const faqs = [
   {
@@ -162,9 +167,11 @@ const schemas: object[] = [
         kicker="Nächster Schritt: Unterkunft"
         href={dePath(`/${LEG}/where-to-stay-for-expo`)}
         title={stayDe.data.title}
-        body={stayDe.data.description}
+        body="Tickets gibt es noch nicht, stornierbare Hotelzimmer schon. Die Viertel im Vergleich, mit konkreten Hotels."
       />
     ) : null}
+    {hotels ? <div class="c-article" set:html={hotels} /> : null}
+    {hotels ? <AffClick /> : null}
   </Container>
 
   <Container>

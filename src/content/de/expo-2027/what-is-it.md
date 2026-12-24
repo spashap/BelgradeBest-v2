@@ -8,6 +8,7 @@ lede: "Die Expo 2027 Belgrad ist die erste Spezialisierte Expo (Specialised Expo
 heroLabel: "Was ist eine Spezialisierte Expo / Hero"
 heroAlt: "Belgrads Flüsse und Skyline zur goldenen Stunde — die Gastgeberstadt der Expo 2027"
 nextStep: "/expo-2027/where-to-stay-for-expo"
+nextStepText: "Sie möchten hinfahren? Die Viertel im Vergleich, mit angekündigten Expo-Buslinien und konkreten Hotels."
 lastUpdated: "2026-11-20"
 order: 1
 visible: true

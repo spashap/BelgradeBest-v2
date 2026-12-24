@@ -236,7 +236,7 @@ const schemas: object[] = [
             kicker={T ? T.nextStep : "Next step"}
             href={next.href}
             title={next.title}
-            body={next.body}
+            body={d.nextStepText ?? next.body}
             hreflang={isTr && !next.href.startsWith(`/${lang}/`) ? "en" : undefined}
           />
         ) : null

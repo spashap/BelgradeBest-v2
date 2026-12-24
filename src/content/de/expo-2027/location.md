@@ -8,6 +8,7 @@ lede: "Die Expo 2027 liegt nicht im Zentrum von Belgrad. Sie entsteht auf freiem
 heroLabel: "Expo-2027-Gelände in Surčin, Luftaufnahme"
 heroAlt: "Luftaufnahme der flachen Ebene von Surčin am westlichen Stadtrand von Belgrad, wo der Expo-2027-Bezirk entsteht"
 nextStep: "/expo-2027/where-to-stay-for-expo"
+nextStepText: "Welche Viertel auf der Expo-Seite der Save liegen und welche konkreten Hotels es dort gibt."
 lastUpdated: "2026-11-15"
 order: 5
 visible: true

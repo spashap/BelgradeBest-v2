@@ -54,6 +54,9 @@ const articleSchema = z.object({
     // A reference only: title/teaser come from the target page (its twin in the
     // reader's language when one exists).
     nextStep: z.string().optional(),
+    // Optional teaser for that card, written for the reader of THIS page. Without
+    // it the card repeats the target's SEO description, which is long and generic.
+    nextStepText: z.string().optional(),
 });
 
 const articles = defineCollection({

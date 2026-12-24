@@ -1,18 +1,12 @@
-Security hardening after a full scan: admin sessions, CSRF, manage portal
+German Expo pages: hotel cards where readers are, clearer next step
 
-- Admin session cookie is now signed and expires after 30 days on the
-  server (was a fixed hash of the password, valid forever). Optional
-  ADMIN_SESSION_SECRET rotates all sessions. Existing sessions log out once.
-- Admin fails closed on Vercel when no password is configured (was open).
-- /api/admin/* and /api/manage/*: POST only (405 instead of a 500 crash),
-  cross-site Origin rejected with 403 (CSRF guard).
-- Admin and /manage responses are sent with Cache-Control: private, no-store.
-- Admin "back" targets limited to /admin paths (no open redirect, no HTML
-  injection on the manage-link page); restore/revoke validate leg/slug.
-- /manage: fixed error messages instead of URL text or GitHub error bodies;
-  uploaded photos must really be JPEGs.
-- JSON-LD escapes "<".
-- npm audit fix: 32 -> 18 advisories; the rest need the astro 7 upgrade.
-Change log BB-CHG-0090.
+- German Expo hub and tickets page: card with three hotels on the Expo side
+  of the city. German guide: New Belgrade hotel card in the stay section and
+  a stay-page link in the short answer.
+- Tickets page: new short section on what can be booked already.
+- Hub: accommodation row moved up, right after tickets.
+- Next-step card: optional nextStepText frontmatter, so each page gives its
+  own short reason instead of repeating the stay page's SEO description.
+- Growth log: BB-CHG-0091.
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

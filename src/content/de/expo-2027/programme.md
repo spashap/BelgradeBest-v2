@@ -8,6 +8,7 @@ lede: "Das Motto der Expo 2027 — Play for Humanity: Sport and Music for All (S
 heroLabel: "Expo-2027-Programm / Hero"
 heroAlt: "Die Promenade der Expo 2027 in Belgrad zur goldenen Stunde — Sport, Musik und Spiel"
 nextStep: "/expo-2027/where-to-stay-for-expo"
+nextStepText: "Sie kennen Ihre Reisedaten? Die Viertel im Vergleich, mit angekündigten Expo-Buslinien und konkreten Hotels."
 lastUpdated: "2026-11-20"
 order: 3
 visible: true
