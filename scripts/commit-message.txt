@@ -1,12 +1,8 @@
-German Expo pages: hotel cards where readers are, clearer next step
+English Expo tickets page: hotel card and clearer next step
 
-- German Expo hub and tickets page: card with three hotels on the Expo side
-  of the city. German guide: New Belgrade hotel card in the stay section and
-  a stay-page link in the short answer.
-- Tickets page: new short section on what can be booked already.
-- Hub: accommodation row moved up, right after tickets.
-- Next-step card: optional nextStepText frontmatter, so each page gives its
-  own short reason instead of repeating the stay page's SEO description.
-- Growth log: BB-CHG-0091.
+- New short section on what can already be booked (a refundable room), with
+  three hotels on the Expo side of the city, as on the German page.
+- Next-step card gives a specific reason to open the Expo stay page.
+- No ticket facts changed. Growth log: BB-CHG-0092.
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

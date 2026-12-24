@@ -8,7 +8,8 @@ lede: "Expo 2027 Belgrade tickets are still not on sale, and still have no publi
 heroLabel: "Expo 2027 tickets / hero"
 heroAlt: "The entrance to Expo 2027 in Belgrade at golden hour"
 nextStep: "/expo-2027/where-to-stay-for-expo"
-lastUpdated: "2026-11-15"
+nextStepText: "Tickets are not out yet, but refundable hotel rooms are. The areas compared, with specific hotels."
+lastUpdated: "2026-12-24"
 order: 6
 visible: true
 intent: "both"
@@ -48,6 +49,12 @@ _Last verified: 15 November 2026._
 No. As of **15 November 2026**, Expo 2027 Belgrade tickets are **not on sale** and no prices have been announced. The official Expo 2027 programme page still displays the status **"Tickets available soon"** in English and **"Ulaznice uskoro dostupne"** in Serbian — the same status it has shown since the summer.
 
 The significant thing is what did *not* happen. The organiser's own timetable put the sales start on **15 September 2026**. That day came and went with no launch, no price list, and no announcement of a delay. Serbian outlets cover Expo 2027 almost daily and ran a steady stream of Expo news across 15–17 September — Jamaica signing its participation agreement, a technical-cooperation deal, Slovak travel packages — with nothing about tickets going on sale.
+
+## What you can already book: your room
+
+You don't have to wait for tickets to sort out where you'll sleep. Hotel rooms can be booked now; pick a rate with free cancellation while ticket dates and prices are still open. Surčin and New Belgrade are closest to the site, on the same side of the Sava. All the areas compared, with the announced Expo bus lines: [where to stay for Expo 2027](/expo-2027/where-to-stay-for-expo).
+
+[Places to stay](aff:pick/expo)
 
 ## Two start dates have now slipped
 
