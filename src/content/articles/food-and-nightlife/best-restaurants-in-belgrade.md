@@ -7,7 +7,7 @@ description: "The best restaurants in Belgrade by area and category — the Mich
 lede: "Looking for the best restaurants in Belgrade? The city grew up fast — a Michelin selection since 2022, two starred kitchens, and a confident 'New Balkan' movement. Here's where to eat, organised by area and by what you want the evening to be, with durable anchors you can book confidently and honest flags on what's new."
 heroLabel: "Best restaurants in Belgrade / hero"
 heroAlt: "A plated fine-dining New Balkan dish with a glass of wine"
-lastUpdated: "2026-11-15"
+lastUpdated: "2026-12-28"
 order: 7
 visible: true
 intent: "both"
@@ -46,7 +46,17 @@ What changes year to year is the detail. The Michelin Belgrade selection grew fr
 
 Fine dining in Belgrade clusters in the historic core, where a handful of durable, multiply-recognised rooms form a safe backbone for any trip. These are the restaurants with multi-year recognition, historic settings or long ownership — the ones you can book with confidence.
 
-**Salon 1905** is the city's marquee fine-dining experience, set in the landmark turn-of-the-century Geozavod building near the Sava end of the old town — a masterpiece of mixed Baroque and Art Nouveau architecture, its interior wrapped in brass, marble and gold. It serves a surprise seasonal tasting menu built around top Serbian produce (you choose only the number of courses), has been repeatedly Michelin-listed since the first Belgrade selection, and carries further recognition beyond Michelin (Gault&Millau toques, a La Liste world ranking, JRE membership). The combination of a landmark building and sustained, multi-source recognition makes it a dependable choice (Michelin status as of the 2026 selection).
+**Salon 1905** is the city's marquee fine-dining experience, set in the landmark turn-of-the-century Geozavod building near the Sava end of the old town — a masterpiece of mixed Baroque and Art Nouveau architecture, its interior wrapped in brass, marble and gold. It serves a seasonal tasting menu built around Serbian produce, with no à la carte (you choose the number of courses), has been repeatedly Michelin-listed since the first Belgrade selection, and carries further recognition beyond Michelin (Gault&Millau toques, a La Liste world ranking, JRE membership). The combination of a landmark building and sustained, multi-source recognition makes it a dependable choice (Michelin status as of the 2026 selection).
+
+Practical details for Salon 1905, from its own website and the restaurant, December 2026:
+
+- **Price per person, food only:** three courses €90 (lunch, until 16:00), five courses €135, seven courses €170. With Serbian wine pairing: €220 for five courses, €270 for seven.
+- **Vegetarian:** a separate five-course menu called Garden, €135. The kitchen says it cannot do vegan or strictly gluten-free meals, or cater for severe dairy allergies.
+- **Hours:** Monday to Saturday 14:00–00:00, kitchen until 23:00; closed Sunday. Live jazz on Friday and Saturday.
+- **Chef:** Stefan Tomić.
+- **Where and how to book:** Karađorđeva 48, first floor; reserve on [its website](https://www.salon1905.rs/).
+
+*The restaurant wrote to us with some of these details. We checked them against its website, which matched; only the Garden price comes from the restaurant alone. Nothing was paid or asked in return.*
 
 **Langouste** is a long-running upscale seafood specialist with river views near Kosančićev venac in the historic centre, and in the latest selection it became one of Belgrade's two Michelin-*starred* kitchens, with refined, contemporary interpretations of local products (Michelin-starred as of the 2026 selection — star status is perishable, so confirm before you book). It's a reliable pick when you want fish and a view at the top end.
 
@@ -80,7 +90,7 @@ For business dinners, the city's corporate and investor dining clusters in hotel
 
 For the best restaurants in Belgrade, treat a reservation as the default. Fine-dining and Michelin-listed kitchens strongly recommend booking, particularly at weekends and for prime or window seating, and several of the tasting-menu rooms take only a limited number of covers a night; the popular Beton Hala and river-view tables fill up too. Casual bistros and neighbourhood places are usually fine to walk into midweek, but a quick call never hurts for a larger group (indicative, as of 2026).
 
-Dress runs from smart-casual to elegant at the top rooms; you won't need a jacket-and-tie level of formality, but shorts and sportswear feel out of place at fine dining. On price: Belgrade is noticeably cheaper than Western European capitals — cost-of-living trackers put a typical restaurant meal here well below the US and Western-EU average, and even the city's priciest tasting menus cost a fraction of comparable Paris or London tables (indicative, as of 2026). Prices move with inflation and exchange rates, though, so rather than quote figures that will quickly date, check current menus directly before you book.
+Dress runs from smart-casual to elegant at the top rooms; you won't need a jacket-and-tie level of formality, but shorts and sportswear feel out of place at fine dining. On price: Belgrade is noticeably cheaper than Western European capitals — cost-of-living trackers put a typical restaurant meal here well below the US and Western-EU average, though the top tasting menus are a real splurge: Salon 1905's run from €90 to €170 per person before drinks (December 2026). Prices move, so check the current menu before you book.
 
 ## What about wine?
 
