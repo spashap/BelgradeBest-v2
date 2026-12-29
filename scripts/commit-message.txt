@@ -1,10 +1,11 @@
-SIM page: real eSIM and tourist SIM prices
+Expo tickets pages: reported prices, clearly marked unconfirmed
 
-Prices checked on the sellers' own pages on 29 December 2026:
-- Travel eSIMs: Airalo, Nomad and Holafly in a comparison table.
-- Serbian operators: A1 Welcome SIM (1,000 RSD), Yettel Tourist plan
-  (1,399 RSD), mts Turist and Super Turist SIM (price not published).
-- Corrected the old A1 and mts prices and the 5 to 20+ USD eSIM range.
-- Clarified that a Serbian operator's eSIM still needs registration.
+One Romanian report (May 2026) gives 3,000, 8,000 and 15,000 dinars for
+one-day, three-day and season tickets. Added to the English, German, Slovak
+and Czech tickets pages in a separate section that labels every figure
+unconfirmed, calls them speculation and says why we don't rely on them.
+
+Titles, descriptions, FAQs and the price table are unchanged: no official
+price exists. Official site re-checked on 29 December 2026.
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

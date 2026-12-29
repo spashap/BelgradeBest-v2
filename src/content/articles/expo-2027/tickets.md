@@ -9,7 +9,7 @@ heroLabel: "Expo 2027 tickets / hero"
 heroAlt: "The entrance to Expo 2027 in Belgrade at golden hour"
 nextStep: "/expo-2027/where-to-stay-for-expo"
 nextStepText: "Tickets are not out yet, but refundable hotel rooms are. The areas compared, with specific hotels."
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-29"
 order: 6
 visible: true
 intent: "both"
@@ -103,7 +103,7 @@ What the contract still does **not** tell you: prices, the online sales channel,
 
 ## How much do Expo 2027 tickets cost?
 
-Expo 2027 ticket prices are **not yet announced** as of 15 November 2026. The organiser has not published any per-day, multi-day, or season pass pricing, so **any specific figure you see quoted elsewhere is not an official Expo price.** If a website states an Expo 2027 ticket price as fact today, treat it with caution — there isn't one yet.
+Expo 2027 ticket prices are **not yet announced** as of 29 December 2026. The organiser has not published any per-day, multi-day, or season pass pricing, so **any specific figure you see quoted elsewhere is not an official Expo price.** If a website states an Expo 2027 ticket price as fact today, treat it with caution — there isn't one yet.
 
 For context on what to *expect* (clearly: expected, not confirmed), Specialised-Expo tickets at recent editions have typically been sold as a tiered range — single-day adult tickets, discounted child/student/senior tickets, and multi-day or season passes — usually cheaper if bought online in advance than at the gate. Belgrade's organiser has not confirmed any of this structure, but it's the normal pattern and gives you a sense of how pricing will likely be framed when it appears.
 
@@ -115,6 +115,22 @@ The table below is a tracker, not a price list. Every price cell stays "Not yet 
 | Three-day ticket | — | Type confirmed (printing contract, Aug 2026); price not yet announced |
 | Child / student / senior concessions | — | Not yet announced |
 | Season pass | — | Not yet announced |
+
+### Unconfirmed: the ticket prices one report mentions
+
+**These are not official prices. Treat them as speculation and don't budget on them.** In May 2026 a Romanian travel site, [Ora de Turism](https://otur.ro/expo-2027-belgrad-participanti-evenimente-pretul-biletelor-de-acces/), published a talk it attributes to a commercial manager of Expo 2027. These figures appear in it:
+
+- **One day (unconfirmed):** 3,000 dinars, about €26
+- **Three days (unconfirmed):** 8,000 dinars, about €68
+- **Season pass (unconfirmed):** 15,000 dinars, about €128
+
+Why we don't rely on them:
+
+- We found no second source for these prices.
+- The same talk had sales starting on 15 September 2026, and that didn't happen.
+- The [official Expo website](https://expobelgrade2027.org/en/intro) still says that ticket prices "will be announced" (checked 29 December 2026).
+
+The real prices could be higher or lower. We'll replace this section as soon as the organiser publishes them.
 
 ## Where will Expo 2027 tickets be sold?
 

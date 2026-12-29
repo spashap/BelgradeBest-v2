@@ -8,7 +8,7 @@ lede: "Vstupenky na Expo 2027 v Bělehradě stále nejsou v prodeji a stále nem
 heroLabel: "Vstupenky na Expo 2027 / hero"
 heroAlt: "Vstup na Expo 2027 v Bělehradě při zlaté hodince"
 nextStep: "/expo-2027/where-to-stay-for-expo"
-lastUpdated: "2026-11-15"
+lastUpdated: "2026-12-29"
 order: 6
 visible: true
 intent: "both"
@@ -96,7 +96,7 @@ Co smlouva stále **neprozrazuje**: ceny, online prodejní kanál, slevové kate
 
 ## Kolik stojí vstupenky na Expo 2027?
 
-Ceny vstupenek na Expo 2027 k 15. listopadu 2026 **zatím nebyly oznámeny**. Pořadatel nezveřejnil žádné ceny jednodenních, vícedenních ani sezónních vstupenek, takže **jakýkoli konkrétní údaj, který vidíte jinde, není oficiální cenou Expa.** Pokud nějaký web dnes uvádí cenu vstupenky na Expo 2027 jako fakt, berte ji s rezervou – žádná zatím neexistuje.
+Ceny vstupenek na Expo 2027 k 29. prosinci 2026 **zatím nebyly oznámeny**. Pořadatel nezveřejnil žádné ceny jednodenních, vícedenních ani sezónních vstupenek, takže **jakýkoli konkrétní údaj, který vidíte jinde, není oficiální cenou Expa.** Pokud nějaký web dnes uvádí cenu vstupenky na Expo 2027 jako fakt, berte ji s rezervou – žádná zatím neexistuje.
 
 Pro představu, co *očekávat* (výslovně: očekávané, nikoli potvrzené): vstupenky na specializované výstavy Expo se v posledních ročnících obvykle prodávaly v několika cenových kategoriích – jednodenní vstupenky pro dospělé, zlevněné vstupenky pro děti, studenty a seniory a vícedenní nebo sezónní vstupenky – a při online nákupu předem bývaly zpravidla levnější než u brány. Bělehradský pořadatel nic z této struktury nepotvrdil, ale je to běžný vzorec a dává představu, jak budou ceny pravděpodobně koncipovány, až se objeví.
 
@@ -108,6 +108,22 @@ Tabulka níže je průběžný přehled, ne ceník. Každá buňka s cenou zůst
 | Třídenní vstupenka | — | Druh potvrzen (smlouva na tisk, srpen 2026); cena zatím neoznámena |
 | Slevy pro děti, studenty a seniory | — | Zatím neoznámeno |
 | Sezónní vstupenka | — | Zatím neoznámeno |
+
+### Nepotvrzeno: ceny vstupenek z jediného článku
+
+**Nejde o oficiální ceny. Berte je jako spekulaci a neplánujte podle nich rozpočet.** Rumunský cestovatelský web [Ora de Turism](https://otur.ro/expo-2027-belgrad-participanti-evenimente-pretul-biletelor-de-acces/) zveřejnil v květnu 2026 prezentaci, kterou připisuje obchodnímu manažerovi Expa 2027. Uvádějí se v ní tyto částky:
+
+- **Jeden den (nepotvrzeno):** 3 000 dinárů, asi 26 €
+- **Tři dny (nepotvrzeno):** 8 000 dinárů, asi 68 €
+- **Sezónní vstupenka (nepotvrzeno):** 15 000 dinárů, asi 128 €
+
+Proč se na ně nespoléháme:
+
+- Druhý zdroj těchto cen jsme nenašli.
+- Podle téže prezentace měl prodej začít 15. září 2026, a to se nestalo.
+- [Oficiální web Expa](https://expobelgrade2027.org/en/intro) stále uvádí, že ceny vstupenek teprve budou oznámeny (ověřeno 29. prosince 2026).
+
+Skutečné ceny mohou být vyšší i nižší. Tuto část nahradíme, jakmile je pořadatel zveřejní.
 
 ## Kde se budou vstupenky na Expo 2027 prodávat?
 
