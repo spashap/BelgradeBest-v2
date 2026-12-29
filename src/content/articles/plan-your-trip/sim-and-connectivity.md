@@ -7,7 +7,7 @@ description: "Serbia SIM card and eSIM for tourists: which operator (mts, Yettel
 lede: "The simplest way to get online in Belgrade is an eSIM you activate before you land; if you want a physical card, buy a tourist SIM from mts, Yettel, or A1 at the airport arrivals hall — bring your passport, because registration is required."
 heroLabel: "Serbia SIM and connectivity / hero"
 heroAlt: "Smartphone showing mobile signal bars in Belgrade"
-lastUpdated: "2026-11-15"
+lastUpdated: "2026-12-29"
 order: 90
 visible: true
 intent: "both"
@@ -43,15 +43,15 @@ Mobile coverage is the part you do not need to worry about. All three networks d
 
 Serbia has three networks, and any of them works well for a visitor:
 
-- **mts (Telekom Srbija)** — the largest operator, with a dedicated range of short prepaid tourist bundles.
-- **Yettel** (formerly Telenor) — publishes a clearly branded tourist plan aimed at visitors.
-- **A1 Serbia** — strong network; for travellers its tourist offer leans toward eSIM rather than a separate physical tourist card.
+- **mts (Telekom Srbija)** — the largest operator, with two visitor cards, Turist SIM and Super Turist SIM.
+- **Yettel** (formerly Telenor) — sells a 30-day Tourist plan.
+- **A1 Serbia** — sells a 7-day Welcome SIM, as a physical card or an eSIM.
 
 You will see mts, Yettel, and A1 shops all over central Belgrade, and all three are represented at the airport. Coverage between them is broadly comparable in the city, so pick on price and plan fit.
 
 ## eSIM or physical SIM — which should I get?
 
-Choose an **eSIM** if your phone supports one and you want zero friction: you buy and install it online before the trip, activate on arrival, and skip the passport-registration step entirely. This is usually the best pick for a short city break.
+Choose an **eSIM** if your phone supports one and you want zero friction: you buy and install it online before the trip, activate on arrival, and skip the Serbian SIM registration. That applies to travel eSIMs from international sellers; an eSIM from a Serbian operator still has to be registered. This is usually the best pick for a short city break.
 
 Choose a **physical SIM** if your phone is older or not eSIM-capable, if you want a Serbian phone number for local calls or bookings, or if you simply prefer buying in person.
 
@@ -59,7 +59,17 @@ Two requirements for the eSIM route: your phone must be **eSIM-capable** and **c
 
 ### Which eSIM providers cover Serbia?
 
-International travel-eSIM apps all sell Serbia plans — **Airalo, Holafly, and Saily** are among the widely used options, and the local operators **mts and Yettel** also offer eSIM profiles. The travel apps let you buy a data package, install the eSIM ahead of time, and start it the moment you land. As of 2026, travel-eSIM data packages for Serbia typically run roughly **5 to 20+ USD** depending on data volume and validity; treat that as indicative, since providers change pricing often.
+International travel-eSIM apps sell Serbia plans; **Airalo, Holafly, Nomad and Saily** are among the widely used ones. You buy a data package, install the eSIM ahead of time and start it when you land. These were the prices on three sellers' own pages on 29 December 2026:
+
+| Seller | Small plan | 5 GB, 30 days | 20 GB, 30 days | Unlimited, 7 days |
+|---|---|---|---|---|
+| Airalo | 1 GB, 3 days: $4 | $11 | $27 | $33.50 |
+| Nomad | 1 GB, 7 days: $4 | $10 | $21 | $25 |
+| Holafly | not sold | not sold | not sold | $33.90 |
+
+So a light user pays **about 4 to 11 USD**, and unlimited data costs several times more. Sellers change prices often, so check before you buy. "Unlimited" plans can have limits on speed or on sharing data with other devices.
+
+The Serbian operators sell eSIMs too, usually with far more data for the money. They are covered under [tourist SIM plans](#what-do-tourist-sim-plans-cost) below.
 
 ## Can I buy a SIM at Belgrade airport?
 
@@ -69,11 +79,16 @@ Two practical caveats. Airport kiosks are convenient but their prices tend to ru
 
 ## What do tourist SIM plans cost?
 
-Prices below are **indicative, as of 2026** — Serbian operators revise prepaid offers regularly, so confirm the current package at the kiosk or on the operator's site before buying.
+These offers were on the operators' own websites on **29 December 2026**. They change regularly, so confirm before buying.
 
-- **Yettel** publishes a tourist plan in the region of a large data allowance (tens of GB) valid for about a month, listed around **1,399 RSD** (roughly 12 EUR / 14 USD).
-- **mts** sells several short tourist bundles ranging from about **1 to 10 days**, with prices that have been seen from roughly **120 RSD up to ~825 RSD** depending on the data amount.
-- **A1** markets a tourist data offer (eSIM-led) bundling a generous data allowance and local minutes, priced in the **high-teens USD** range.
+| Operator | Visitor offer | Data in Serbia | Valid for | Price |
+|---|---|---|---|---|
+| A1 | Welcome SIM or eSIM | 200 GB | 7 days | 1,000 RSD (about 8.50 EUR) |
+| Yettel | Tourist plan | 50 GB | 30 days | 1,399 RSD (about 12 EUR) |
+| mts | Turist SIM | 150 GB | 5 days | not shown online |
+| mts | Super Turist SIM | 500 GB | 30 days | not shown online |
+
+For a stay of up to a week, **A1's Welcome SIM is the cheapest of the offers with a published price**. A1 sells the eSIM version online and advises registering it only after you arrive in Serbia, so the seven days are not used up early. For a longer trip, compare Yettel's plan with the Super Turist SIM in an mts shop.
 
 Pay in **Serbian dinars (RSD)**; kiosks and shops generally accept cards as well as cash. For how cards, cash, and the dinar work in Serbia, see the [money guide](/plan-your-trip/money).
 

@@ -1,9 +1,10 @@
-Best restaurants page: practical details for Salon 1905
+SIM page: real eSIM and tourist SIM prices
 
-- Tasting-menu prices, vegetarian menu, dietary limits, hours, chef and the
-  booking link, checked against the restaurant's website and disclosed.
-- Corrected two outdated lines: the menu is no longer a surprise, and top
-  tasting menus are not described as a fraction of Paris or London prices.
-- Growth log: BB-CHG-0093.
+Prices checked on the sellers' own pages on 29 December 2026:
+- Travel eSIMs: Airalo, Nomad and Holafly in a comparison table.
+- Serbian operators: A1 Welcome SIM (1,000 RSD), Yettel Tourist plan
+  (1,399 RSD), mts Turist and Super Turist SIM (price not published).
+- Corrected the old A1 and mts prices and the 5 to 20+ USD eSIM range.
+- Clarified that a Serbian operator's eSIM still needs registration.
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
