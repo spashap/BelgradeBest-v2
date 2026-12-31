@@ -79,7 +79,7 @@ If two families want to stay together, a private house can replace several hotel
 
 - **Who else books it:** the villa is also marketed for stag weekends and company groups. Zvezdara is a residential district east of the centre, so plan on a taxi, a car or public transport for sightseeing.
 - **Know before you book:** the owner contacted us about the villa, and we have not stayed there. On 31 December 2026 it scored 10 out of 10 on Booking.com, but from only 5 reviews.
-- **Payment:** the owner says guests pay by card when they book and Booking.com takes the payment. On 31 December 2026 the listing still showed only cash under accepted payment methods, so check the payment and cancellation terms before you confirm. Follow only instructions you receive through Booking.com.
+- **Payment:** the listing accepts Visa, Mastercard, American Express, Diners Club and Maestro (checked 31 December 2026). The owner says guests pay by card through Booking.com when they book. Check the cancellation terms before you confirm, and keep the payment on Booking.com.
 
 [Places to stay](aff:pick/large-group)
 

@@ -1,7 +1,6 @@
-Lux Villa Belgrade: updated payment note
+Lux Villa Belgrade: cash-only remark removed
 
-- The Booking.com listing no longer asks for a bank transfer, so the three
-  stay pages drop that warning
-- The pages note that the listing still shows only cash as a payment method
+- The Booking.com listing shows five card types as well as cash, so the three
+  stay pages now name the cards and drop the cash-only remark
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

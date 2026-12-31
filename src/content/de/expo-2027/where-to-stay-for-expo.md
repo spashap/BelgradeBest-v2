@@ -128,7 +128,7 @@ Wenn zwei Familien oder ein Freundeskreis zusammen wohnen möchten, kann ein pri
 
 - **Lage:** Zvezdara liegt auf der anderen Seite der Save als das Expo-Gelände; an jedem Expo-Tag müssen Sie also den Fluss überqueren. EKSPO 4 soll laut Ankündigung am Vukov spomenik beginnen, etwa 2 km von der Villa entfernt.
 - **Vor der Buchung wichtig:** Der Eigentümer hat uns auf die Villa hingewiesen; wir haben dort nicht übernachtet. Am 31. Dezember 2026 hatte sie auf Booking.com 10 von 10 Punkten, allerdings bei nur 5 Bewertungen.
-- **Bezahlung:** Laut Eigentümer zahlen Gäste bei der Buchung per Karte, und Booking.com wickelt die Zahlung ab. Am 31. Dezember 2026 war im Inserat als Zahlungsmethode noch ausschließlich Barzahlung angegeben. Prüfen Sie deshalb die Zahlungs- und Stornobedingungen, bevor Sie buchen, und folgen Sie nur Anweisungen, die Sie über Booking.com erhalten.
+- **Bezahlung:** Das Inserat akzeptiert Visa, Mastercard, American Express, Diners Club und Maestro (Stand: 31. Dezember 2026). Laut Eigentümer zahlen Gäste bei der Buchung per Karte über Booking.com. Prüfen Sie vor der Buchung die Stornobedingungen und zahlen Sie nur über Booking.com.
 
 [Unterkünfte](aff:pick/large-group)
 
