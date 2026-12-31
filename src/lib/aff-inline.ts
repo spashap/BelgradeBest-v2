@@ -105,7 +105,7 @@ const linkAttrs = (l: Link) =>
   `href="${esc(l.href)}" target="_blank" rel="sponsored nofollow noopener" data-aff="${clickEvent(l.partner)}" data-aff-placement="${esc(l.placement)}"`;
 
 const TIER: Record<string, string> = { budget: "tierBudget", mid: "tierMid", upper: "tierUpper", luxury: "tierLuxury" };
-const TYPE: Record<string, string> = { hotel: "typeHotel", boutique: "typeBoutique", aparthotel: "typeAparthotel", hostel: "typeHostel", guesthouse: "typeGuesthouse" };
+const TYPE: Record<string, string> = { hotel: "typeHotel", boutique: "typeBoutique", aparthotel: "typeAparthotel", hostel: "typeHostel", guesthouse: "typeGuesthouse", house: "typeHouse" };
 
 // The card for aff:pick/<key>. "" while Booking.com is off.
 export function pickHtml(key: string, lang: string, slug: string): string {

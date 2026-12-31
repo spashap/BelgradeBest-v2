@@ -1,11 +1,8 @@
-Expo tickets pages: reported prices, clearly marked unconfirmed
+Large-group stay option on the Expo stay and family pages
 
-One Romanian report (May 2026) gives 3,000, 8,000 and 15,000 dinars for
-one-day, three-day and season tickets. Added to the English, German, Slovak
-and Czech tickets pages in a separate section that labels every figure
-unconfirmed, calls them speculation and says why we don't rely on them.
-
-Titles, descriptions, FAQs and the price table are unchanged: no official
-price exists. Official site re-checked on 29 December 2026.
+- Lux Villa Belgrade (up to 16 guests) added with a labelled Booking.com card
+  on the English and German Expo stay pages and the family stay page
+- The pages state the small review count, the unclear payment terms and that
+  the owner contacted us; "How we make money" names the exception
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

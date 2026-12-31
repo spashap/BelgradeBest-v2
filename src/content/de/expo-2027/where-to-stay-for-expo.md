@@ -7,7 +7,7 @@ description: "Hotels und Unterkünfte zur Expo 2027 Belgrad – wo Sie übernach
 lede: "Das Expo-Gelände liegt in Surčin, auf derselben Seite der Save wie Neu-Belgrad und Zemun; dort liegen daher die nächstgelegenen Unterkünfte. Die Altstadt, Vračar und Belgrade Waterfront liegen jenseits des Flusses, doch angekündigte Expo-Buslinien und die geplante Bahn beginnen in ihrer Nähe. Diese Seite vergleicht jede Basis danach, wie Sie das Gelände tatsächlich erreichen würden, trennt Angekündigtes von Bestätigtem und nennt, was Sie vor der Buchung prüfen sollten. Wie viele Besucher ein Bett brauchen, hat niemand veröffentlicht; buchen Sie daher ein stornierbares Zimmer, sobald Ihre Reisedaten feststehen."
 heroLabel: "Wo übernachten für Expo 2027 / Hero"
 heroAlt: "Kartenartige Ansicht von Belgrad mit dem Expo-Gelände in Surčin, Neu-Belgrad und der Altstadt jenseits der Save"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-31"
 order: 90
 visible: true
 intent: "both"
@@ -121,6 +121,16 @@ Der Preis ist der Fluss. Die Altstadt liegt am rechten Ufer der Save, sodass jed
 Eine ausführlichere Aufschlüsselung von Belgrads Vierteln, Hoteltypen und Buchungsmechanik finden Sie im [Leitfaden zur Unterkunftswahl](/de/where-to-stay/where-to-stay-in-belgrade); diese Seite behandelt nur die Expo-spezifische Wahl.
 
 [Unterkünfte](aff:pick/stari-grad)
+
+## Große Gruppen: ein Haus für bis zu 16 Personen
+
+Wenn zwei Familien oder ein Freundeskreis zusammen wohnen möchten, kann ein privates Haus mehrere Hotelzimmer ersetzen. Eine Möglichkeit ist die **Lux Villa Belgrade** in Zvezdara: sechs Schlafzimmer für bis zu 16 Gäste, mit beheiztem Innenpool, Sauna und Spielzimmer. Sie wird immer nur an eine Gruppe vermietet.
+
+- **Lage:** Zvezdara liegt auf der anderen Seite der Save als das Expo-Gelände; an jedem Expo-Tag müssen Sie also den Fluss überqueren. EKSPO 4 soll laut Ankündigung am Vukov spomenik beginnen, etwa 2 km von der Villa entfernt.
+- **Vor der Buchung wichtig:** Der Eigentümer hat uns auf die Villa hingewiesen; wir haben dort nicht übernachtet. Am 31. Dezember 2026 hatte sie auf Booking.com 10 von 10 Punkten, allerdings bei nur 5 Bewertungen.
+- **Bezahlung:** Laut Eigentümer zahlen Gäste per Karte über Booking.com; im Inserat wurde jedoch noch eine Banküberweisung vor der Anreise verlangt. Prüfen Sie die Zahlungs- und Stornobedingungen, bevor Sie buchen, und folgen Sie nur Anweisungen, die Sie über Booking.com erhalten.
+
+[Unterkünfte](aff:pick/large-group)
 
 ## In Geländenähe oder im Zentrum Belgrads: wie Sie sich entscheiden
 

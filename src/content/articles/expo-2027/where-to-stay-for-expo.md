@@ -7,7 +7,7 @@ description: "Hotels and accommodation for Expo 2027 Belgrade: New Belgrade, Zem
 lede: "The Expo site is at Surčin, on the same side of the Sava as New Belgrade and Zemun, so the closest beds are there. The old town, Vračar and the Belgrade Waterfront are across the river, but announced Expo bus lines and the planned railway start near them. This page compares each base by how you would actually reach the site, separates what is announced from what is confirmed, and says what to check before you book. Nobody has published how many visitors will need a bed, so book a refundable room once your dates are firm."
 heroLabel: "Where to stay for Expo 2027 / hero"
 heroAlt: "Map-style view of Belgrade showing the Surčin Expo site, New Belgrade and the old town across the Sava"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-31"
 order: 90
 visible: true
 intent: "both"
@@ -121,6 +121,16 @@ The cost is the river. The old town is on the right bank of the Sava, so every E
 For a fuller breakdown of Belgrade's neighbourhoods, hotel types and booking mechanics, see the [where to stay guide](/where-to-stay); this page covers only the Expo-specific choice.
 
 [Places to stay](aff:pick/stari-grad)
+
+## Large groups: one house for up to 16
+
+If two families or a group of friends want to stay together, a private house can replace several hotel rooms. One option is **Lux Villa Belgrade** in Zvezdara: six bedrooms for up to 16 guests, with a heated indoor pool, a sauna and a games room. It is let to one group at a time.
+
+- **Location:** Zvezdara is across the Sava from the Expo site, so every Expo day includes a river crossing. EKSPO 4 was announced to start at Vukov spomenik, about 2 km from the villa.
+- **Know before you book:** the owner contacted us about the villa, and we have not stayed there. On 31 December 2026 it scored 10 out of 10 on Booking.com, but from only 5 reviews.
+- **Payment:** the owner told us guests pay by card through Booking.com, while the listing still asked for a bank transfer before arrival. Check the payment and cancellation terms before you confirm, and follow only instructions you receive through Booking.com.
+
+[Places to stay](aff:pick/large-group)
 
 ## Near the site or central Belgrade: how to choose
 

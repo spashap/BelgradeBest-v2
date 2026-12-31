@@ -7,7 +7,7 @@ description: "Where to stay in Belgrade with family: the most family-friendly ar
 lede: "For most families, the best fit is a quiet, residential base with a lift and space to spread out: central Vračar, the larger apartments of New Belgrade, or a calmer pocket of Zemun. Belgrade is a good city to visit with kids — the trick is choosing the right micro-location and confirming a handful of family details before you book."
 heroLabel: "Where to stay in Belgrade with family / hero"
 heroAlt: "A family walking a quiet residential street in central Belgrade, near a park, with apartment buildings in the background."
-lastUpdated: "2026-08-07"
+lastUpdated: "2026-12-31"
 order: 3
 visible: true
 intent: "both"
@@ -72,6 +72,16 @@ Zemun is the best base for a slower, Danube-side family stay. It feels like its 
 A few cautions specific to Zemun. The old Gardoš streets are atmospheric but hilly and narrow, which is hard with a stroller — for family comfort, the flatter residential blocks and the area closer to New Belgrade are usually easier. Zemun is also farther from Republic Square and the main Old Town sights, so factor in transport or taxi time if you plan daily central sightseeing, and remember that some quay restaurants can still be lively at night. The residential blocks toward New Belgrade are also handy for the airport.
 
 [Places to stay](aff:pick/zemun)
+
+## Two families together: one house for up to 16
+
+If two families want to stay together, a private house can replace several hotel rooms. One option is **Lux Villa Belgrade** in Zvezdara: six bedrooms for up to 16 guests, with a heated indoor pool, a sauna and a games room. It is let to one group at a time.
+
+- **Who else books it:** the villa is also marketed for stag weekends and company groups. Zvezdara is a residential district east of the centre, so plan on a taxi, a car or public transport for sightseeing.
+- **Know before you book:** the owner contacted us about the villa, and we have not stayed there. On 31 December 2026 it scored 10 out of 10 on Booking.com, but from only 5 reviews.
+- **Payment:** the owner told us guests pay by card through Booking.com, while the listing still asked for a bank transfer before arrival. Check the payment and cancellation terms before you confirm, and follow only instructions you receive through Booking.com.
+
+[Places to stay](aff:pick/large-group)
 
 ## What to avoid when staying with kids
 

@@ -57,7 +57,7 @@ Pavilion flight sub-IDs are `bb-[lang-]<pavilion initials>-flights` (e.g. `bb-us
    - `/how-we-make-money` explains the label and how hotels are chosen.
    - `rel="sponsored"` is for search engines and does not count as disclosure to readers.
 7. **Never state what we can't support.** That rules out scarcity ("will go first", "beds are the bottleneck"), commute promises, and urgency. Booking advice is conditional: book refundably once your dates are firm, and check the cancellation deadline, deposit and prepayment. Our own pages say the room and visitor figures do not predict a shortage, so no page may contradict that.
-5. **A hotel must earn its spot.** It has to be in the area the paragraph names and score about 8.5 or more on Booking.com across hundreds of reviews. It must also be confirmed open and bookable, with the check date stored in its `verified` field. The tiers are spread from budget to luxury.
+5. **A hotel must earn its spot.** It has to be in the area the paragraph names and score about 8.5 or more on Booking.com across hundreds of reviews. It must also be confirmed open and bookable, with the check date stored in its `verified` field. The tiers are spread from budget to luxury. Exception (31 Dec 2026, owner): Lux Villa Belgrade, the only large-group house, has 5 reviews; its pages state that and that the owner contacted us.
 6. **No partner URL lives in the article text.** Articles carry only references (`aff:`), which are resolved at build time. A partner switched off in `/admin/affiliates` turns links back into plain text and removes the cards, so no rewrite is needed.
 
 ## How to edit (for Claude or by hand)

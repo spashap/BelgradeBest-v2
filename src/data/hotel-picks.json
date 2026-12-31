@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-31",
   "_note": "Named hotels and hotel cards for in-text affiliate links (lib/aff-inline.ts). Articles reference these by key: [name](aff:hotel/<key>), [text](aff:near/<key>), and a line [x](aff:pick/<key>) for a card. Booking.com on/off + CJ link live in affiliates.json. Every hotel carries the date it was last checked open and listed (`verified`); re-check before Expo 2027 (see BELGRADEBEST_AFFILIATE_STRATEGY.md). Disclosure (2026-11-16, after the Codex review): every commercial block opens with an \"Ad\" label (adLabel) and a one-line commission note (cardNote) BEFORE its links; every in-text affiliate link is followed by a small \"Ad\" tag; the date line explains the label (pageDisclosure).",
   "chrome": {
     "en": {
@@ -18,7 +18,8 @@
       "typeGuesthouse": "Guesthouse",
       "adLabel": "Ad",
       "adAria": "Advertisement: affiliate link",
-      "cardNote": "We earn a commission from bookings through these links"
+      "cardNote": "We earn a commission from bookings through these links",
+      "typeHouse": "Private house"
     },
     "de": {
       "pageDisclosure": "Wir erhalten eine Provision, wenn Sie über mit „Anzeige“ gekennzeichnete Links buchen",
@@ -36,7 +37,8 @@
       "typeGuesthouse": "Pension",
       "adLabel": "Anzeige",
       "adAria": "Anzeige: Affiliate-Link",
-      "cardNote": "Für Buchungen über diese Links erhalten wir eine Provision"
+      "cardNote": "Für Buchungen über diese Links erhalten wir eine Provision",
+      "typeHouse": "Privates Haus"
     },
     "sk": {
       "pageDisclosure": "Ak rezervujete cez odkazy označené „Reklama“, dostaneme províziu",
@@ -54,7 +56,8 @@
       "typeGuesthouse": "Penzión",
       "adLabel": "Reklama",
       "adAria": "Reklama: partnerský odkaz",
-      "cardNote": "Za rezervácie cez tieto odkazy dostávame províziu"
+      "cardNote": "Za rezervácie cez tieto odkazy dostávame províziu",
+      "typeHouse": "Súkromný dom"
     },
     "cs": {
       "pageDisclosure": "Pokud rezervujete přes odkazy označené „Reklama“, dostaneme provizi",
@@ -72,7 +75,8 @@
       "typeGuesthouse": "Penzion",
       "adLabel": "Reklama",
       "adAria": "Reklama: partnerský odkaz",
-      "cardNote": "Za rezervace přes tyto odkazy dostáváme provizi"
+      "cardNote": "Za rezervace přes tyto odkazy dostáváme provizi",
+      "typeHouse": "Soukromý dům"
     }
   },
   "near": {
@@ -487,6 +491,20 @@
           "why": "In der Altstadt von Zemun, zu Fuß zum Gardoš und zum Kai."
         }
       }
+    },
+    "lux-villa": {
+      "name": "Lux Villa Belgrade",
+      "area": "zvezdara",
+      "tier": "luxury",
+      "type": "house",
+      "booking": "https://www.booking.com/hotel/rs/lux-villa-belgrade.html",
+      "why": "Six bedrooms for up to 16 guests, with a heated indoor pool and a sauna. Let to one group at a time.",
+      "verified": "2026-12-31",
+      "tr": {
+        "de": {
+          "why": "Sechs Schlafzimmer für bis zu 16 Gäste, mit beheiztem Innenpool und Sauna. Wird nur an eine Gruppe zugleich vermietet."
+        }
+      }
     }
   },
   "picks": {
@@ -627,6 +645,17 @@
       "tr": {
         "de": {
           "title": "Unterkünfte in Zemun"
+        }
+      }
+    },
+    "large-group": {
+      "title": "For a large group",
+      "hotels": [
+        "lux-villa"
+      ],
+      "tr": {
+        "de": {
+          "title": "Für große Gruppen"
         }
       }
     }
